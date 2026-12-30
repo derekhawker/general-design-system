@@ -26,11 +26,13 @@ For every string, test it against these failure modes:
 7. **Tone mismatch.** Match the domain: a search file uses shortlist, scope, evidence, references. A pharmacy operations document uses reimbursement, mix, sites. Don't call a shortlist "a decision" or a table "an experience."
 8. **Sequence and action labels.** Put explanation before the ask: don't ask for signup before saying what the product does. Rename conflicting or bloated button labels to say directly what the action does, and attach a form's lead-in copy to the paragraph above rather than leaving a detached sales line.
 9. **Repeated help and chrome.** If the same help icon/text repeats on every row, or a bright note competes with the main action, consolidate it into one shared help entry and de-emphasize the note beneath the action it supports. Keep the short caveat once, not on every block.
+10. **Titles vs. descriptions.** Each point or section title should state the point, not merely label the block; move the old sentence into supporting detail and de-emphasize it. Drop descriptions that only repeat the title. In a multi-line headline, one line leads; emphasize spoken stress with italics instead of bolding many phrases.
 
 ## Phase 3: Rewrite and verify
 
 - Replace deleted copy with the smallest label or fact needed for scanning; don't just shorten filler into shorter filler.
 - Check that every remaining sentence contains a fact, a number, a named source, or a genuine decision cue.
+- Check that headings still make sense with their descriptions hidden; if a title only labels, rewrite it so a scanning reader gets the point.
 - Re-render and read the artifact top to bottom as a first-time user; if a line only tells the reader how clever the page is, cut it.
 
 Summarize: strings removed, strings rewritten, and any judgment calls the user should review.

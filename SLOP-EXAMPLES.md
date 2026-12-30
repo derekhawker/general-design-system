@@ -114,6 +114,22 @@ Each entry gives the tell, why it fails, and the replacement. Detection is not a
 
 **Replace with:** measured display sizes suited to a working sheet — roughly 28–45px for the primary heading, smaller for section titles — so the first rows and facts stay visible.
 
+### Over-bold or competing headings
+
+**Tell:** every heading large and bold; both lines of a multi-line headline bold; a section title and its content title both heavy; a header-chrome title pulling focus from content; oversized chart/table titles; generic item titles whose descriptions do all the explaining.
+
+**Why it fails:** when everything shouts, the reader cannot see which title leads or where the content begins. Weight inflation flattens hierarchy instead of creating it.
+
+**Replace with:** a deliberate heading ladder. Let size do the work on the page title, remove bold from supporting headline lines, keep section labels lighter than item titles, lighten heavy header titles, shrink dense-data titles, and rewrite point titles so descriptions can stay quiet.
+
+### Weak point titles and repeated descriptions
+
+**Tell:** an item title is a generic label or a full sentence mirrored by its description; descriptions repeat the title or carry the meaning the title should.
+
+**Why it fails:** scanning fails — the reader has to read the description to know the point, while two similar phrases compete for attention.
+
+**Replace with:** a clear, short title that states the point; move the old sentence into supporting detail and de-emphasize it. Drop the description when it repeats the title; keep "show more" inline with the title.
+
 ## Layout and rhythm
 
 ### Over-generous modern padding and whitespace
@@ -218,6 +234,22 @@ Each entry gives the tell, why it fails, and the replacement. Detection is not a
 
 **Replace with:** verify every foreground/background pair. Darken or shift hue for accessible variants; for hard hues (orange, yellow, green) use a light tinted surface with saturated dark text/icons; prefer soft-tinted alerts with dark text.
 
+### Rainbow tabs
+
+**Tell:** every tab has a different accent color; saturated tab colors compete with the data below; selection is hard to pick out.
+
+**Why it fails:** color is doing decoration instead of state. When all tabs are colorful, none reads as selected and the content loses focus.
+
+**Replace with:** keep unselected tabs neutral and reserve accent color for the selected tab — or a small accent rule at its top. If playfulness is part of the brand, keep it as a controlled hint, not a full color row.
+
+### Warning-colored primary action
+
+**Tell:** yellow or red brand primary used on the main CTA, making action look like alarm; white text on a saturated warning-colored button failing contrast.
+
+**Why it fails:** warning and destructive associations override hierarchy, and the CTA can fail contrast exactly where action matters most.
+
+**Replace with:** use a dark neutral from the brand palette for primary actions when the brand hue is warning-like (yellow/red), and reserve warning hues for actual warnings. Keep the brand hue in logos, accents, or highlights instead.
+
 ## Copy
 
 ### Meta-copy, instructions, and defensive notes
@@ -258,13 +290,15 @@ Each entry gives the tell, why it fails, and the replacement. Detection is not a
 - [ ] Type: 14px floor, 15px dense copy, 16px body; no shrink-to-fit
 - [ ] Sentence case headings, labels, nav, table headers, buttons
 - [ ] Measured display sizes suited to a working document
+- [ ] Heading weight ladder: one title leads; section titles lighter than item titles; descriptions quieter than titles; no competing bold titles
 - [ ] Compact spacing; no modern SaaS padding in a working document
 - [ ] Reading/form measure constrained; labels outside inputs; fields sized to expected answers
 - [ ] Numbers only for real sequence or navigation context
 - [ ] Flat on-tone color, tokenized values, no pure white/black
 - [ ] Fixed neutral scale with roles; verified contrast-safe brand/semantic colors
+- [ ] Selected tab only carries accent color; warning-hue brands use a dark neutral for primary actions
 - [ ] Help and repeated chrome consolidated; no repeated help icons or labels
-- [ ] Every line carries a fact, number, named source, or decision cue
+- [ ] Titles state the point; descriptions support without repeating; every line carries a fact, number, named source, or decision cue
 
 ## Case study: pharmacy CFO candidate review
 

@@ -22,13 +22,13 @@ Capture concrete values from the source — never guess.
 - **Neutral scale** — typically 9–11 steps from near-white to near-black, consistent tone (warm / cool / neutral). Record explicit roles (primary text, secondary text, icons, borders) and whether grays are solid tokens or opacity-derived. Flag opacity-derived grays and mixed gray families as inconsistencies — the same opacity looks different on different backgrounds. Note the neutral tone's relationship to the brand hue (cool brands can carry subtly blue-saturated grays; warm brands usually need truer neutrals).
 - **Surfaces** — background, foreground, card, overlay, border
 
-For each: the hex (or oklch) value, its name in the source, and its documented usage. Flag inconsistencies — multiple slightly different blues, neutrals on different tones — as findings for the user. Don't silently merge them; the inconsistency itself is information. Check every foreground/background pair used for text, links, status, and alerts; record contrast-safe variants (darkened/shifted brand colors, or light-tinted backgrounds with dark text for hard hues like orange, yellow, and green).
+For each: the hex (or oklch) value, its name in the source, and its documented usage. Flag inconsistencies — multiple slightly different blues, neutrals on different tones — as findings for the user. Don't silently merge them; the inconsistency itself is information. Check every foreground/background pair used for text, links, status, and alerts; record contrast-safe variants (darkened/shifted brand colors, or light-tinted backgrounds with dark text for hard hues like orange, yellow, and green). Note the selected-tab accent discipline, and if the brand primary is a warning-like yellow/red, record the dark neutral token used for primary actions.
 
 ### Typography
 
 - **Families** — sans, serif, mono, with full fallback stacks
 - **Sizes** — the actual scale in use, not a generic one; flag any size below 14px as a legibility violation and record the floor for body, dense copy, labels, and metadata
-- **Weights** — only those actually loaded; note that swapping families requires retuning size/weight because fonts are not transferable
+- **Weights** — only those actually loaded; note that swapping families requires retuning size/weight because fonts are not transferable. Record the heading weight ladder (page title, section title, item title, description) and whether a large page title uses normal weight; flag every heading at the same weight or section titles competing with content titles.
 - **Line heights** — at minimum tight (~1.1) for headlines, normal (~1.5) for body, loose (~1.7) for long-form
 - **Reading measure** — the target line length for body copy (roughly 70–80 characters) and container max widths (application shells commonly ~960–1024px)
 - **Letter spacing** — usually only matters for all-caps labels

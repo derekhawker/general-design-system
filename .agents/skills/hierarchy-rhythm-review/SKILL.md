@@ -24,7 +24,7 @@ For every screen, slide, or major section:
 1. **Primary / secondary / tertiary.** What should be looked at first, second, third? If you can't tell, the hierarchy is broken.
 2. **Size.** Headings visibly larger than body; primary CTA larger than secondary actions. Flag similar content at very different sizes (inconsistent) and different-importance content at similar sizes (flat).
 3. **Color.** Primary actions in saturated brand color, secondary in neutral, de-emphasized in light gray. Flag everything-same-color (no signal) and unimportant-elements-brightest (wrong signal).
-4. **Weight.** Headlines bold, body regular, captions light. Flag everything-bold and everything-regular.
+4. **Weight.** Headlines bold, body regular, captions light — but weight is a tool, not a uniform rule. A large page title can be normal weight when size already carries the hierarchy; in a multi-line headline one line leads; keep section-title weight below important content titles. Flag everything-bold, everything-regular, and competing titles.
 5. **Position.** Eyes start top-left (in LTR); the most important content belongs in prime real estate. Flag primary elements buried bottom-right.
 6. **Density.** Loose spacing signals "pay attention," tight signals "supporting." Flag important content crammed while filler breathes — that's reversed.
 7. **The 5-second test.** A first-time user should know what to look at and what to do within 5 seconds.
@@ -33,7 +33,9 @@ For every screen, slide, or major section:
 10. **Copy weight.** Are labels doing the work, or are paragraphs restating the data and explaining the UI? Flag any line that restates a heading.
 11. **Primary action discipline.** One primary action per screen; flag competing filled buttons. Destructive actions are not automatically loud red — if destructive isn't primary, demote it to a quiet secondary treatment and move it away from the title.
 12. **Repeating chrome and semantics.** De-emphasize heavy headers, repeated per-row help icons, and notes that compete with the main task. Remove button styling from titles that aren't buttons, make links look like links, and give status values a checkbox/badge treatment rather than a removable pill-with-X when nothing is deleted.
-13. **Active state without shift.** Active navigation should be visually distinct without changing weight in a way that nudges layout; use color, background, or border.
+13. **Active state without shift.** Active navigation should be visually distinct without changing weight in a way that nudges layout; use color, background, or border. Reserve accent color for the selected tab — don't rainbow-color every tab.
+14. **Headings and titles.** The page title sits below the global bar and owns child links; heavy header chrome should be lightened. Each item title should state the point with its description quieter; dense data titles stay measured. Check against `UI-REFACTORING-TIPS.md` §2.
+15. **Primary action color fallback.** If the brand color resembles a warning/disruptive hue (yellow or red), a dark neutral from the brand palette can carry primary actions while semantic hues stay reserved for warnings.
 
 ### Pass 2: Rhythm review
 
@@ -57,6 +59,8 @@ For the document as a whole:
 16. **Alignment and anchors.** Indent text past leading icons so it shares a scanline; align inputs and buttons across sibling panels on the same x/y axes; use a full-width rule to anchor a detached right-aligned button or breadcrumb to the surrounding structure. Flag floating controls with no spatial attachment.
 17. **Table scanability.** For comparable values, prefer a real table with aligned cells and row borders. Flag repeated labels inside every cell where a row-header/label column would do, section titles that aren't styled as distinct rows, mixed date formats, and table extensions that float unattached from the table.
 18. **Consistency.** Match corner radii, border widths, icon set/weight, link styles, date formats, control heights (roughly 40–48px), reading/form widths, and form submit placement across sibling screens. When type size increases, spacing and control heights should rise with it; when border width increases, soften border color.
+19. **Heading weight ladder.** Page titles, section titles, and item titles form a deliberate size/weight ladder; header-chrome titles are lighter than content titles; supporting descriptions are lighter than titles. Flag every heading at the same weight, bold secondary headline lines, or section labels matching the page title.
+20. **Navigation orientation.** Group frequent and infrequent links with a rule; show item counts when sections hide expandable content; keep only the selected tab colored; make the active/current item obvious without layout shift.
 
 ## Phase 3: Aggregate and fix
 
@@ -76,6 +80,11 @@ Aggregate findings from both passes, then fix directly:
 - Floating controls or cramped panels → group related content, attach detached buttons/breadcrumbs with a full-width rule, align across sibling panels, and let spacing scale with type
 - Table scan problems → use real aligned cells, move repeated labels to their own column, style section-title rows distinctly, and make "show more" extensions feel attached
 - Inconsistent siblings → match radii, border widths, icon weight, link styles, date formats, control heights, and submit placement
+- Competing or over-heavy headings → remove bold from the supporting headline line, lighten header-chrome titles, reduce section-title weight below item titles, and let size do the work on the page title
+- Titles that only label → rewrite each point title to state the point, de-emphasize its description, and drop descriptions that repeat the title
+- Rainbow tabs or warning-hue primaries → reserve color for the selected tab; use a dark neutral brand tone for primary actions when the brand hue reads as warning
+- Sprawling Q/A or definition rows → use a two-column hierarchy with color/weight and a top rule to group each pair
+- Navigation hiding content → add item counts, split frequent/infrequent links with a rule, and make the current location unmistakable without layout shift
 
 For ambiguous cases, lean toward the more aggressive hierarchy — too-strong is easier to dial back than too-weak to dial up.
 

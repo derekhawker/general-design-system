@@ -29,7 +29,7 @@ Run the four reviews **sequentially** against the file, collecting findings as y
 1. **Heading hierarchy.** Exactly one `<h1>`, no skipped levels; headings describe content, not visual size.
 2. **Right element for the role.** `<button>` not `<div onclick>`; `<a href>` not a styled `<div>`; `<label for>` linked to inputs; `<nav>`/`<main>`/`<article>`/`<section>`/`<aside>` landmarks.
 3. **Alt text on every meaningful image.** Decorative images get `alt=""`; meaningful images describe what they convey (`alt="Wireless headphones, side view"` not `alt="product"`).
-4. **Form labels.** Every input has an associated `<label>` (or `aria-label`). Placeholder text alone is not a label: put labels outside the input and use placeholders for examples. On long forms, divide fields into labeled sections and keep each label visibly closer to its own field than to the next field.
+4. **Form labels.** Every input has an associated `<label>` (or `aria-label`). Placeholder text alone is not a label: put labels outside the input and use placeholders for examples. When a gray input fill replaces a border, darken placeholder text so examples stay legible against the fill. On long forms, divide fields into labeled sections and keep each label visibly closer to its own field than to the next field.
 5. **ARIA only when semantic HTML can't.** Flag `role="button"` on a `<div>` that could be a `<button>`.
 6. **Input affordance and measure.** Constrain forms to a readable width, size fields to the expected answer, and keep reading lines roughly 70–80 characters. Don't let inputs stretch across ultra-wide monitors or shrink text to fit a narrow column.
 

@@ -27,11 +27,11 @@ Vague aesthetic statements ("modern and clean") produce generic designs. Commit 
 
 ### Typography
 
-Pick **specific** fonts — headline, body (often the same family), and mono if needed — with weights and a type scale. 1–2 families maximum.
+Pick **specific** fonts — headline, body (often the same family), and mono if needed — with weights and a type scale. 1–2 families maximum. For a UI sans, look for paragraph suitability (not too heavy, narrow, or wide), a large x-height, and a personality that matches the brand.
 
 Avoid the overused defaults — Inter, Roboto, Arial, Fraunces, bare system stacks. Do not default to display serif + neutral sans as a shortcut to sophistication; if you choose a serif, say why the subject needs an editorial or historical voice. Otherwise commit to a strong grotesk or a grotesk + mono data pairing. Pick with intent: a humanist sans (Söhne, Suisse), a modern serif (Tiempos, GT Sectra), an editorial classic (Tiempos Headline, Canela), a typewriter mono (JetBrains Mono, IBM Plex Mono), a geometric sans (Söhne Buch, Visby), depending on the mood. If a paid foundry may be out of reach, name the closest free alternative (e.g., Söhne for production, Albert Sans / Geist free).
 
-Define the type scale with a readable floor: body 16px, dense tables and secondary copy 15px, labels/navigation/metadata 14px minimum, nothing smaller. Plan the layout around that scale so larger type is absorbed by wider columns, wrapping, or stacking instead of shrinking. Commit to sentence case for headings and labels; do not use uppercase eyebrows or all-caps headings unless the brand explicitly does. Pair families with intent — anchor to the brand/logo if one exists, and plan to retune sizes and weights after any font swap because fonts aren't transferable. A deliberate system-font stack is acceptable for an internal or performance-sensitive app when documented (no download cost), not as a silent default for public/branded work. Set a comfortable reading measure (roughly 70–80 characters) and constrain form/application widths to around 960–1024px.
+Define the type scale with a readable floor: body 16px, dense tables and secondary copy 15px, labels/navigation/metadata 14px minimum, nothing smaller. Plan the layout around that scale so larger type is absorbed by wider columns, wrapping, or stacking instead of shrinking. Commit to sentence case for headings and labels; do not use uppercase eyebrows or all-caps headings unless the brand explicitly does. Pair families with intent — anchor to the brand/logo if one exists, and plan to retune sizes and weights after any font swap because fonts aren't transferable. Plan a heading ladder: a large page title can use normal weight when size does the work, one line of a multi-line headline leads, section labels stay lighter than item titles, and descriptions are quieter than titles; don't let two large bold titles compete. A deliberate system-font stack is acceptable for an internal or performance-sensitive app when documented (no download cost), not as a silent default for public/branded work. Set a comfortable reading measure (roughly 70–80 characters) and constrain form/application widths to around 960–1024px.
 
 ### Color
 
@@ -39,7 +39,7 @@ Pick a tone — warm (cream, gold, terracotta), cool (gray, slate, ice, blue), o
 
 Then pick: a primary brand color (with light/dark variants), at most one accent, semantic colors (success/warning/error/info), and a 5–10 step neutral scale on the chosen tone. Use `oklch()` for harmony when building from scratch (`--brand-primary: oklch(55% 0.18 250)`). Subtly tone whites and blacks — pure `#FFFFFF`/`#000000` is harsh; match the tone (e.g., `#FAFAFA` / `#1A1A1A`).
 
-Build neutrals as a fixed palette with roles (primary text, secondary text, icons, borders) rather than opacity-derived grays, which shift depending on the surface. Tie the neutral tone to the brand hue: cool brands can carry subtly blue-saturated grays; warm brands usually need truer neutrals. If tinting a gray scale, increase saturation slightly as it darkens so the temperature stays coherent. Verify every brand/semantic color in its actual text/UI role; for hard hues (orange, yellow, green), plan a light tinted surface with saturated dark text/icons rather than white text on a saturated fill. Reuse existing palette colors for section backgrounds, inverted text, or an accent rule to add life without inventing new colors.
+Build neutrals as a fixed palette with roles (primary text, secondary text, icons, borders) rather than opacity-derived grays, which shift depending on the surface. Tie the neutral tone to the brand hue: cool brands can carry subtly blue-saturated grays; warm brands usually need truer neutrals. If tinting a gray scale, increase saturation slightly as it darkens so the temperature stays coherent. Verify every brand/semantic color in its actual text/UI role; for hard hues (orange, yellow, green), plan a light tinted surface with saturated dark text/icons rather than white text on a saturated fill. If the brand primary itself resembles a warning/disruptive hue (yellow or red), use a dark neutral from the brand palette for primary actions. Reuse existing palette colors for section backgrounds, inverted text, or an accent rule to add life without inventing new colors. Reserve accent color for the selected tab instead of coloring every tab.
 
 ### Density
 
@@ -51,7 +51,7 @@ Sharp (0–2px — utilitarian, brutalist, editorial), soft (4–8px — typical
 
 ### Component style
 
-Filled, ghost, outlined, or elevated. Pick a default, with secondary styles for hierarchy. Semantics are secondary to hierarchy: destructive actions stay quiet unless destructive is the primary action on the screen; active navigation states use color/background/border rather than weight changes that shift layout.
+Filled, ghost, outlined, or elevated. Pick a default, with secondary styles for hierarchy. Semantics are secondary to hierarchy: destructive actions stay quiet unless destructive is the primary action on the screen; active navigation and selected tabs use color/background/border rather than weight changes that shift layout.
 
 ### Imagery and iconography
 

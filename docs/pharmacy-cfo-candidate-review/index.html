@@ -40,6 +40,9 @@
          and scrollbar; scrollable record table keyboard-focusable; duplicate
          route context hidden in desktop dossier top row; row hover includes
          focus-within; locked column toggles explain why; icon strokes match.
+         Heading pass: candidate title capped to the working-sheet display
+         scale (44.8px) and section titles at Lora 600 so evidence item titles
+         lead; page title hierarchy stays with the content, not header chrome.
        ========================================================================== */
     :root {
       --bg: #F2F4F6;
@@ -386,8 +389,8 @@
     .dossier { min-width: 0; max-width: 1040px; }
     .dossier-head h1 {
       margin-top: 3px;
-      font-size: clamp(2.2rem, 4vw, 3.3rem);
-      line-height: 1;
+      font-size: clamp(2rem, 3.2vw, 2.8rem);
+      line-height: 1.04;
       letter-spacing: -0.03em;
       font-weight: 700;
     }
@@ -421,7 +424,7 @@
     }
     .sec-title {
       margin-bottom: 10px;
-      font-size: var(--text-xl); line-height: 1.15; letter-spacing: -0.015em; font-weight: 700;
+      font-size: var(--text-xl); line-height: 1.15; letter-spacing: -0.015em; font-weight: 600;
     }
 
     .table-scroll { overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }

@@ -48,6 +48,8 @@ Also capture component conventions that are easy to break:
 - destructive actions: quiet secondary treatment unless destructive is the page's primary action
 - progressive disclosure for secondary creation flows, expanding inline instead of hiding behind a redundant modal
 - icon treatment: lighter/smaller than adjacent text; contain small icons in a circle rather than scaling them up
+- heading/title hierarchy: one title leads per region; section labels stay lighter than item titles; descriptions stay quieter than titles; dense-data titles stay measured
+- navigation: active/selected state uses color/background/border without layout shift; only the selected tab carries accent color; item counts appear when sections hide expandable content; frequent and infrequent links are separated
 
 ## Phase 4: Identify the gaps
 

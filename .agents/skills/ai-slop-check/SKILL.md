@@ -151,6 +151,24 @@ Apply each rule below in a single pass — these patterns are obvious enough tha
 
 **Detect & replace:** titles styled as buttons; links with no link treatment or no external-link cue when navigating away; a single non-removable flag styled as a pill with an X (implying deletion when the action archives); active navigation that shifts layout by switching bold weight. Use checkbox/status/badge treatments for status, add link cues, and use color/background/border for active states.
 
+### 23. Over-bold or competing headings
+
+**Default:** a clear size-and-weight ladder — page title strong enough to orient, one line of a multi-line headline leading, section labels lighter than item titles, supporting descriptions quieter than titles, dense-data titles restrained.
+
+**Detect & replace:** every heading large and bold; both lines of a headline bold; a section title and its content title fighting at the same size/weight; a heavy header-chrome title pulling focus from content; huge chart/table titles; generic item titles that label but don't state the point while their descriptions carry all the meaning. Lighten header/section titles, remove bold from supporting lines, reduce dense-data title size, and rewrite point titles so descriptions can support rather than compete.
+
+### 24. Rainbow tabs and selected-state color chaos
+
+**Default:** one accent marks the current selection; tabs and nav items otherwise share a neutral treatment. A selected tab may carry a small top accent rule.
+
+**Detect & replace:** every tab a different color; saturated tab colors competing with the page's data; color doing decoration rather than selection. Neutralize unselected tabs and reserve color for the active tab.
+
+### 25. Warning-hue primary action
+
+**Default:** primary action color fits the brand and reads as action, not alarm. When the brand color is yellow or red, use a dark neutral from the brand palette for primary actions and keep warning hues for actual warnings.
+
+**Detect & replace:** a yellow/red brand primary that makes the main CTA look like a warning; white text on a saturated warning-colored button failing contrast; semantic warning styling on the page's primary button.
+
 ## Phase 3: Fix and summarize
 
 Apply fixes directly. Where multiple options are reasonable (e.g., which non-Inter font), pick the most defensible default and note it so the user can override. Summarize: tropes found by category, fixes applied, open questions for the user.

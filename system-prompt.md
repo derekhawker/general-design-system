@@ -108,6 +108,7 @@ When designing for a real codebase, **read the source — don't rely on memory.*
 - Delete any line whose removal loses no fact or decision cue. Repeating the same fact across views is a bug unless it is needed as a fallback.
 - Avoid invented specificity and rhetorical symmetry ("Four candidates. One decision.") unless the brand genuinely speaks that way.
 - Match the language of the domain. Don't perform sophistication.
+- Titles state the point; descriptions support it. Rewrite generic point titles, move the old sentence into quieter detail, and drop descriptions that repeat the title. Emphasize spoken stress with italics, not by bolding every phrase.
 
 ## The five-question test
 
@@ -179,6 +180,10 @@ This produces colors that feel balanced. Random hex codes with different saturat
 
 **Limit the palette.** 3–5 colors maximum across the whole product. More than that and nothing reads as primary.
 
+**Reserve accent color for the selected tab.** Keep unselected tabs neutral; color only the active tab or give it a small top accent rule. Rainbow tabs make selection unclear and pull focus from the content.
+
+**Use a dark neutral when the brand hue reads as warning.** If the brand primary is yellow or red (warning/disruptive), use a dark neutral from the brand palette for primary actions and reserve warning hues for actual warnings.
+
 ## Imagery
 
 **Real photography or professional illustrations beat custom SVG.** If you don't have final assets, use **honest placeholders** — striped backgrounds with monospace labels are better than a weak attempt at the real thing:
@@ -209,13 +214,15 @@ Use established icon systems (Feather, Material, Phosphor, Heroicons). Custom SV
 
 **Color.** Bold/saturated = primary. Muted = supporting. Light = de-emphasized. The CTA button should be in the brand color; "already have an account?" should be in a neutral.
 
-**Weight.** Bold for headlines, regular for body. Everything bold = nothing stands out. Everything regular = no emphasis.
+**Weight.** Bold for headlines, regular for body — but weight is a tool, not a uniform rule. A large page title can be normal weight when size already does the hierarchy work. Everything bold = nothing stands out. Everything regular = no emphasis.
 
 **Position.** Top-left first (in left-to-right languages), center-top second, bottom-right last. Place primary content where eyes start.
 
 **Density.** Loose spacing around important things signals "pay attention here." Tight spacing signals "supporting content."
 
 **Combine signals for the strongest hierarchy.** Large + bold + brand color + centered + loose spacing reads as "primary action." Small + light + neutral + tight reads as "fine print."
+
+**Headings and titles.** Build a deliberate heading ladder: let one line of a multi-line headline lead (remove bold from the supporting line), keep section labels lighter than item titles, make descriptions quieter than titles, lighten heavy header-chrome titles, and keep titles in dense data measured. Put the page title below the global bar with its child links, not tucked in a corner or competing with global navigation.
 
 ## Rhythm
 
@@ -262,7 +269,7 @@ Random margins (`margin-bottom: 7px; padding: 18px 22px`) feel chaotic. Scale-ba
 
 **Use sentence case for headings and labels.** Section titles, table headers, navigation, buttons, and labels read better in sentence case. Avoid tracked uppercase eyebrows, uppercase section headings, and all-caps labels — they are a stock AI-design tell and slow reading. Reserve capitals for acronyms or when an existing brand explicitly uses them.
 
-**Pair fonts with contrast.** Geometric sans + organic serif. Light + bold. Two near-identical sans-serifs is a wasted pairing.
+**Pair fonts with contrast.** Geometric sans + organic serif. Light + bold. Two near-identical sans-serifs is a wasted pairing. For a UI sans, look for paragraph suitability (not too heavy, narrow, or wide), a large x-height, and brand fit.
 
 **Pick readable fonts for body text.** Sans-serif (system, Helvetica) or serif (Georgia, Merriweather). Cursive, script, or heavy display fonts are for short labels — never paragraphs.
 
@@ -379,6 +386,7 @@ Avoid content that flashes more than 3 times per second — it can trigger photo
 - Put labels outside inputs; use placeholders for examples, never as the label
 - Divide long forms into named sections with spacing and a light rule; remove redundant borders once sections are clear
 - Use input length as an affordance — size fields to the expected answer and constrain the form width
+- When a gray input fill replaces a border, darken placeholder text so examples stay legible
 - Group each label closer to its own field than to the next field
 - Keep help text next to the action it supports
 - Keep form submit buttons in the same position app-wide
@@ -420,10 +428,11 @@ Faster than 0.15s feels jarring. Slower than 0.4s feels laggy. No transition fee
 - **Validation states** — errored inputs change color and show a message tied to the field
 - **Loading states** — buttons disable themselves and show a spinner or "Loading…" text during async work
 - **Success/error confirmation** — toast or inline message after the action completes; auto-dismiss after 3–5s for non-critical messages
+- **Transient processing notices** — appear while the work is relevant and clear when it finishes; keep neutral notices neutral rather than borrowing success/error styling
 
 ## State visibility
 
-The current page, tab, selection, or filter must be visually distinct. If everything looks the same, the user can't tell where they are or what they've selected. Prefer color, background, or a border for active navigation states; switching to bold weight can shift neighboring items and cause layout jank.
+The current page, tab, selection, or filter must be visually distinct. If everything looks the same, the user can't tell where they are or what they've selected. Prefer color, background, or a border for active navigation states; switching to bold weight can shift neighboring items and cause layout jank. Reserve accent color for the selected tab rather than coloring every tab.
 
 # 12. Simplicity and one clear CTA
 
@@ -434,7 +443,7 @@ The current page, tab, selection, or filter must be visually distinct. If everyt
 
 ## Reduce options
 
-- **Navigation:** 4–6 top-level items max. Move depth into dropdowns or a separate page.
+- **Navigation:** 4–6 top-level items max. Move depth into dropdowns or a separate page. Show item counts when sections hide expandable content, and separate frequent from infrequent links with a rule.
 - **Forms:** ask for what you need now, not what you might want later. Multi-step beats wall-of-fields.
 - **Variants:** if a product has 50 SKUs, group them or use search/filter — don't list all 50.
 - **Filters:** show the most-used 4–5 by default, hide the rest behind "More filters."

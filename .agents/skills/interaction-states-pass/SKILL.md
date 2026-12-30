@@ -34,7 +34,7 @@ Every state change transitions smoothly, not snapped (`transition: background 0.
 
 Every action shows a visible result: submission success (toast, inline message, or redirect with confirmation), submission failure (clear error, tied to the field if field-specific), validation errors (appear on blur or submit, cleared when fixed), state changes (immediate visual update). Flag silent successes and silent failures — both feel broken.
 
-Current state is visible too: the active page or tab, selected items, and active filters or sorts are visually distinct. Use color, background, or a border for active navigation rather than switching weight and nudging layout. Prefer inline expansion for secondary creation flows over a modal that repeats the same view, and keep one primary action per screen. Feedback alerts should use soft-tinted backgrounds with dark text for accessible contrast; destructive actions get a quiet secondary treatment unless destructive is the screen's primary job.
+Current state is visible too: the active page or tab, selected items, and active filters or sorts are visually distinct. Use color, background, or a border for active navigation rather than switching weight and nudging layout; keep unselected tabs neutral and reserve accent color for the selected tab. Prefer inline expansion for secondary creation flows over a modal that repeats the same view, and keep one primary action per screen. Feedback alerts should use soft-tinted backgrounds with dark text for accessible contrast; keep neutral notices neutral and let transient processing messages clear when the work finishes. Destructive actions get a quiet secondary treatment unless destructive is the screen's primary job.
 
 ## Phase 5: Apply fixes and summarize
 
