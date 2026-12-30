@@ -66,6 +66,19 @@ Revisions after the first build: removed the cream/serif/copper editorial theme,
 
 **UX guidelines pass.** Applied the guidelines in `UX-GUIDELINES.md` to the working sheet: capped dossier prose and evidence copy to roughly a 70-character reading measure; added a right-edge overflow fade and keyboard-focusable region to the horizontally scrollable record table, and a matching scroll cue/cue state to the compare matrix; hid the desktop dossier's duplicate "Candidate N of 4" top-row kicker (kept on mobile where the top bar context is hidden); added focus-within row highlighting on the shortlist; explained why column toggles are locked with a title; consolidated icon stroke weight at 1.5. A heading pass followed after re-auditing the transcripts: capped the dossier primary heading at the working-sheet display scale (2.8rem/44.8px) so it matches the shortlist and compare headings, and reduced section titles from Lora 700 to 600 so evidence item titles remain the dominant content-level titles while page structure stays quieter. No palette, type family, density, or shell changes were needed—the existing design already follows the guidelines' sentence-case, 14px floor, fixed-neutral, real-table, and single-rule principles.
 
+## Annotation notes
+
+**Approach.** Annotation notes are agency marginalia attached to a page element. Each annotated element—the shortlist mandate and the dossier's Record, Evidence, exposure, Terms & scope, and Watch-outs sections—wraps its content and a hidden `<aside class="note-drawer">` in a `.note-layout`. A compact "Note" anchor sits in the section heading with the note's id in `aria-controls` and its open state in `aria-expanded`. Clicking the link does not navigate: the controller opens that note beside the section, sets `aria-expanded`, and leaves the hash route intact. Notes are hidden by default in the markup.
+
+**Decisions on the open questions.**
+
+- **Section-owned, page-coordinated drawer.** The drawer's markup belongs to the annotated section, so it sits directly beside that element and following sections move down with it. Only one note is open at a time; selecting another link closes the previous note and opens the new one. Clicking the active link toggles it closed.
+- **Closing and focus.** The drawer closes from its close button, Escape, a second click on its link, or a route change. Escape closes an open note before route-level Escape returns to the shortlist. Closing from the button or Escape returns focus to the triggering note link.
+- **Height matching.** On desktop the open layout is a two-column CSS Grid: content on the left, a 288px note column on the right. JavaScript measures the note against the left content and adds bottom padding to `.note-content` when the note is taller, so the left side matches the note's height. A `ResizeObserver`, window resize, and `document.fonts.ready` keep the padding in sync after reflow.
+- **Narrow viewports.** Below 1240px viewport width the open layout stacks into one column: the note becomes a full-width panel beneath its annotated content, and synthetic bottom padding is cleared. The 1240px breakpoint accounts for the 248px file menu still occupying the desktop shell above 1024px.
+
+**Supporting technology.** No framework or build step: the pattern uses semantic `<aside hidden>` elements, ordinary anchors intercepted by the existing click handler, CSS Grid and the existing color/type tokens, and a small vanilla-JS controller (`openNote`, `closeNote`, `syncNoteHeights`). Note copy lives in one `ANNOTATIONS` object and renders only when its view renders. The drawer enters with a 200ms fade/slide that the existing reduced-motion rule disables. The visible heading label stays in the existing Lora 14px label style, and all interactive targets are at least 44px.
+
 ## Evaluation gate
 
 The ticket's acceptance checks are observable:
@@ -75,6 +88,9 @@ The ticket's acceptance checks are observable:
 - Each candidate's dossier is reachable in one click from the fixed left menu and returns to the shortlist with state intact.
 - Comparison of two or more candidates works in both Snapshot and Full record depths.
 - Fixed top bar and left menu persist on scroll; mobile drawer opens, closes, traps focus, and restores focus.
+- Annotation links appear on the shortlist mandate and dossier sections while every note drawer is hidden by default.
+- Clicking a note link opens exactly one right-side drawer beside its section; another link replaces the open note, and the close button, Escape, active-link toggle, and route change close it.
+- A note taller than its content pads the left content to match its height on desktop; below 1240px the note stacks beneath the section with no synthetic padding.
 - Computed font-size minimum is 14px and no text uses uppercase transforms at 1440px or 390px.
 - Working-sheet density holds across breakpoints (no overflow); sections, lists, and candidate rows show no decorative numbering, while "Candidate N of 4" route context remains.
 - Keyboard navigation, focus handling, persistence, reduced-motion behaviour, and 390 px / desktop layouts are verified in a headless browser.

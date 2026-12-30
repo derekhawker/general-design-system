@@ -235,14 +235,85 @@
     }
     .arrow { width: 16px; height: 16px; transition: transform var(--ease); }
 
+    /* ---------- Annotation notes ---------- */
+    .note-layout { min-width: 0; }
+    .note-content { min-width: 0; }
+    .note-layout.note-open {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 288px;
+      gap: 24px;
+      align-items: start;
+    }
+    .note-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      min-height: 44px;
+      font-family: var(--font-label); font-size: var(--text-xs); font-weight: 700;
+      color: var(--accent); text-decoration: none; white-space: nowrap;
+      transition: color var(--ease), transform var(--ease);
+    }
+    .note-link svg { width: 15px; height: 15px; }
+    .note-link span { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .note-link:hover { color: var(--accent-deep); }
+    .note-link:active { transform: translateY(1px); }
+    .note-link[aria-expanded="true"] { color: var(--accent-deep); }
+    .note-link[aria-expanded="true"] span { text-decoration-thickness: 2px; }
+    .note-drawer {
+      align-self: start; min-width: 0;
+      padding: 8px 14px 14px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--accent);
+      animation: note-drawer-in 200ms ease both;
+    }
+    .note-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 8px; margin-bottom: 2px;
+    }
+    .note-kicker {
+      font-family: var(--font-label); font-size: var(--text-xs);
+      font-weight: 700; color: var(--accent);
+    }
+    .note-close {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 44px; height: 44px; margin-right: -10px;
+      color: var(--ink-2);
+      transition: color var(--ease), background var(--ease);
+    }
+    .note-close:hover { color: var(--ink); background: var(--bg); }
+    .note-close:active { background: var(--line); }
+    .note-close svg { width: 18px; height: 18px; }
+    .note-title {
+      margin-top: 2px;
+      font-size: var(--text-lg); line-height: 1.2; letter-spacing: -0.015em;
+      font-weight: 600; color: var(--ink);
+    }
+    .note-body { display: grid; gap: 8px; margin-top: 8px; }
+    .note-body p {
+      font-size: var(--text-sm); line-height: 1.45; color: var(--ink-2);
+      text-wrap: pretty;
+    }
+    @keyframes note-drawer-in {
+      from { opacity: 0; transform: translateX(8px); }
+      to { opacity: 1; transform: none; }
+    }
+    @media (max-width: 1240px) {
+      .note-layout.note-open { grid-template-columns: 1fr; gap: 14px; }
+    }
+
     /* ---------- Shortlist ---------- */
     .mandate {
+      padding-block: 22px 16px;
+      border-bottom: 2px solid var(--ink);
+    }
+    .mandate-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr) 380px;
       gap: 28px;
       align-items: end;
-      padding-block: 22px 16px;
-      border-bottom: 2px solid var(--ink);
+    }
+    .mandate-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 8px 12px; flex-wrap: wrap;
     }
     .mandate h1 {
       margin-top: 4px;
@@ -351,7 +422,7 @@
       .row-case { grid-column: 1; }
       .row-scope { grid-column: 2; grid-row: 1 / span 2; padding-top: 16px; }
       .row-cta { grid-column: 2; grid-row: 3; justify-self: start; padding-left: 0; }
-      .mandate { grid-template-columns: 1fr; gap: 14px; }
+      .mandate-grid { grid-template-columns: 1fr; gap: 14px; }
       .mandate-meta {
         border-left: 0; padding-left: 0; max-width: 640px;
         border-top: 1px solid var(--line); padding-top: 10px;
@@ -427,6 +498,11 @@
       margin-bottom: 10px;
       font-size: var(--text-xl); line-height: 1.15; letter-spacing: -0.015em; font-weight: 600;
     }
+    .sec-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 2px;
+    }
+    .sec-head .sec-title { margin-bottom: 0; }
 
     .table-scroll { overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
     .table-scroll.scrollable:not(.at-end),
@@ -846,6 +922,51 @@
       "PE / lender reporting"
     ];
 
+    const ANNOTATIONS = {
+      mandate: {
+        title: "Where the mandate priorities come from",
+        body: [
+          "The three priorities were set with the search committee at kickoff: margin resilience, acquisition integration, and recapitalization readiness.",
+          "They apply to every candidate and order the evidence in each dossier. Interview probes follow the same order so answers compare across the shortlist."
+        ]
+      },
+      record: {
+        title: "Dates, titles, and scope",
+        body: [
+          "Dates and titles follow the candidate's CV and LinkedIn profile; reference checks have not yet confirmed them.",
+          "The scope column records the remit the candidate owned directly, separate from roles where they advised or contributed."
+        ]
+      },
+      evidence: {
+        title: "How evidence figures are stated",
+        body: [
+          "Figures are candidate-stated and rounded; they have not been audited.",
+          "Where a change is shown, the first figure is the starting point at entry and the second is the latest reported point in the stated period. Supporting statements will be requested during diligence."
+        ]
+      },
+      exposure: {
+        title: "Reading the exposure ratings",
+        body: [
+          "Core means direct ownership of the lever in a recent CFO role. Working means line oversight or a lead role in a programme that touched the lever. Limited means exposure through reporting, advisory work, or adjacent scope.",
+          "Ratings come from interview evidence and references, not a scored test."
+        ]
+      },
+      terms: {
+        title: "Compensation and availability",
+        body: [
+          "Compensation is as stated by the candidate and has not been verified.",
+          "Location, travel, and start timing reflect current expectations at the time of the interview; confirm them before a final offer."
+        ]
+      },
+      watch: {
+        title: "Watch-outs are working hypotheses",
+        body: [
+          "Each watch-out names a question the evidence leaves open, not a finding.",
+          "The diligence list below names the reference or check that would resolve it before a decision."
+        ]
+      }
+    };
+
     const CANDIDATES = [
       {
         id: "elena-marquez",
@@ -1226,6 +1347,81 @@
     const depthClass = v => v === "Core" ? "depth-core" : v === "Working" ? "depth-working" : "depth-limited";
     const depthTag = v => `<span class="depth ${depthClass(v)}">${esc(v)}</span>`;
     const bar = pct => `<div class="bar" aria-hidden="true"><span style="width:${pct}%"></span></div>`;
+    const noteIcon = '<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 2.5h6.5L13 6v7.5H3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.5 2.5V6H13M5 8.5h6M5 11h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    const closeIcon = '<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>';
+    const noteLink = id => {
+      const note = ANNOTATIONS[id];
+      if (!note) return "";
+      return `<a class="note-link" href="#note-${id}" data-action="toggle-note" data-note="${id}" aria-expanded="false" aria-controls="note-${id}">${noteIcon}<span>Note</span></a>`;
+    };
+    const noteDrawer = id => {
+      const note = ANNOTATIONS[id];
+      if (!note) return "";
+      return `
+        <aside class="note-drawer" id="note-${id}" data-note-panel="${id}" aria-labelledby="note-${id}-title" hidden>
+          <div class="note-head">
+            <span class="note-kicker">Agency note</span>
+            <button class="note-close" type="button" data-action="close-note" aria-label="Close note">${closeIcon}</button>
+          </div>
+          <h3 class="note-title" id="note-${id}-title">${esc(note.title)}</h3>
+          <div class="note-body">${note.body.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+        </aside>
+      `;
+    };
+
+    /* One open annotation note at a time, owned by its section. */
+    let openNoteId = null;
+    let noteObserver = null;
+    const noteStacked = window.matchMedia("(max-width: 1240px)");
+
+    function syncNoteHeights() {
+      $$(".note-layout.note-open").forEach(layout => {
+        const content = $(".note-content", layout);
+        const panel = $(".note-drawer", layout);
+        if (!content || !panel) return;
+        content.style.paddingBottom = "";
+        if (noteStacked.matches || panel.hidden) return;
+        const extra = panel.getBoundingClientRect().height - content.getBoundingClientRect().height;
+        if (extra > 0.5) content.style.paddingBottom = `${Math.ceil(extra)}px`;
+      });
+    }
+    function observeActiveNote() {
+      if (!("ResizeObserver" in window)) return;
+      if (!noteObserver) noteObserver = new ResizeObserver(syncNoteHeights);
+      noteObserver.disconnect();
+      $$(".note-layout.note-open").forEach(layout => noteObserver.observe(layout));
+    }
+    function closeNote(restoreFocus, id = openNoteId) {
+      if (!id) return;
+      const layout = $(`.note-layout[data-note-layout="${id}"]`);
+      const panel = $(`#note-${id}`);
+      const link = $(`.note-link[data-note="${id}"]`);
+      if (layout) {
+        layout.classList.remove("note-open");
+        const content = $(".note-content", layout);
+        if (content) content.style.paddingBottom = "";
+      }
+      if (panel) panel.hidden = true;
+      if (link) link.setAttribute("aria-expanded", "false");
+      if (openNoteId === id) openNoteId = null;
+      observeActiveNote();
+      if (restoreFocus && link) link.focus({ preventScroll: true });
+    }
+    function openNote(id) {
+      if (!ANNOTATIONS[id]) return;
+      if (openNoteId === id) { closeNote(true); return; }
+      if (openNoteId) closeNote(false);
+      const layout = $(`.note-layout[data-note-layout="${id}"]`);
+      const panel = $(`#note-${id}`);
+      const link = $(`.note-link[data-note="${id}"]`);
+      if (!layout || !panel || !link) return;
+      openNoteId = id;
+      layout.classList.add("note-open");
+      panel.hidden = false;
+      link.setAttribute("aria-expanded", "true");
+      syncNoteHeights();
+      observeActiveNote();
+    }
 
     function parseRoute() {
       const hash = location.hash || "#/";
@@ -1300,15 +1496,25 @@
       return `
         <div class="shortlist-view">
           <section class="mandate wrap" aria-labelledby="view-heading">
-            <div>
-              <p class="kicker">CFO search · Shortlist · 4 candidates</p>
-              <h1 id="view-heading" tabindex="-1">Chief Financial Officer</h1>
-              <p class="mandate-client">Harborline Pharmacy Group<span class="sep">·</span>Retail, specialty &amp; infusion pharmacy<span class="sep">·</span>$2.4B revenue · 340 sites</p>
+            <div class="note-layout" data-note-layout="mandate">
+              <div class="note-content">
+                <div class="mandate-grid">
+                  <div>
+                    <div class="mandate-head">
+                      <p class="kicker">CFO search · Shortlist · 4 candidates</p>
+                      ${noteLink("mandate")}
+                    </div>
+                    <h1 id="view-heading" tabindex="-1">Chief Financial Officer</h1>
+                    <p class="mandate-client">Harborline Pharmacy Group<span class="sep">·</span>Retail, specialty &amp; infusion pharmacy<span class="sep">·</span>$2.4B revenue · 340 sites</p>
+                  </div>
+                  <dl class="mandate-meta">
+                    <div><dt>Mandate</dt><dd>Margin resilience · acquisition integration · recapitalization readiness</dd></div>
+                    <div><dt>File</dt><dd>December 2026 · Arden &amp; Vale</dd></div>
+                  </dl>
+                </div>
+              </div>
+              ${noteDrawer("mandate")}
             </div>
-            <dl class="mandate-meta">
-              <div><dt>Mandate</dt><dd>Margin resilience · acquisition integration · recapitalization readiness</dd></div>
-              <div><dt>File</dt><dd>December 2026 · Arden &amp; Vale</dd></div>
-            </dl>
           </section>
           <section class="shortlist wrap" aria-label="Candidate shortlist">
             <div class="row-head" aria-hidden="true">
@@ -1382,33 +1588,73 @@
             </header>
 
             <section class="dossier-section" aria-labelledby="sec-record">
-              <h2 class="sec-title" id="sec-record">Record</h2>
-              <div class="table-scroll scroll-x" tabindex="0" role="region" aria-label="Employment record">
-                <table class="record-table">
-                  <thead><tr><th scope="col">Years</th><th scope="col">Role</th><th scope="col">Scope</th></tr></thead>
-                  <tbody>${record}</tbody>
-                </table>
+              <div class="note-layout" data-note-layout="record">
+                <div class="note-content">
+                  <div class="sec-head">
+                    <h2 class="sec-title" id="sec-record">Record</h2>
+                    ${noteLink("record")}
+                  </div>
+                  <div class="table-scroll scroll-x" tabindex="0" role="region" aria-label="Employment record">
+                    <table class="record-table">
+                      <thead><tr><th scope="col">Years</th><th scope="col">Role</th><th scope="col">Scope</th></tr></thead>
+                      <tbody>${record}</tbody>
+                    </table>
+                  </div>
+                </div>
+                ${noteDrawer("record")}
               </div>
             </section>
 
             <section class="dossier-section" aria-labelledby="sec-evidence">
-              <h2 class="sec-title" id="sec-evidence">Evidence</h2>
-              ${evidence}
+              <div class="note-layout" data-note-layout="evidence">
+                <div class="note-content">
+                  <div class="sec-head">
+                    <h2 class="sec-title" id="sec-evidence">Evidence</h2>
+                    ${noteLink("evidence")}
+                  </div>
+                  ${evidence}
+                </div>
+                ${noteDrawer("evidence")}
+              </div>
             </section>
 
             <section class="dossier-section" aria-labelledby="sec-exposure">
-              <h2 class="sec-title" id="sec-exposure">Pharmacy finance exposure</h2>
-              <div class="exposure-grid">${exposure}</div>
+              <div class="note-layout" data-note-layout="exposure">
+                <div class="note-content">
+                  <div class="sec-head">
+                    <h2 class="sec-title" id="sec-exposure">Pharmacy finance exposure</h2>
+                    ${noteLink("exposure")}
+                  </div>
+                  <div class="exposure-grid">${exposure}</div>
+                </div>
+                ${noteDrawer("exposure")}
+              </div>
             </section>
 
             <section class="dossier-section" aria-labelledby="sec-terms">
-              <h2 class="sec-title" id="sec-terms">Terms &amp; scope</h2>
-              <dl class="terms-grid">${terms}</dl>
+              <div class="note-layout" data-note-layout="terms">
+                <div class="note-content">
+                  <div class="sec-head">
+                    <h2 class="sec-title" id="sec-terms">Terms &amp; scope</h2>
+                    ${noteLink("terms")}
+                  </div>
+                  <dl class="terms-grid">${terms}</dl>
+                </div>
+                ${noteDrawer("terms")}
+              </div>
             </section>
 
             <section class="dossier-section" aria-labelledby="sec-watch">
-              <h2 class="sec-title" id="sec-watch">Watch-outs</h2>
-              <ul class="watch-list">${c.watchouts.map(w => `<li>${esc(w)}</li>`).join("")}</ul>
+              <div class="note-layout" data-note-layout="watch">
+                <div class="note-content">
+                  <div class="sec-head">
+                    <h2 class="sec-title" id="sec-watch">Watch-outs</h2>
+                    ${noteLink("watch")}
+                  </div>
+                  <ul class="watch-list">${c.watchouts.map(w => `<li>${esc(w)}</li>`).join("")}</ul>
+                </div>
+                ${noteDrawer("watch")}
+              </div>
             </section>
 
             <section class="dossier-section" aria-labelledby="sec-diligence">
@@ -1531,6 +1777,8 @@
 
     /* ---------- App ---------- */
     function render() {
+      openNoteId = null;
+      if (noteObserver) noteObserver.disconnect();
       const hash = location.hash || "#/";
       $$(".side-link").forEach(a => {
         const active = a.dataset.nav === "shortlist"
@@ -1590,6 +1838,10 @@
         render();
         const btn = $(`.col-btn[data-id="${id}"]`);
         if (btn) btn.focus();
+      } else if (action === "toggle-note") {
+        openNote(el.dataset.note);
+      } else if (action === "close-note") {
+        closeNote(true);
       }
     }
 
@@ -1602,6 +1854,7 @@
       const el = event.target.closest("[data-action]");
       if (!el) return;
       if (el.disabled || el.getAttribute("aria-disabled") === "true") return;
+      if (el.tagName === "A") event.preventDefault();
       handleAction(el.dataset.action, el);
     });
 
@@ -1625,6 +1878,11 @@
         closeNav(true);
         return;
       }
+      if (openNoteId) {
+        event.preventDefault();
+        closeNote(true);
+        return;
+      }
       if (route.view === "candidate" || route.view === "compare") {
         event.preventDefault();
         navigate("#/");
@@ -1637,6 +1895,8 @@
       el.classList.toggle("at-end", el.scrollLeft + el.clientWidth >= el.scrollWidth - 1);
     }, true);
     window.addEventListener("resize", syncScrollCues);
+    window.addEventListener("resize", syncNoteHeights);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncNoteHeights);
 
     const skipLink = $(".skip-link");
     if (skipLink) {
