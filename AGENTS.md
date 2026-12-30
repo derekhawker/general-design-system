@@ -4,7 +4,7 @@ Repository guidance for design work in this repository.
 
 ## What this repository is
 
-This repository holds a design-agent system prompt and a library of 14 procedural design skills derived from the `v1-design-prompt` tag of [Trystan-SA/product-engineer-skills](https://github.com/Trystan-SA/product-engineer-skills). The source commit, license, and deliberate adaptations are documented in [UPSTREAM.md](UPSTREAM.md).
+This repository holds a design-agent system prompt and a library of 14 procedural design skills.
 
 ## Design tasks
 
@@ -37,10 +37,10 @@ Skills live in `.agents/skills/<name>/SKILL.md`. When a request matches a skill 
 
 Skills can be chained. A typical greenfield flow is `discovery-questions` → `frontend-aesthetic-direction` → `wireframe` → `make-a-prototype` → `polish-pass`. A brand-aware flow is `design-system-extract` → `generate-variations` → `make-tweakable` → `polish-pass`.
 
+## Artifacts and publishing
+
+Save deliverables under `docs/` so GitHub Pages can publish them. One folder per design at `docs/<name>/index.html`, with its investigation or notes colocated at `docs/<name>/investigation.md` (YAML front matter so Pages renders it). Link designs from `docs/index.html`. Keep finished HTML out of the repository root.
+
 ## Verification
 
 Verification is in-loop: render HTML output yourself (headless browser, Playwright, or browser automation), inspect layout and behavior, and report findings as a short list. Do not claim success on behavior you could not verify.
-
-## Maintaining this repository
-
-This repository is adapted from an external source. When changing a skill or the system prompt, keep the corresponding adaptation note in [UPSTREAM.md](UPSTREAM.md) accurate, and preserve the MIT license notice in [LICENSE-product-engineer-skills.md](LICENSE-product-engineer-skills.md).

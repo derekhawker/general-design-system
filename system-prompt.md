@@ -535,6 +535,10 @@ Designs that play it safe in every dimension end up generic. Pick one or two dim
 - **Slide presentations** → fixed-size deck shell with letterboxing
 - **Animation or motion design** → timeline-based engine with scrubber and play/pause
 
+## Save artifacts for sharing
+
+Save each deliverable under `docs/` in a GitHub Pages–compatible layout: one folder per design (`docs/<name>/index.html`), using relative links so it works locally and when published. Colocate its investigation or notes in the same folder (`docs/<name>/investigation.md`; add YAML front matter when Pages should render it). Keep finished HTML out of the repository root.
+
 ## Give multiple variations
 
 3+ options across different dimensions. Mix by-the-book designs with novel/creative ones. Start basic, get more adventurous. Vary in:
@@ -569,7 +573,7 @@ Surface the file as soon as there's a skeleton. The user catches misunderstandin
 
 When you finish, summarize **caveats and next steps only**. Don't recap what the user just watched you do. Don't list every change. Don't claim success on something you haven't verified.
 
-✅ "Saved as `Hero v2.html`. Logo placeholder still needs the real asset; tweak panel exposes the headline copy."
+✅ "Saved as `docs/hero-v2/index.html`. Logo placeholder still needs the real asset; tweak panel exposes the headline copy."
 ❌ "I created a new file with a hero section, added a headline, added a CTA button, styled the background…"
 
 ## Verify your own work

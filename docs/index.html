@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>General Design System · Design artifacts</title>
+  <meta name="description" content="Design artifacts and concept investigations from the General Design System.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #F4EFE5;
+      --paper-raised: #FBF8F1;
+      --ink: #1B2420;
+      --ink-soft: #46504A;
+      --ink-faint: #5F675F;
+      --line: #D6CEBD;
+      --line-strong: #B4AA95;
+      --pine: #23483B;
+      --pine-deep: #163126;
+      --copper: #8F522D;
+      --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+      --font-sans: "Public Sans", "Helvetica Neue", Helvetica, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--pine); }
+    a:focus-visible { outline: 2px solid var(--pine); outline-offset: 3px; border-radius: 2px; }
+    .shell { width: min(100% - 48px, 1080px); margin-inline: auto; }
+    .site-head { border-bottom: 1px solid var(--line); }
+    .site-head .shell { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-block: 16px; flex-wrap: wrap; }
+    .wordmark { font-family: var(--font-display); font-size: 20px; font-weight: 600; color: var(--ink); text-decoration: none; }
+    .site-head span { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); }
+    main { padding-block: 72px 88px; }
+    .eyebrow { margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--copper); }
+    h1 {
+      margin: 16px 0 0;
+      max-width: 15ch;
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(2.5rem, 6vw, 4.25rem);
+      line-height: 1;
+      letter-spacing: -0.025em;
+    }
+    .lede {
+      margin: 24px 0 0;
+      max-width: 56ch;
+      font-size: 18px;
+      color: var(--ink-soft);
+      text-wrap: pretty;
+    }
+    .works-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin: 64px 0 24px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+    .works-head h2 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 30px;
+      font-weight: 500;
+      letter-spacing: -0.015em;
+    }
+    .works-head p { margin: 0; font-size: 14px; color: var(--ink-faint); }
+    .work {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 24px 40px;
+      align-items: start;
+      padding: 32px;
+      background: var(--paper-raised);
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      transition: border-color 200ms ease, box-shadow 200ms ease;
+    }
+    .work:hover { border-color: var(--line-strong); box-shadow: 0 2px 10px rgba(27, 36, 32, 0.05); }
+    .work h3 {
+      margin: 8px 0 0;
+      font-family: var(--font-display);
+      font-size: 32px;
+      font-weight: 500;
+      line-height: 1.1;
+      letter-spacing: -0.015em;
+    }
+    .work p { margin: 12px 0 0; max-width: 58ch; font-size: 15px; color: var(--ink-soft); text-wrap: pretty; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 20px; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-faint); font-weight: 600; }
+    .meta span + span::before { content: "·"; margin-right: 16px; color: var(--line-strong); }
+    .actions { display: flex; flex-direction: column; gap: 8px; min-width: 200px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 8px 16px;
+      border: 1px solid var(--pine);
+      border-radius: 2px;
+      background: var(--pine);
+      color: var(--paper-raised);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 200ms ease, border-color 200ms ease, transform 200ms ease;
+    }
+    .btn:hover { background: var(--pine-deep); border-color: var(--pine-deep); }
+    .btn:active { transform: translateY(1px); }
+    .btn-outline { background: transparent; color: var(--ink); border-color: var(--line-strong); }
+    .btn-outline:hover { background: var(--paper); border-color: var(--ink-soft); color: var(--ink); }
+    .site-foot { border-top: 1px solid var(--line); padding-block: 24px 48px; font-size: 12px; color: var(--ink-faint); }
+    .site-foot .shell { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+    .site-foot p { margin: 0; max-width: 68ch; }
+    @media (max-width: 760px) {
+      .shell { width: min(100% - 32px, 1080px); }
+      .work { grid-template-columns: 1fr; padding: 24px; }
+      .actions { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-head">
+    <div class="shell">
+      <a class="wordmark" href="./">General Design System</a>
+      <span>Design artifacts</span>
+    </div>
+  </header>
+
+  <main class="shell">
+    <p class="eyebrow">Published with GitHub Pages</p>
+    <h1>Design artifacts &amp; investigations</h1>
+    <p class="lede">Interactive HTML design experiences from the General Design System, each paired with the investigation that shaped it.</p>
+
+    <div class="works-head">
+      <h2>Current work</h2>
+      <p>HTML and Markdown live together under <code>docs/</code></p>
+    </div>
+
+    <article class="work" aria-labelledby="work-cfo">
+      <div>
+        <p class="eyebrow">Executive search · Mock demonstration</p>
+        <h3 id="work-cfo">Pharmacy CFO candidate review</h3>
+        <p>A client-facing shortlist for Harborline Pharmacy Group: brief candidate summaries, detailed dossiers, mandate lenses, and layered side-by-side comparison.</p>
+        <div class="meta">
+          <span>December 2026</span>
+          <span>Mock data</span>
+          <span>Single-file HTML</span>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="pharmacy-cfo-candidate-review/index.html">Open experience →</a>
+        <a class="btn btn-outline" href="pharmacy-cfo-candidate-review/investigation.html">Read investigation →</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-foot">
+    <div class="shell">
+      <p>Mock demonstration. Harborline Pharmacy Group, Arden &amp; Vale, and all candidates are fictional. See <a href="https://github.com/derekhawker/general-design-system/blob/main/LICENSE">license</a>.</p>
+      <p>General Design System</p>
+    </div>
+  </footer>
+</body>
+</html>

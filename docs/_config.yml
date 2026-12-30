@@ -1,0 +1,10 @@
+title: General Design System
+description: HTML design artifacts and their investigations, published with GitHub Pages.
+markdown: kramdown
+
+kramdown:
+  input: GFM
+  auto_ids: true
+
+exclude:
+  - README.md

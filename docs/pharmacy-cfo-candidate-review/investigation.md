@@ -1,4 +1,11 @@
+---
+layout: default
+title: "Concept investigation — Pharmacy CFO candidate review"
+---
+
 # Concept investigation: client-facing pharmacy CFO candidate review
+
+[Open the candidate review experience](./index.html) · [All design artifacts](../)
 
 Prepared for the ticket "Design a client-facing pharmacy CFO candidate review experience". Desk research conducted December 2026.
 
