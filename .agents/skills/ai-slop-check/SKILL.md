@@ -9,6 +9,8 @@ Review the current design for the visual tropes that signal "AI-generated templa
 
 Each rule is **positive-first**: the default to reach for, then the patterns to detect and replace. At write-time, bias toward the default; at review-time, scan for the detection patterns.
 
+The full catalogue with tells, rationale, and replacements lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Check every pattern there; the rules below are the standing checklist.
+
 ## Phase 1: Identify the surface
 
 Review the HTML/CSS file the user just edited or asked about; otherwise files modified this session; if unclear, ask. Read the file and skim referenced CSS, tokens, and component files so you can resolve actual values.
@@ -100,6 +102,24 @@ Apply each rule below in a single pass — these patterns are obvious enough tha
 **Default:** sentence case for section headings, table headers, navigation, buttons, and labels; hierarchy from size, weight, color, and position.
 
 **Detect & replace:** uppercase section headings, tracked uppercase eyebrows, all-caps nav items, table headers, buttons, and labels (`text-transform: uppercase` with wide letter-spacing). This is a stock AI-design tell and slows reading. Keep capitals only for acronyms or an explicit brand rule.
+
+### 15. Over-numbering
+
+**Default:** unnumbered headings, lists, and names. Use a number only when it carries real sequence or navigation context ("Candidate 3 of 4", a genuine step order).
+
+**Detect & replace:** decorative `01`–`07` section prefixes, numbered counters on short question or bullet lists, and index numbers beside every candidate or row in sidebars and summary tables. They imply order and priority that do not exist and add dashboard-style noise.
+
+### 16. Over-padded modern layout and giant headings in working documents
+
+**Default:** compact density suited to the artifact — tighter gutters and rows, measured display sizes, content near the top. Working documents (shortlists, dossiers, memos, briefs) should feel dense and scannable, not airy.
+
+**Detect & replace:** 48–64px gutters, 64px bars, 80px section bottoms, 28–32px row padding, or 48–70px hero/display headings in a decision document. Tighten spacing and headings; keep the 14px type floor.
+
+### 17. Brand and font mismatch, surface-level reference copying
+
+**Default:** when aligning to a brand or reference site, extract its exact families, weights, palette, and tone. Borrow what fits the artifact's form and skip the rest.
+
+**Detect & replace:** loading or assigning families the brand does not use; importing the reference's logo/monogram/photography/uppercase habits/heavy chrome into a document where they fight the job; palette drift to invented blues or warm tones. Record what was borrowed and what was deliberately skipped.
 
 ## Phase 3: Fix and summarize
 

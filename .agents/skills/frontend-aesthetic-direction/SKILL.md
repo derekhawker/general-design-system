@@ -7,6 +7,8 @@ description: Establish and document a concrete aesthetic direction (typography, 
 
 Establish an aesthetic direction (typography, color, density, mood, component style) when the user is designing without an existing brand or design system. Use this **before** hi-fi work in a greenfield context: mocking hi-fi from scratch without committing to an aesthetic is the fastest path to AI-template output. Pick a direction first, then design within it.
 
+The shared catalogue of slop patterns — template tells, density traps, numbering overuse, type and color defaults — lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Check the direction against it before going hi-fi.
+
 ## Phase 1: Confirm there's truly no existing context
 
 Double-check: no brand guide, no existing app or product to match, no reference site the user wants to mimic, no partial design system in the codebase. If any exist, **stop and use them** — aesthetic direction is for true greenfield. If the user has a brand and forgot to attach it, ask for it before proceeding.
@@ -39,7 +41,7 @@ Then pick: a primary brand color (with light/dark variants), at most one accent,
 
 ### Density
 
-Pick a spacing scale (4px or 8px base) and a density — tight (compact dashboards, dense data UIs), normal (typical product UI), or loose (editorial, marketing, premium, generous whitespace). Density is felt as much as seen.
+Pick a spacing scale (4px or 8px base) and a density — tight (compact dashboards, dense data UIs), normal (typical product UI), or loose (editorial, marketing, premium, generous whitespace). Density is felt as much as seen. Match it to the artifact: working documents (shortlists, dossiers, memos, briefs) run compact with tight gutters, close rows, and measured display sizes — not modern-SaaS air or hero-scale headings. State explicitly which slop defaults you are avoiding.
 
 ### Border radius and shadow
 

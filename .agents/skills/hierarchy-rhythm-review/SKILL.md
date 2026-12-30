@@ -7,6 +7,8 @@ description: Review a design's visual hierarchy and rhythm—primary/secondary/t
 
 Review the current design for visual hierarchy and rhythm — the two qualities that most distinguish "intentional" from "AI-generated" — and fix issues found. **Hierarchy guides the eye** (what gets looked at first, second, third); **rhythm makes the design feel intentional** (repetition with strategic variation). When they're right, the design feels effortless to scan.
 
+The full catalogue of slop patterns, including numbering, density, and brand-mismatch tells, lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Use it alongside this review.
+
 ## Phase 1: Identify the surface
 
 Review the HTML/CSS file the user just edited or asked about; otherwise the most recently modified design file; if unclear, ask. Read the file and its referenced styles, and note the medium (slide / page / mobile / dashboard) — the rules vary by context.
@@ -42,9 +44,11 @@ For the document as a whole:
 6. **Section structure.** Sections visually distinguishable (background change, divider, padding shift) but consistently so. Flag no separation and too many separation styles.
 7. **Alignment.** Flag elements off-grid by a few pixels — inconsistent margins rather than intentional offset.
 8. **Repeated-label count.** One repeated pattern is rhythm; repeated labels inside every block (label + heading + bullets + note) is noise. Count the nested labels per block.
-9. **Density match.** Decision documents may be dense and scannable; flag marketing-page whitespace around thin content, and flag dense prose where a table belongs.
+9. **Density match.** Decision documents may be dense and scannable; flag marketing-page whitespace around thin content, and flag dense prose where a table belongs. Flag airy modern-SaaS spacing in a working document — 48–64px gutters, 64px bars, 80px section bottoms, 28–32px row padding — and hero-sized headings (48px+). Compact legal-brief density means tight gutters, close row/section rhythm, and measured display headings; density comes from spacing, not smaller type.
 10. **Legibility floor.** Flag every computed font size below 14px; 10–12px is always a defect and 13px is only for rare non-essential microcopy. Labels, navigation, metadata, and table headers are 14px minimum; dense table cells and secondary copy 15px; body copy 16px. When a larger size breaks a layout, widen the column, wrap, or stack — never shrink back.
 11. **Case discipline.** Section headings, table headers, navigation, and labels belong in sentence case. Flag uppercase section headings, tracked uppercase eyebrows, and all-caps labels as AI-template tells; remove `text-transform: uppercase` unless the brand explicitly requires it.
+12. **Numbering discipline.** Numbers imply sequence or priority. Flag decorative section prefixes (`01`–`07`), numbered counters on short bullet/question lists, and index numbers beside every candidate or row. Keep numbers only for real order or navigation context ("Candidate 3 of 4").
+13. **Brand and reference fidelity.** Compare the artifact's families, weights, palette, and tone against the brand or reference it claims to follow. Flag loaded families the source does not use, drift to invented colors, or copied surface marks that fight the artifact's form; note what was intentionally skipped.
 
 ## Phase 3: Aggregate and fix
 
@@ -55,6 +59,9 @@ Aggregate findings from both passes, then fix directly:
 - Flat hierarchy → introduce contrast (bigger headlines, more prominent primary CTA, consistently neutral body)
 - Reversed hierarchy → swap the signals (mute the loud unimportant element, reposition the buried primary)
 - Monotony → introduce one strategic break; chaos → consolidate to the strongest pattern
+- Over-padded modern spacing or giant display headings in a working document → tighten gutters, rows, section rhythm, and display sizes while keeping the type floor
+- Over-numbering → drop decorative section/list/candidate prefixes; keep only meaningful route or sequence context
+- Brand/font mismatch → use the source's actual families and palette; skip marks and chrome that don't fit
 
 For ambiguous cases, lean toward the more aggressive hierarchy — too-strong is easier to dial back than too-weak to dial up.
 

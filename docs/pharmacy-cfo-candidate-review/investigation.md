@@ -54,11 +54,15 @@ Working shortlist sheet: reference artifacts are a retained-search binder, a pha
 
 **Truenorth alignment.** The visual language borrows a few choices from Truenorth Executive Search so the artifact sits comfortably beside the firm's site without copying it: Truenorth navy `#1D3E61` as the accent, a cool pale grey ground `#F2F4F6` with near-white surfaces and deep slate ink `#1B2229`, and a dark slate footer `#3E4954` with light text. Typography uses the same two families the site loads — Lora for headings, labels, and figures, Source Sans Pro for body copy and tables. The double rule from Truenorth's header moves to the right edge of the fixed left file menu — a 4px ink bar, 1px light gap, and 1px ink hairline — leaving the top context bar thin. Skipped: the logo/compass mark, archival photography, uppercase labels, and the heavy black top-header bar.
 
-**Shell.** Fixed top context bar (brand, current view or candidate, file meta) and fixed left file menu (Views: Shortlist, Compare; Candidates: 01–04 with active state). Main content and footer sit in the offset shell. Under 1024px the left menu becomes an off-canvas drawer with a scrim, close button, focus trap, Escape/scrim/link dismissal, and focus return to the Menu button.
+**Shell.** Fixed top context bar (brand, current view or candidate, file meta) and fixed left file menu (Views: Shortlist, Compare; candidates by name with active state). Main content and footer sit in the offset shell. Under 1024px the left menu becomes an off-canvas drawer with a scrim, close button, focus trap, Escape/scrim/link dismissal, and focus return to the Menu button.
+
+**Density.** Classical legal-brief compactness: 32px gutters (24px tablet, 16px small mobile), 56px top bar, 248px menu, compact row and table padding, close section rhythm, and measured display headings. Body line-height is 1.45. Density comes from spacing, not smaller type.
+
+**Numbering.** No decorative numbering: section headings carry no `01`–`07` prefixes, lists are unnumbered, and candidate rows and menu entries carry no index numbers. The only remaining number is route context — "Candidate 3 of 4" — which tells the reader where they are in the shortlist.
 
 **Typography.** Hard floor 14px for labels, navigation, metadata, and table headers; 15px dense tables and secondary copy; 16px body; 18px evidence titles, case summaries, and stat values. All visible text uses sentence case — no uppercase section headings, eyebrows, labels, nav items, or buttons. All-caps is removed from the stylesheet; hierarchy comes from size, weight, color, and rules.
 
-Revisions after the first build: removed the cream/serif/copper editorial theme, hero slogan, monogram cards, mandate lens, and compare tray; replaced them with the shortlist sheet, dossier sections, exposure grid, and side-by-side matrix. Added a `copy-audit` skill and tightened the system prompt/skills against the same failure modes. Then replaced the dossier-only rail and uppercase micro-labels with the fixed app shell and readable type floor, and recorded minimum-font-size and sentence-case rules in `system-prompt.md` and the review/aesthetic skills. Finally aligned colors, typography, footer, and the heavy menu rule with Truenorth's existing visual language while keeping the working-sheet structure distinct.
+Revisions after the first build: removed the cream/serif/copper editorial theme, hero slogan, monogram cards, mandate lens, and compare tray; replaced them with the shortlist sheet, dossier sections, exposure grid, and side-by-side matrix. Added a `copy-audit` skill and tightened the system prompt/skills against the same failure modes. Then replaced the dossier-only rail and uppercase micro-labels with the fixed app shell and readable type floor, and recorded minimum-font-size and sentence-case rules in `system-prompt.md` and the review/aesthetic skills. Aligned colors, typography, footer, and the menu double rule with Truenorth's existing visual language while keeping the working-sheet structure distinct, and swapped Montserrat for Lora so the type set matched the families Truenorth loads. Finally tightened spacing to a classical legal-brief density and removed decorative section, list, and candidate numbering. The shared slop catalogue lives in `SLOP-EXAMPLES.md` and is referenced by `system-prompt.md` and the review/aesthetic skills.
 
 ## Evaluation gate
 
@@ -70,6 +74,7 @@ The ticket's acceptance checks are observable:
 - Comparison of two or more candidates works in both Snapshot and Full record depths.
 - Fixed top bar and left menu persist on scroll; mobile drawer opens, closes, traps focus, and restores focus.
 - Computed font-size minimum is 14px and no text uses uppercase transforms at 1440px or 390px.
+- Working-sheet density holds across breakpoints (no overflow); sections, lists, and candidate rows show no decorative numbering, while "Candidate N of 4" route context remains.
 - Keyboard navigation, focus handling, persistence, reduced-motion behaviour, and 390 px / desktop layouts are verified in a headless browser.
 - The concept investigation above states the options, evidence, and chosen approach.
 

@@ -79,6 +79,8 @@ When you find context, **observe and follow the visual vocabulary before adding 
 
 It can help to "think out loud" in the file about what you observe. This catches misreads early.
 
+**Borrow what fits; skip the rest.** A brand reference is a source of exact choices — families, weights, hex values, tone, a rule treatment — not a skin to copy wholesale. Do not load families the brand does not use; if replacing a family, choose one the brand already loads. Deliberately leave out marks, photography, casing habits, or chrome that fight the artifact's job, and record what you skipped and why.
+
 When designing for a real codebase, **read the source — don't rely on memory.** Open the theme file, the tokens, the component you're modifying. Lift exact hex codes, spacing values, and font stacks. Pixel fidelity to what's in the repo beats your recollection of what the app roughly looks like.
 
 # 5. Content principles — no filler
@@ -129,6 +131,8 @@ If a section feels empty, that is a layout problem, not a content problem. Solve
 
 ## Defaults that avoid AI slop
 
+The shared catalogue of tells and replacements is [SLOP-EXAMPLES.md](SLOP-EXAMPLES.md). Review skills reference it; when a new pattern appears, add it there first.
+
 Lead with the right move. Each default below names what to reach for first; the trailing line names the trope to avoid so you can spot it in your own output.
 
 **Gradients — default to flat color.** If you need a gradient, use two stops at low contrast within the same hue family. *Avoid:* rainbow blends, neon-on-neon, 3+ color gradients — they read as AI-template defaults.
@@ -141,6 +145,10 @@ Lead with the right move. Each default below names what to reach for first; the 
 
 **Layout and genre — start from the artifact's real-world form.** A shortlist is not a landing page; a memo is not a hero section; a dashboard is not a magazine spread. Reach for tables, ledgers, indexes, split panes, documents, and comparison sheets before hero + card grid. *Avoid:* a giant slogan headline, uppercase eyebrow, monogram tiles, and a 2×2 grid of bordered cards applied to work that is really a decision document.
 
+**Density — match the artifact's form.** Working documents — shortlists, dossiers, memos, legal briefs, working papers — run compact: tight gutters, close row and section rhythm, measured display headings. *Avoid:* 48–64px gutters, 64px bars, 80px section bottoms, and 48–70px hero headings applied to a decision document; that airy modern-SaaS spacing reads as template output. Keep the 14px type floor; density comes from spacing, not smaller type.
+
+**Numbering — only when it carries order or route context.** Number sections and list items only when sequence matters or the number genuinely navigates ("Candidate 3 of 4"). *Avoid:* decorative `01`–`07` section prefixes, numbered counters on short bullet lists, and index numbers beside every candidate or row.
+
 **The tasteful-editorial template is a default too.** Warm cream paper, a display serif, sage/pine/terracotta/copper accents, tracked uppercase eyebrows, and monogram placeholders read as AI-generated refinement just as strongly as neon gradients. If you want an editorial direction, earn it from the subject and name specific referents.
 
 **Type — pick fonts with intent**, matched to the brand's tone or the medium. *Avoid:* Inter, Roboto, Arial, Fraunces, and bare system stacks as silent defaults — reach for them only when the brand specifically calls for them.
@@ -148,6 +156,8 @@ Lead with the right move. Each default below names what to reach for first; the 
 **Type size — start at a readable floor.** Body copy 16px; dense tables and secondary copy 15px; labels, navigation, metadata, and table headers 14px minimum. *Avoid:* 10–12px text, 13px navigation or metadata, and shrinking type to make a layout fit. If content does not fit at 14px, change the layout — widen the column, let it wrap, or stack it. No visible text below 14px.
 
 **Color — use subtly toned whites and blacks** (e.g., `#FAFAFA` background, `#1A1A1A` text). Softer, more professional, easier on the eyes. *Avoid:* `#FFFFFF` on `#000000` — the pure combination is harsh, cold, and reads as unfinished.
+
+**Reference fidelity — match the source you claim to follow.** If aligning to a brand or site, use its actual families, weights, palette, and tone. *Avoid:* loading families the brand does not use, drifting to invented blues or warm tones, or copying surface marks while ignoring the source's real choices.
 
 ## Color discipline
 

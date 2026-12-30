@@ -2,6 +2,8 @@
 
 Repository guidance for design work in this repository.
 
+The shared catalogue of slop patterns and replacements is [SLOP-EXAMPLES.md](SLOP-EXAMPLES.md). Review skills reference it; add new patterns there first.
+
 ## What this repository is
 
 This repository holds a design-agent system prompt and a library of 15 procedural design skills.
