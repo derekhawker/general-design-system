@@ -39,7 +39,7 @@ Skills can be chained. A typical greenfield flow is `discovery-questions` → `f
 
 ## Artifacts and publishing
 
-Save deliverables under `docs/` so GitHub Pages can publish them. One folder per design at `docs/<name>/index.html`, with its investigation or notes colocated at `docs/<name>/investigation.md` (YAML front matter so Pages renders it). Link designs from `docs/index.html`. Keep finished HTML out of the repository root.
+Save deliverables under `docs/` so GitHub Pages can publish them. One folder per design at `docs/<name>/index.html`, with its investigation or notes colocated at `docs/<name>/investigation.md` (YAML front matter so Pages renders it). Link designs from `docs/index.html`. Keep finished HTML out of the repository root. Preview locally with `npm start`.
 
 ## Verification
 
