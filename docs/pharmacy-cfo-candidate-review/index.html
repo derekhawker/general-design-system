@@ -25,8 +25,9 @@
          working sheet: cool pale gray #F2F4F6 / near-white surface #FBFCFD /
          slate ink #1B2229 / navy accent #1D3E61; amber #9E460E for watch-outs
          only; dark slate footer #3E4954.
-       - Shell rule: thin top rule; heavy 8px ink rule on the right edge of the
-         left file menu — adapted from Truenorth's heavy header rule.
+       - Shell rule: thin top rule; double rule on the right edge of the left
+         file menu — 4px ink bar, 1px gap, 1px ink hairline — adapted from
+         Truenorth's header rule.
        - Edges: square. Rules and tables instead of cards. No monograms, no serif,
          no compass mark, no slogan hero, no meta-copy.
        ========================================================================== */
@@ -146,7 +147,7 @@
       position: fixed; top: var(--top-h); bottom: 0; left: 0;
       width: var(--side-w); z-index: 50;
       background: var(--surface);
-      border-right: 8px solid var(--ink);
+      box-shadow: 4px 0 0 0 var(--ink), 5px 0 0 0 var(--surface), 6px 0 0 0 var(--ink);
       overflow-y: auto;
       padding-bottom: 28px;
     }
