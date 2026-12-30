@@ -1,0 +1,2475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>CFO Shortlist · Harborline Pharmacy Group · Arden &amp; Vale</title>
+  <meta name="description" content="Confidential mock candidate review experience for a pharmacy CFO search: short summaries, detailed dossiers, and layered comparison.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ==========================================================================
+       Aesthetic direction — editorial / fiduciary / composed
+       - Type: Newsreader (display + section titles) + Public Sans (UI, body, data).
+       - Color: warm paper #F4EFE5 / ink #1B2420; deep pine #23483B primary;
+         one copper accent #8F522D used for emphasis and caution markers only.
+       - Density: loose editorial on overview; compact structured data in dossiers.
+       - Radius: 2px. Borders only; one soft shadow on the floating compare tray.
+       - Components: outlined controls by default; pine fill for primary action only.
+       - Imagery: none. Monogram plates stand in for candidate photos on purpose.
+       - Motion: quiet. 200ms ease on state changes; no entrance animations.
+       ========================================================================== */
+    :root {
+      --paper: #F4EFE5;
+      --paper-raised: #FBF8F1;
+      --paper-deep: #EAE3D4;
+      --ink: #1B2420;
+      --ink-soft: #46504A;
+      --ink-faint: #5F675F;
+      --line: #D6CEBD;
+      --line-strong: #B4AA95;
+      --pine: #23483B;
+      --pine-deep: #163126;
+      --pine-wash: #E4EBE4;
+      --copper: #8F522D;
+      --copper-wash: #F2E3D5;
+      --amber: #6E4A10;
+      --amber-wash: #F4E8D2;
+      --tint-a: #E2EAE3;
+      --tint-b: #E1E6EB;
+      --tint-c: #F0E5D5;
+      --tint-d: #EAE3E8;
+      --focus: #1D5A46;
+
+      --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+      --font-sans: "Public Sans", "Helvetica Neue", Helvetica, sans-serif;
+
+      --text-xs: 0.75rem;     /* 12px */
+      --text-sm: 0.875rem;    /* 14px */
+      --text-base: 1rem;      /* 16px */
+      --text-lg: 1.125rem;    /* 18px */
+      --text-xl: 1.25rem;     /* 20px */
+      --text-2xl: 1.5rem;     /* 24px */
+      --text-3xl: 1.875rem;   /* 30px */
+      --text-4xl: 2.375rem;   /* 38px */
+      --text-5xl: 3rem;       /* 48px */
+      --text-6xl: 4rem;       /* 64px */
+
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-5: 24px;
+      --space-6: 32px;
+      --space-7: 40px;
+      --space-8: 56px;
+      --space-9: 72px;
+      --space-10: 96px;
+
+      --radius-sm: 2px;
+      --radius-md: 4px;
+      --shadow-tray: 0 10px 30px rgba(27, 36, 32, 0.16);
+      --ease: 200ms ease;
+      --measure: 68ch;
+      --page-max: 1240px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: var(--text-base);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body.has-tray { padding-bottom: 132px; }
+
+    ::selection { background: var(--pine); color: var(--paper-raised); }
+
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+      border-radius: var(--radius-sm);
+    }
+
+    [tabindex="-1"]:focus { outline: none; }
+
+    h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
+    ul, ol { padding: 0; list-style: none; }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    a { color: var(--pine); }
+
+    .skip-link {
+      position: absolute;
+      left: var(--space-4);
+      top: -100px;
+      z-index: 100;
+      padding: var(--space-3) var(--space-4);
+      background: var(--pine);
+      color: var(--paper-raised);
+      text-decoration: none;
+      border-radius: var(--radius-sm);
+      transition: top var(--ease);
+    }
+    .skip-link:focus { top: var(--space-4); }
+
+    .page {
+      width: min(100% - 48px, var(--page-max));
+      margin-inline: auto;
+    }
+
+    @media (max-width: 640px) {
+      .page { width: min(100% - 32px, var(--page-max)); }
+    }
+
+    /* ---------- Header ---------- */
+    .site-header {
+      border-bottom: 1px solid var(--line);
+      background: var(--paper);
+    }
+    .site-header .page {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      padding-block: var(--space-4);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: var(--space-3);
+      text-decoration: none;
+      min-height: 44px;
+      align-items: center;
+    }
+    .brand-mark {
+      font-family: var(--font-display);
+      font-size: var(--text-xl);
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+      transition: color var(--ease);
+    }
+    .brand:hover .brand-mark { color: var(--pine); }
+    .brand-sub {
+      font-size: var(--text-xs);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+    }
+    .header-meta {
+      display: flex;
+      align-items: center;
+      gap: var(--space-4);
+      font-size: var(--text-xs);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+    }
+    .header-meta .confidential {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      color: var(--copper);
+      font-weight: 600;
+    }
+    .header-meta .dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--copper);
+    }
+    .header-rule { display: none; }
+    @media (max-width: 760px) {
+      .header-meta .mandate-label { display: none; }
+    }
+    @media (max-width: 520px) {
+      .brand-sub { display: none; }
+      .header-meta { font-size: 10px; letter-spacing: 0.08em; }
+    }
+
+    /* ---------- Shared type ---------- */
+    .eyebrow {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--copper);
+    }
+    .label {
+      display: block;
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+    }
+    .serif { font-family: var(--font-display); }
+
+    /* ---------- Buttons & controls ---------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-height: 44px;
+      padding: var(--space-2) var(--space-4);
+      border: 1px solid var(--pine);
+      border-radius: var(--radius-sm);
+      background: var(--pine);
+      color: var(--paper-raised);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      transition: background var(--ease), border-color var(--ease), color var(--ease), transform var(--ease);
+    }
+    .btn:hover { background: var(--pine-deep); border-color: var(--pine-deep); }
+    .btn:active { transform: translateY(1px); }
+    .btn:disabled,
+    .btn[aria-disabled="true"] {
+      background: var(--paper-deep);
+      border-color: var(--line);
+      color: var(--ink-faint);
+      cursor: not-allowed;
+      transform: none;
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--line-strong);
+    }
+    .btn-outline:hover { background: var(--paper-raised); border-color: var(--ink-soft); }
+    .btn-quiet {
+      min-height: 44px;
+      padding: var(--space-2) var(--space-3);
+      border: 1px solid transparent;
+      border-radius: var(--radius-sm);
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink-soft);
+      text-decoration: none;
+      transition: background var(--ease), color var(--ease), border-color var(--ease);
+    }
+    .btn-quiet:hover { background: var(--paper-deep); color: var(--ink); }
+    .btn-quiet:active { transform: translateY(1px); }
+    .btn-sm { min-height: 44px; padding: var(--space-1) var(--space-3); font-size: var(--text-sm); }
+
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      min-height: 44px;
+      color: var(--pine);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      text-decoration: none;
+      background: none;
+      transition: color var(--ease);
+    }
+    .text-link .arrow { transition: transform var(--ease); }
+    .text-link:hover { color: var(--pine-deep); }
+    .text-link:hover .arrow { transform: translateX(3px); }
+    .text-link:active { transform: translateY(1px); }
+
+    .icon { width: 16px; height: 16px; flex: none; }
+
+    .toggle-select {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      min-height: 44px;
+      padding: var(--space-1) var(--space-3);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-sm);
+      background: var(--paper-raised);
+      color: var(--ink-soft);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+      transition: background var(--ease), border-color var(--ease), color var(--ease), transform var(--ease);
+    }
+    .toggle-select:hover { border-color: var(--pine); color: var(--pine); }
+    .toggle-select:active { transform: translateY(1px); }
+    .toggle-select[aria-disabled="true"] {
+      background: var(--paper-deep);
+      border-color: var(--line);
+      color: var(--ink-faint);
+      cursor: not-allowed;
+    }
+    .toggle-select[aria-disabled="true"]:hover { border-color: var(--line); color: var(--ink-faint); }
+    .toggle-select[aria-pressed="true"] {
+      background: var(--pine);
+      border-color: var(--pine);
+      color: var(--paper-raised);
+    }
+    .toggle-select[aria-pressed="true"]:hover { background: var(--pine-deep); border-color: var(--pine-deep); color: var(--paper-raised); }
+    .toggle-select .check { display: none; }
+    .toggle-select[aria-pressed="true"] .plus { display: none; }
+    .toggle-select[aria-pressed="true"] .check { display: block; }
+
+    /* ---------- Overview hero ---------- */
+    .overview { padding-block: var(--space-8) var(--space-9); }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.65fr) minmax(260px, 0.85fr);
+      gap: var(--space-8);
+      align-items: end;
+      padding-bottom: var(--space-7);
+      border-bottom: 1px solid var(--line);
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(2.75rem, 6.2vw, 4.75rem);
+      line-height: 0.98;
+      letter-spacing: -0.025em;
+      margin-top: var(--space-4);
+      max-width: 14ch;
+      text-wrap: balance;
+    }
+    .hero h1 em { font-style: italic; color: var(--pine); }
+    .hero-lede {
+      margin-top: var(--space-5);
+      max-width: 56ch;
+      font-size: var(--text-lg);
+      line-height: 1.6;
+      color: var(--ink-soft);
+      text-wrap: pretty;
+    }
+    .hero-meta {
+      border-top: 2px solid var(--ink);
+      padding-top: var(--space-4);
+      display: grid;
+      gap: var(--space-3);
+    }
+    .hero-meta div {
+      display: grid;
+      grid-template-columns: 88px 1fr;
+      gap: var(--space-3);
+      padding-bottom: var(--space-3);
+      border-bottom: 1px solid var(--line);
+      align-items: baseline;
+    }
+    .hero-meta div:last-child { border-bottom: 0; padding-bottom: 0; }
+    .hero-meta dt {
+      font-size: var(--text-xs);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      font-weight: 600;
+    }
+    .hero-meta dd {
+      font-size: var(--text-sm);
+      line-height: 1.45;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; gap: var(--space-6); align-items: start; }
+      .hero h1 { max-width: 16ch; }
+      .hero-meta { max-width: 520px; }
+    }
+
+    /* ---------- Mandate lens bar ---------- */
+    .lens-section { padding-block: var(--space-6); border-bottom: 1px solid var(--line); }
+    .lens-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-3);
+      margin-bottom: var(--space-4);
+    }
+    .lens-head h2 {
+      font-family: var(--font-display);
+      font-size: var(--text-2xl);
+      font-weight: 500;
+      letter-spacing: -0.01em;
+    }
+    .lens-hint { font-size: var(--text-sm); color: var(--ink-faint); max-width: 48ch; }
+    .lens-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+    }
+    .lens-btn {
+      min-height: 44px;
+      padding: var(--space-2) var(--space-4);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-sm);
+      background: var(--paper-raised);
+      color: var(--ink-soft);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      transition: background var(--ease), color var(--ease), border-color var(--ease), transform var(--ease);
+    }
+    .lens-btn:hover { border-color: var(--pine); color: var(--pine); }
+    .lens-btn:active { transform: translateY(1px); }
+    .lens-btn[aria-pressed="true"] {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--paper-raised);
+    }
+    .lens-note-bar {
+      margin-top: var(--space-4);
+      padding: var(--space-3) var(--space-4);
+      background: var(--paper-raised);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      font-size: var(--text-sm);
+      color: var(--ink-soft);
+      max-width: 840px;
+      text-wrap: pretty;
+    }
+    .lens-note-bar strong { color: var(--ink); font-weight: 600; }
+
+    /* ---------- Shortlist ---------- */
+    .shortlist { padding-block: var(--space-7) var(--space-8); }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-3);
+      margin-bottom: var(--space-5);
+    }
+    .section-head h2 {
+      font-family: var(--font-display);
+      font-size: var(--text-3xl);
+      font-weight: 500;
+      letter-spacing: -0.015em;
+    }
+    .section-meta { font-size: var(--text-sm); color: var(--ink-faint); }
+
+    .candidate-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-5);
+    }
+    @media (max-width: 880px) {
+      .candidate-grid { grid-template-columns: 1fr; }
+    }
+
+    .candidate-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--paper-raised);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: var(--space-5);
+      transition: border-color var(--ease), box-shadow var(--ease);
+    }
+    .candidate-card:hover {
+      border-color: var(--line-strong);
+      box-shadow: 0 2px 10px rgba(27, 36, 32, 0.05);
+    }
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: var(--space-3);
+      margin-bottom: var(--space-4);
+    }
+    .card-identity { display: flex; gap: var(--space-3); align-items: center; min-width: 0; }
+    .monogram {
+      width: 52px;
+      height: 52px;
+      flex: none;
+      display: grid;
+      place-items: center;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(27, 36, 32, 0.08);
+      font-family: var(--font-display);
+      font-size: var(--text-xl);
+      font-weight: 500;
+      color: var(--ink);
+      letter-spacing: 0.02em;
+    }
+    .monogram.tint-a { background: var(--tint-a); }
+    .monogram.tint-b { background: var(--tint-b); }
+    .monogram.tint-c { background: var(--tint-c); }
+    .monogram.tint-d { background: var(--tint-d); }
+    .monogram-lg {
+      width: 72px;
+      height: 72px;
+      font-size: var(--text-4xl);
+    }
+    .card-index {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: var(--ink-faint);
+      padding-top: var(--space-2);
+    }
+    .card-name {
+      font-family: var(--font-display);
+      font-size: var(--text-3xl);
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.015em;
+      margin-top: var(--space-2);
+      text-wrap: balance;
+    }
+    .card-role {
+      margin-top: var(--space-2);
+      font-size: var(--text-sm);
+      line-height: 1.45;
+      color: var(--ink-soft);
+    }
+    .card-role strong { color: var(--ink); font-weight: 600; }
+    .card-role .sep { color: var(--line-strong); margin-inline: 4px; }
+
+    .archetype {
+      display: inline-block;
+      align-self: flex-start;
+      margin-top: var(--space-3);
+      padding: var(--space-1) var(--space-2);
+      background: var(--pine-wash);
+      color: var(--pine-deep);
+      border-radius: var(--radius-sm);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .why-meet {
+      margin-top: var(--space-5);
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--line);
+    }
+    .why-meet p {
+      margin-top: var(--space-2);
+      font-family: var(--font-display);
+      font-size: var(--text-lg);
+      line-height: 1.45;
+      color: var(--ink);
+      text-wrap: pretty;
+    }
+
+    .lens-note {
+      margin-top: var(--space-4);
+      padding: var(--space-3);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+    }
+    .lens-note[hidden] { display: none; }
+    .lens-note .label { color: var(--copper); }
+    .lens-note p { margin-top: var(--space-1); font-size: var(--text-sm); line-height: 1.5; color: var(--ink-soft); }
+
+    .highlights {
+      margin-top: var(--space-5);
+    }
+    .highlights ul {
+      margin-top: var(--space-2);
+      display: grid;
+      gap: var(--space-2);
+    }
+    .highlights li {
+      position: relative;
+      padding-left: var(--space-4);
+      font-size: var(--text-sm);
+      line-height: 1.5;
+      color: var(--ink);
+      text-wrap: pretty;
+    }
+    .highlights li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.62em;
+      width: 8px;
+      height: 1px;
+      background: var(--copper);
+    }
+
+    .key-params {
+      margin-top: var(--space-5);
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-3) var(--space-4);
+    }
+    .key-params dt {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+    }
+    .key-params dd {
+      margin-top: 2px;
+      font-size: var(--text-sm);
+      line-height: 1.4;
+      color: var(--ink);
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: var(--space-5);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-3);
+    }
+    .card-footer .open-dossier {
+      min-height: 44px;
+      padding-inline: 0;
+    }
+    .as-stated-note {
+      font-size: var(--text-xs);
+      color: var(--ink-faint);
+    }
+
+    /* ---------- Dossier ---------- */
+    .dossier { padding-block: var(--space-6) var(--space-9); }
+    .back-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      margin-bottom: var(--space-5);
+    }
+    .dossier-header {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      gap: var(--space-5);
+      align-items: start;
+      padding-bottom: var(--space-6);
+      border-bottom: 1px solid var(--line);
+    }
+    .dossier-title h1 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(2.25rem, 4.6vw, 3.5rem);
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+    }
+    .dossier-sub {
+      margin-top: var(--space-3);
+      font-size: var(--text-base);
+      color: var(--ink-soft);
+    }
+    .dossier-sub strong { color: var(--ink); font-weight: 600; }
+    .dossier-sub .sep { color: var(--line-strong); margin-inline: 4px; }
+    .dossier-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: var(--space-2);
+    }
+    .dossier-why {
+      margin-top: var(--space-5);
+      padding: var(--space-4) var(--space-5);
+      background: var(--paper-raised);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      max-width: 72ch;
+    }
+    .dossier-why p {
+      margin-top: var(--space-2);
+      font-family: var(--font-display);
+      font-size: var(--text-xl);
+      line-height: 1.45;
+      text-wrap: pretty;
+    }
+    .dossier-why.lens-callout {
+      margin-top: var(--space-4);
+      border-color: var(--copper);
+    }
+    .lens-callout .label { color: var(--copper); }
+    .lens-callout p { font-size: var(--text-lg); }
+
+    .param-grid {
+      margin-top: var(--space-5);
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+    .param-grid > div {
+      padding: var(--space-4);
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--paper-raised);
+    }
+    .param-grid dt {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+    }
+    .param-grid dd {
+      margin-top: var(--space-1);
+      font-size: var(--text-sm);
+      line-height: 1.45;
+      color: var(--ink);
+    }
+    @media (max-width: 1000px) {
+      .param-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .param-grid { grid-template-columns: 1fr; }
+    }
+
+    .dossier-body {
+      margin-top: var(--space-7);
+      display: grid;
+      grid-template-columns: 200px minmax(0, 1fr);
+      gap: var(--space-7);
+      align-items: start;
+    }
+    .dossier-nav {
+      position: sticky;
+      top: var(--space-5);
+      display: grid;
+      gap: 2px;
+      border-left: 1px solid var(--line);
+    }
+    .dossier-nav button {
+      text-align: left;
+      padding: var(--space-2) var(--space-3);
+      min-height: 44px;
+      font-size: var(--text-sm);
+      color: var(--ink-soft);
+      border-left: 2px solid transparent;
+      margin-left: -1px;
+      transition: color var(--ease), border-color var(--ease), background var(--ease);
+    }
+    .dossier-nav button:hover { color: var(--ink); background: var(--paper-raised); }
+    .dossier-nav button.is-active {
+      color: var(--pine-deep);
+      border-left-color: var(--pine);
+      font-weight: 600;
+      background: var(--paper-raised);
+    }
+    .dossier-content { min-width: 0; max-width: 840px; }
+    .dossier-section {
+      padding-bottom: var(--space-7);
+      margin-bottom: var(--space-7);
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: var(--space-5);
+    }
+    .dossier-section:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+    .dossier-section h2 {
+      font-family: var(--font-display);
+      font-size: var(--text-3xl);
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      line-height: 1.1;
+      margin-bottom: var(--space-4);
+    }
+    .dossier-section h3 {
+      font-size: var(--text-base);
+      font-weight: 600;
+      margin-bottom: var(--space-2);
+    }
+    .section-intro {
+      font-size: var(--text-sm);
+      color: var(--ink-faint);
+      max-width: 64ch;
+      margin-bottom: var(--space-4);
+    }
+
+    .timeline { display: grid; gap: 0; }
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 150px minmax(0, 1fr);
+      gap: var(--space-4);
+      padding: var(--space-4) 0;
+      border-top: 1px solid var(--line);
+    }
+    .timeline-item:first-child { border-top: 0; padding-top: 0; }
+    .timeline-years {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--ink-faint);
+      padding-top: 3px;
+      white-space: nowrap;
+    }
+    .timeline-role { font-weight: 600; font-size: var(--text-base); }
+    .timeline-org { font-size: var(--text-sm); color: var(--copper); font-weight: 500; margin-top: 2px; }
+    .timeline-detail { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--ink-soft); line-height: 1.55; text-wrap: pretty; }
+    @media (max-width: 600px) {
+      .timeline-item { grid-template-columns: 1fr; gap: var(--space-1); }
+    }
+
+    .evidence-list { display: grid; gap: var(--space-4); }
+    .evidence-item {
+      padding: var(--space-4) var(--space-5);
+      background: var(--paper-raised);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+    }
+    .evidence-item h3 { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 500; margin-bottom: var(--space-3); }
+    .evidence-grid {
+      display: grid;
+      grid-template-columns: 88px minmax(0, 1fr);
+      gap: var(--space-2) var(--space-4);
+      font-size: var(--text-sm);
+      line-height: 1.55;
+    }
+    .evidence-grid dt {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      padding-top: 3px;
+    }
+    .evidence-grid dd { color: var(--ink-soft); }
+    .evidence-grid dd.result { color: var(--ink); font-weight: 500; }
+    @media (max-width: 560px) {
+      .evidence-grid { grid-template-columns: 1fr; gap: var(--space-1); }
+      .evidence-grid dd { margin-bottom: var(--space-2); }
+    }
+
+    .dot-list { display: grid; gap: var(--space-2); }
+    .dot-list li {
+      position: relative;
+      padding-left: var(--space-4);
+      font-size: var(--text-sm);
+      line-height: 1.55;
+      color: var(--ink-soft);
+      text-wrap: pretty;
+    }
+    .dot-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.62em;
+      width: 6px;
+      height: 1px;
+      background: var(--copper);
+    }
+
+    .caution-box {
+      padding: var(--space-4) var(--space-5);
+      background: var(--amber-wash);
+      border-left: 3px solid var(--amber);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    }
+    .caution-box .label { color: var(--amber); margin-bottom: var(--space-2); }
+    .caution-box li {
+      position: relative;
+      padding-left: var(--space-4);
+      font-size: var(--text-sm);
+      line-height: 1.55;
+      color: var(--ink);
+    }
+    .caution-box li + li { margin-top: var(--space-2); }
+    .caution-box li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.62em;
+      width: 6px;
+      height: 1px;
+      background: var(--amber);
+    }
+
+    .probes { counter-reset: probe; display: grid; gap: var(--space-3); }
+    .probes li {
+      counter-increment: probe;
+      position: relative;
+      padding-left: var(--space-6);
+      font-family: var(--font-display);
+      font-size: var(--text-lg);
+      line-height: 1.45;
+      color: var(--ink);
+      text-wrap: pretty;
+    }
+    .probes li::before {
+      content: counter(probe, decimal-leading-zero);
+      position: absolute;
+      left: 0;
+      top: 0.25em;
+      font-family: var(--font-sans);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--copper);
+    }
+
+    .dossier-pager {
+      margin-top: var(--space-7);
+      padding-top: var(--space-5);
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      gap: var(--space-4);
+      flex-wrap: wrap;
+    }
+    .pager-btn {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 2px;
+      min-height: 44px;
+      padding: var(--space-2) var(--space-3);
+      text-decoration: none;
+      text-align: left;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      background: var(--paper-raised);
+      transition: border-color var(--ease), background var(--ease), transform var(--ease);
+    }
+    .pager-btn:hover { border-color: var(--pine); background: var(--paper); }
+    .pager-btn:active { transform: translateY(1px); }
+    .pager-btn.next { text-align: right; margin-left: auto; }
+    .pager-btn .label { color: var(--ink-faint); font-size: var(--text-xs); }
+    .pager-btn strong { font-size: var(--text-sm); font-weight: 600; color: var(--ink); }
+
+    @media (max-width: 860px) {
+      .dossier-header { grid-template-columns: auto minmax(0, 1fr); }
+      .dossier-actions { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: flex-start; flex-wrap: wrap; }
+      .dossier-body { grid-template-columns: 1fr; gap: var(--space-5); }
+      .dossier-nav {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        display: flex;
+        overflow-x: auto;
+        gap: var(--space-1);
+        padding: var(--space-2) 0;
+        background: var(--paper);
+        border-left: 0;
+        border-bottom: 1px solid var(--line);
+        scrollbar-width: thin;
+      }
+      .dossier-nav button {
+        white-space: nowrap;
+        border-left: 0;
+        border-bottom: 2px solid transparent;
+        margin-left: 0;
+        padding: var(--space-2) var(--space-3);
+      }
+      .dossier-nav button.is-active { border-bottom-color: var(--pine); }
+    }
+    @media (max-width: 560px) {
+      .dossier-header { grid-template-columns: 1fr; }
+      .monogram-lg { width: 60px; height: 60px; font-size: 2rem; }
+    }
+
+    /* ---------- Compare ---------- */
+    .compare-view { padding-block: var(--space-6) var(--space-9); }
+    .compare-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: var(--space-5);
+      padding-bottom: var(--space-5);
+      border-bottom: 1px solid var(--line);
+      margin-bottom: var(--space-5);
+    }
+    .compare-header h1 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(2.25rem, 4.6vw, 3.5rem);
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      margin-top: var(--space-3);
+    }
+    .compare-header p {
+      margin-top: var(--space-3);
+      max-width: 58ch;
+      font-size: var(--text-base);
+      color: var(--ink-soft);
+      text-wrap: pretty;
+    }
+    .depth-control { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+    .depth-control .label { margin-right: var(--space-2); }
+    .depth-btn {
+      min-height: 44px;
+      padding: var(--space-1) var(--space-4);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-sm);
+      background: var(--paper-raised);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink-soft);
+      transition: background var(--ease), border-color var(--ease), color var(--ease), transform var(--ease);
+    }
+    .depth-btn:hover { border-color: var(--pine); color: var(--pine); }
+    .depth-btn:active { transform: translateY(1px); }
+    .depth-btn[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper-raised); }
+    .depth-hint { margin-top: var(--space-3); font-size: var(--text-sm); color: var(--ink-faint); }
+
+    .compare-empty {
+      padding: var(--space-7) var(--space-6);
+      background: var(--paper-raised);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      max-width: 760px;
+    }
+    .compare-empty h2 { font-family: var(--font-display); font-size: var(--text-3xl); font-weight: 500; }
+    .compare-empty p { margin-top: var(--space-2); color: var(--ink-soft); font-size: var(--text-sm); max-width: 52ch; }
+    .quick-add { margin-top: var(--space-5); display: flex; flex-wrap: wrap; gap: var(--space-2); }
+
+    .matrix-wrap {
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      background: var(--paper-raised);
+      overflow-x: auto;
+      max-width: 100%;
+    }
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      font-size: var(--text-sm);
+    }
+    .compare-table th, .compare-table td {
+      border-bottom: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      vertical-align: top;
+      text-align: left;
+      padding: var(--space-4);
+    }
+    .compare-table th:last-child, .compare-table td:last-child { border-right: 0; }
+    .compare-table tr:last-child > * { border-bottom: 0; }
+    .compare-table .row-label {
+      width: 176px;
+      background: var(--paper-raised);
+      position: sticky;
+      left: 0;
+      z-index: 2;
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--ink-soft);
+    }
+    .compare-table thead th {
+      position: sticky;
+      top: 0;
+      z-index: 3;
+      background: var(--paper-raised);
+      border-bottom: 2px solid var(--ink);
+      padding-top: var(--space-5);
+    }
+    .compare-table thead th.row-label {
+      z-index: 4;
+      vertical-align: bottom;
+      font-size: var(--text-xs);
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+    }
+    .compare-candidate-head {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+    .compare-candidate-head .who { display: flex; align-items: center; gap: var(--space-3); }
+    .compare-candidate-head .monogram { width: 42px; height: 42px; font-size: var(--text-lg); }
+    .compare-candidate-head .name { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 500; line-height: 1.15; }
+    .compare-candidate-head .role { font-size: var(--text-xs); color: var(--ink-faint); line-height: 1.35; margin-top: 2px; }
+    .compare-head-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-1);
+    }
+    .compare-head-actions .text-link { min-height: 44px; font-size: var(--text-xs); }
+    .remove-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-1);
+      min-height: 44px;
+      padding: var(--space-1) var(--space-2);
+      border: 1px solid transparent;
+      border-radius: var(--radius-sm);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      color: var(--ink-faint);
+      transition: background var(--ease), color var(--ease), border-color var(--ease), transform var(--ease);
+    }
+    .remove-btn:hover { background: var(--copper-wash); color: var(--copper); border-color: var(--copper); }
+    .remove-btn:active { transform: translateY(1px); }
+    .compare-table .group-row th {
+      background: var(--paper-deep);
+      color: var(--ink);
+      font-size: var(--text-xs);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: var(--space-2) var(--space-4);
+      position: sticky;
+      left: 0;
+    }
+    .compare-table .group-row th { width: auto; }
+    .cell-paragraph { color: var(--ink-soft); line-height: 1.5; text-wrap: pretty; }
+    .cell-list { display: grid; gap: var(--space-2); color: var(--ink-soft); line-height: 1.5; }
+    .cell-list li { position: relative; padding-left: var(--space-3); }
+    .cell-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.62em;
+      width: 5px;
+      height: 1px;
+      background: var(--copper);
+    }
+    .cell-list li strong { color: var(--ink); font-weight: 600; }
+    .cell-emphasis { color: var(--ink); font-weight: 500; line-height: 1.45; }
+    .cell-caution { color: var(--ink); line-height: 1.5; }
+    .cell-caution li { padding-left: var(--space-3); position: relative; }
+    .cell-caution li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.62em;
+      width: 5px;
+      height: 1px;
+      background: var(--amber);
+    }
+    .compare-foot {
+      margin-top: var(--space-5);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-3);
+      align-items: center;
+    }
+
+    @media (max-width: 720px) {
+      .compare-table { min-width: 760px; }
+      .compare-table .row-label { width: 128px; }
+      .compare-table th, .compare-table td { padding: var(--space-3); }
+      .compare-table thead th { position: static; }
+      .compare-table thead th.row-label { position: sticky; }
+    }
+
+    /* ---------- Compare tray ---------- */
+    .tray {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 20;
+      padding: var(--space-3) 0;
+      background: var(--paper-raised);
+      border-top: 1px solid var(--line-strong);
+      box-shadow: var(--shadow-tray);
+      animation: tray-in 220ms ease both;
+    }
+    .tray[hidden] { display: none; }
+    @keyframes tray-in {
+      from { transform: translateY(12px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .tray-inner {
+      display: flex;
+      align-items: center;
+      gap: var(--space-4);
+      flex-wrap: wrap;
+    }
+    .tray-label {
+      display: flex;
+      align-items: baseline;
+      gap: var(--space-2);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .tray-label .count { color: var(--ink-faint); font-weight: 500; }
+    .tray-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+      flex: 1;
+      min-width: 0;
+    }
+    .tray-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      min-height: 44px;
+      padding: 0 var(--space-1) 0 var(--space-3);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      background: var(--paper);
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--ink);
+    }
+    .tray-chip button {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      color: var(--ink-faint);
+      transition: background var(--ease), color var(--ease);
+    }
+    .tray-chip button:hover { background: var(--copper-wash); color: var(--copper); }
+    .tray-actions { display: flex; align-items: center; gap: var(--space-2); margin-left: auto; }
+    .tray-clear {
+      min-height: 44px;
+      padding: var(--space-2) var(--space-3);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink-soft);
+      border-radius: var(--radius-sm);
+      transition: background var(--ease), color var(--ease), transform var(--ease);
+    }
+    .tray-clear:hover { background: var(--paper-deep); color: var(--ink); }
+    .tray-clear:active { transform: translateY(1px); }
+
+    @media (max-width: 720px) {
+      body.has-tray { padding-bottom: 172px; }
+      .tray-label { display: none; }
+      .tray-inner { gap: var(--space-2); }
+      .tray-actions { margin-left: 0; width: 100%; justify-content: space-between; }
+      .tray-actions .btn { flex: 1; }
+    }
+
+    /* ---------- Footer ---------- */
+    .site-footer {
+      border-top: 1px solid var(--line);
+      padding-block: var(--space-5) var(--space-7);
+      background: var(--paper);
+    }
+    .site-footer .page {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-3);
+      font-size: var(--text-xs);
+      color: var(--ink-faint);
+      line-height: 1.5;
+    }
+    .site-footer p { max-width: 72ch; }
+
+    /* ---------- Reduced motion ---------- */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* ---------- Print ---------- */
+    @media print {
+      body { background: #fff; }
+      .site-header .header-meta, .tray, .dossier-nav, .back-row, .dossier-actions, .dossier-pager, .lens-section, .compare-header .depth-control { display: none !important; }
+      .candidate-card, .evidence-item, .matrix-wrap { break-inside: avoid; }
+      .dossier-body { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="page">
+      <a class="brand" href="#/" aria-label="Arden &amp; Vale — back to shortlist">
+        <span class="brand-mark">Arden &amp; Vale</span>
+        <span class="brand-sub">Executive Search</span>
+      </a>
+      <div class="header-meta">
+        <span class="mandate-label">Harborline Pharmacy Group · CFO</span>
+        <span class="confidential"><span class="dot" aria-hidden="true"></span>Confidential</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <div class="tray" id="tray" role="region" aria-label="Compare selection" hidden>
+    <div class="page tray-inner">
+      <div class="tray-label">Compare <span class="count" id="tray-count"></span></div>
+      <div class="tray-chips" id="tray-chips"></div>
+      <div class="tray-actions">
+        <button class="tray-clear" type="button" data-action="clear-selection">Clear</button>
+        <button class="btn" type="button" id="tray-compare" data-action="go-compare">Compare candidates</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="page">
+      <p><strong>Mock demonstration.</strong> Harborline Pharmacy Group, Arden &amp; Vale, and all candidates are fictional. Figures are illustrative and marked “as stated.” Prepared for design review, not a live search.</p>
+      <p>Confidential shortlist · December 2026</p>
+    </div>
+  </footer>
+
+  <script>
+    "use strict";
+
+    /* --------------------------------------------------------------------------
+       Mock mandate data
+       -------------------------------------------------------------------------- */
+    const STORAGE_KEY = "av-pharmacy-cfo-review-v1";
+
+    const LENSES = {
+      balanced: {
+        label: "Balanced view",
+        summary: "All four candidates read against the whole mandate."
+      },
+      margin: {
+        label: "Margin & turnaround",
+        summary: "Stabilize reimbursement economics and store-level profitability while rebuilding cash discipline."
+      },
+      growth: {
+        label: "Growth & capital",
+        summary: "Integrate acquisitions and prepare the company for a 2027 recapitalization."
+      },
+      governance: {
+        label: "Governance & public markets",
+        summary: "Raise reporting rigor for lenders, the board, and a future public-market path."
+      }
+    };
+
+    const CANDIDATES = [
+      {
+        id: "elena-marquez",
+        index: "01",
+        name: "Elena Marquez",
+        initials: "EM",
+        tint: "tint-a",
+        title: "Chief Financial Officer",
+        company: "Northstar Community Pharmacy",
+        location: "Dallas, TX",
+        archetype: "Margin & turnaround operator",
+        whyMeet: "Led a 380 bps EBITDA recovery across a 210-store pharmacy chain while rebuilding reimbursement discipline. The closest match to Harborline’s margin agenda, with less transaction and public-market exposure.",
+        highlights: [
+          "Restored EBITDA margin from 4.1% to 7.9% in 18 months across 210 stores.",
+          "Renegotiated PBM and payer contracts covering 62% of prescription volume.",
+          "Cut 14 days from the reimbursement cycle and 22% from finance cost through shared services."
+        ],
+        summaryParams: {
+          "Scope": "$1.4B revenue · $118M EBITDA · 210 stores",
+          "Sector": "Retail and community pharmacy",
+          "Pattern": "Turnaround and margin expansion",
+          "Timing": "Open to relocate · 1 March 2027"
+        },
+        params: {
+          "Current scope": "$1.4B revenue · $118M EBITDA · 210 stores · 1,900 FTE",
+          "Sector depth": "Retail and community pharmacy; specialty dispensing in 34 locations",
+          "Signature pattern": "Turnaround, margin expansion, revenue-cycle rebuild",
+          "Capital & governance": "$420M term loan and revolver; quarterly lender reporting; no PE sponsor",
+          "Team & systems": "Finance 42 FTE; indirect leadership of 210 store managers; NetSuite",
+          "Compensation": "$650K base · 80% target bonus · $1.2M LTI (as stated)",
+          "Location & timing": "Dallas, TX · open to relocate · 1 March 2027 start (as stated)",
+          "Fit with priorities": "Directly answers margin resilience; needs support on M&A integration and recapitalization"
+        },
+        lens: {
+          margin: "Proves margin recovery under PBM pressure — her strongest ground.",
+          growth: "Supported two acquisitions financially, but has not led diligence or integration.",
+          governance: "Strengthened lender reporting and audit cadence; no public-company experience."
+        },
+        timeline: [
+          { years: "2021 – present", role: "Chief Financial Officer", org: "Northstar Community Pharmacy", detail: "Owns the $1.4B P&L, FP&A, accounting, treasury, revenue cycle, and payer-contracting analytics. Reports to the CEO and chairs the board finance committee." },
+          { years: "2017 – 2021", role: "SVP, Finance & Revenue Cycle", org: "Crestline Drug Stores", detail: "Led revenue cycle for 140 stores; rebuilt claims-denial workflow and renegotiated clearinghouse and vendor contracts." },
+          { years: "2011 – 2017", role: "VP, Financial Planning", org: "Halden Health Markets", detail: "Built the store-level P&L model and capital-allocation process; supported 40 new-store openings." }
+        ],
+        evidence: [
+          {
+            title: "EBITDA recovery across 210 stores",
+            situation: "Northstar entered 2021 with declining reimbursement and 61 underperforming stores.",
+            action: "Closed 32 stores, renegotiated PBM contracts for 62% of prescription volume, and moved reimbursement analytics into weekly store reviews.",
+            result: "EBITDA margin improved from 4.1% to 7.9% in 18 months; $72M annualized EBITDA improvement (as stated)."
+          },
+          {
+            title: "Reimbursement cycle rebuild",
+            situation: "Days sales outstanding had risen to 58 days and denial rework consumed 14 FTE.",
+            action: "Consolidated three clearinghouse feeds, tightened contract-pharmacy claims checks, and renegotiated two payer escalators.",
+            result: "DSO fell to 44 days; bad-debt expense down $9M; 14 FTE redeployed or reduced (as stated)."
+          },
+          {
+            title: "Finance shared services",
+            situation: "Six regional finance teams used five ERPs after rapid growth.",
+            action: "Standardized the chart of accounts and moved six entities onto one NetSuite instance.",
+            result: "Close cycle reduced from 11 to 6 days; finance cost as a share of revenue down 22% (as stated)."
+          }
+        ],
+        pharmacy: [
+          "Store-level P&L management across retail and specialty dispensing.",
+          "PBM contract renegotiation and formulary-mix analysis.",
+          "Claims-denial, prior-authorization, and reimbursement-cycle redesign.",
+          "Limited 340B contract-pharmacy exposure in 34 specialty sites."
+        ],
+        leadership: [
+          "Reports to the CEO; presents monthly to a nine-member board and quarterly to lenders.",
+          "Built a 42-person finance organization and a 12-person payer-analytics team.",
+          "Style described by references as direct, numbers-first, and fast to cut.",
+          "Sponsor reporting: none. Lender covenant reporting: yes."
+        ],
+        motivation: [
+          "Wants to return to a founder-influenced, multi-site operator after a post-merger integration at her current company.",
+          "First 180 days: rebuild store-level margin reviews, re-review the top 20 payer contracts, and install a weekly cash and reimbursement dashboard.",
+          "Would relocate to Harborline headquarters within 90 days; travel 30–40% (as stated)."
+        ],
+        explore: [
+          "Has not led a full acquisition or recapitalization; her M&A role has been financial support.",
+          "The Northstar ERP migration is still completing at two acquired sites; ask what remains.",
+          "Payer relationships are concentrated in Texas; verify multi-state contract experience."
+        ],
+        diligence: [
+          "Reference 1: Northstar CEO — confirm board relationship and operating-partner pace.",
+          "Reference 2: former CFO of Crestline — verify revenue-cycle results and team-building style.",
+          "Background check: verify closed-store count and terms of the PBM renegotiation."
+        ],
+        probes: [
+          "Walk us through the first three margin decisions you would make at Harborline before you have a full data set.",
+          "Northstar’s improvement came heavily from store closures. Where would you find Harborline’s margin without closing stores?",
+          "How would you prepare this finance organization for a 2027 recapitalization you have not led before?"
+        ]
+      },
+      {
+        id: "david-okafor",
+        index: "02",
+        name: "David Okafor",
+        initials: "DO",
+        tint: "tint-b",
+        title: "Chief Financial Officer",
+        company: "Meridian Specialty & Infusion Partners",
+        location: "Atlanta, GA",
+        archetype: "Growth & capital builder",
+        whyMeet: "Scaled a specialty pharmacy and infusion platform 2.3× and led a $310M refinancing. Deep on specialty drug economics and payer analytics; lighter on retail store networks and public-company reporting.",
+        highlights: [
+          "Grew specialty revenue from $420M to $980M in four years, including two tuck-in acquisitions.",
+          "Built payer-contracting analytics that added 260 bps to gross margin.",
+          "Led a $310M refinancing and introduced monthly investor reporting."
+        ],
+        summaryParams: {
+          "Scope": "$980M revenue · $142M EBITDA · 38 centers",
+          "Sector": "Specialty pharmacy and infusion",
+          "Pattern": "Growth, M&A integration, refinancing",
+          "Timing": "Atlanta, GA · 50% travel · 60 days"
+        },
+        params: {
+          "Current scope": "$980M revenue · $142M EBITDA · 38 infusion centers · 600 FTE",
+          "Sector depth": "Specialty pharmacy, infusion, and home delivery; 70% commercial payer mix",
+          "Signature pattern": "Growth, M&A integration, capital structure",
+          "Capital & governance": "$310M refinancing; two tuck-ins; PE growth-investor reporting",
+          "Team & systems": "Finance 26 FTE; commercial analytics 10 FTE; indirect oversight of 38 center managers",
+          "Compensation": "$720K base · 100% target bonus · $1.8M equity rollover (as stated)",
+          "Location & timing": "Atlanta, GA · 50% travel · available in 60 days (as stated)",
+          "Fit with priorities": "Answers specialty economics and transaction readiness; retail operations depth is the gap"
+        },
+        lens: {
+          margin: "Built margin through specialty mix and payer analytics rather than cost reduction.",
+          growth: "Strongest growth and capital story on the shortlist: two tuck-ins and a refinancing.",
+          governance: "Reports monthly to a PE growth investor; no public-company or SOX experience."
+        },
+        timeline: [
+          { years: "2020 – present", role: "Chief Financial Officer", org: "Meridian Specialty & Infusion Partners", detail: "Owns finance, contracting analytics, treasury, and investor reporting for 38 infusion centers and a specialty home-delivery pharmacy." },
+          { years: "2016 – 2020", role: "VP, Finance & Contracting", org: "Alder Health Pharmacy", detail: "Led payer contracting and gross-margin analytics for a $640M specialty pharmacy business." },
+          { years: "2010 – 2016", role: "Director, Payer Analytics", org: "Cobalt Health Services", detail: "Built net-reimbursement models by payer, drug class, and site of care." }
+        ],
+        evidence: [
+          {
+            title: "Specialty scale-up and two tuck-ins",
+            situation: "Meridian was a $420M specialty business with one infusion center cluster and a single payer-heavy book.",
+            action: "Built a specialty contract desk, integrated two tuck-in acquisitions across 28 centers, and reorganized commercial finance around drug-class margins.",
+            result: "Revenue reached $980M and EBITDA grew from $58M to $142M in four years (as stated)."
+          },
+          {
+            title: "Payer-contracting analytics",
+            situation: "Contract renewals were priced on average discount without visibility into net reimbursement by drug class.",
+            action: "Built a payer-and-drug margin model and renegotiated 11 payer contracts with prior-authorization and specialty-tier terms.",
+            result: "Gross margin improved 260 bps, worth $24M annually (as stated)."
+          },
+          {
+            title: "$310M refinancing",
+            situation: "A 2024 maturity required a new capital structure alongside the acquisition program.",
+            action: "Led lender selection, diligence, and covenant design; introduced a monthly investor and lender reporting pack.",
+            result: "Closed $310M term loan and revolver 140 bps tighter and extended maturity to 2029 (as stated)."
+          }
+        ],
+        pharmacy: [
+          "Specialty drug economics, limited-distribution drugs, and manufacturer rebate structures.",
+          "Contract negotiation and prior-authorization economics across commercial and Medicare.",
+          "Infusion-center margin management and patient-assistance programs.",
+          "No direct retail store P&L or front-of-store operating experience."
+        ],
+        leadership: [
+          "Reports to the CEO and a PE growth-investor board; owns monthly investor reporting.",
+          "Built finance from 9 to 26 FTE; partners closely with commercial and clinical operations.",
+          "Operating style: collaborative, data-led, comfortable with ambiguity.",
+          "Public-company readiness: not yet. Sponsor reporting: yes."
+        ],
+        motivation: [
+          "Wants a larger multi-channel platform where specialty is strategic rather than a carve-out.",
+          "First 180 days: payer-margin diagnostic, cash and inventory review, and a transaction-ready reporting pack.",
+          "Travel 50%; open to relocating to Harborline headquarters by summer 2027 (as stated)."
+        ],
+        explore: [
+          "Retail store network and front-of-store economics are untested.",
+          "Two tuck-in integrations ran through a shared-services team he inherited; clarify his direct role.",
+          "Compensation expectation is above the stated band; equity rollover needs discussion."
+        ],
+        diligence: [
+          "Reference 1: Meridian CEO — verify integration ownership and investor-reporting quality.",
+          "Reference 2: Alder Health CFO — verify payer-analytics attribution.",
+          "Confirm compensation expectations and equity-rollover terms before first interview."
+        ],
+        probes: [
+          "How would you bring specialty margin discipline into Harborline’s 340-store retail network?",
+          "What did you personally own in each tuck-in integration, and what did your team inherit?",
+          "How would you balance a recapitalization timeline with a margin turn that is still early?"
+        ]
+      },
+      {
+        id: "priya-raman",
+        index: "03",
+        name: "Priya Raman",
+        initials: "PR",
+        tint: "tint-c",
+        title: "Chief Financial Officer",
+        company: "Vespera Pharmacy Services",
+        location: "New York, NY",
+        archetype: "Public-company & governance steward",
+        whyMeet: "Took a $3.1B pharmacy services company through its IPO and built its SEC, SOX, and enterprise cost program. Strong governance and payer-contract depth; less multi-site retail operating experience.",
+        highlights: [
+          "Led IPO readiness and the S-1 through listing for a $3.1B pharmacy services company.",
+          "Delivered a $180M cost program across claims operations and shared services.",
+          "Negotiated a $2.4B specialty purchasing agreement with rebate true-up protections."
+        ],
+        summaryParams: {
+          "Scope": "$3.1B revenue · $210M EBITDA · public",
+          "Sector": "Pharmacy services and PBM operations",
+          "Pattern": "Public readiness, governance, cost transformation",
+          "Timing": "New York, NY · relocate · 4 months’ notice"
+        },
+        params: {
+          "Current scope": "$3.1B revenue · $210M EBITDA · 1,100 FTE in finance and operations",
+          "Sector depth": "Pharmacy services and PBM operations; commercial, Medicare Part D, and employer channels",
+          "Signature pattern": "Public-market readiness, governance, cost transformation",
+          "Capital & governance": "IPO and follow-on offering; $1.2B revolving credit facility; SOX program",
+          "Team & systems": "Finance and shared services 180 FTE; indirect oversight of 1,100 claims-operations staff",
+          "Compensation": "$850K base · 120% target bonus · $2.4M LTI (as stated)",
+          "Location & timing": "New York, NY · open to relocate · four months’ notice (as stated)",
+          "Fit with priorities": "Answers governance and payer-contract complexity; retail site operations and turnaround pace are questions"
+        },
+        lens: {
+          margin: "Ran a $180M cost program, though through a centralized services lens rather than store operations.",
+          growth: "Public-market capital experience is strong; transaction work has been corporate rather than buy-and-build.",
+          governance: "Deepest governance, SOX, and board-reporting profile on the shortlist."
+        },
+        timeline: [
+          { years: "2021 – present", role: "Chief Financial Officer", org: "Vespera Pharmacy Services", detail: "Owns finance, investor relations, enterprise procurement, and shared services for a public pharmacy services and PBM operator." },
+          { years: "2018 – 2021", role: "SVP, Finance & Investor Relations", org: "Kestrel Health Systems", detail: "Led capital planning, investor messaging, and a multi-year margin program for a public healthcare services group." },
+          { years: "2012 – 2018", role: "VP, Controller", org: "Harbor Point Health", detail: "Built technical accounting and SEC reporting teams; led two debt offerings." }
+        ],
+        evidence: [
+          {
+            title: "IPO readiness and public-company build",
+            situation: "Vespera was a sponsor-backed PBM preparing for a 2023 listing with no SEC-reporting infrastructure.",
+            action: "Built technical accounting, disclosure, and SOX programs; ran the S-1 financial workstream and audit-committee cadence.",
+            result: "Listed on schedule in 2023 and raised $450M net proceeds; zero material weaknesses at first filing (as stated)."
+          },
+          {
+            title: "$180M enterprise cost program",
+            situation: "Claims operations and shared services had duplicated across four business units after acquisitions.",
+            action: "Benchmarked 14 processes, consolidated three service centers, and automated prior-authorization intake.",
+            result: "Delivered $180M run-rate savings over 18 months with a 9% reduction in headcount (as stated)."
+          },
+          {
+            title: "$2.4B specialty purchasing agreement",
+            situation: "Four supplier agreements expired within the same 12-month window, exposing the company to specialty price inflation.",
+            action: "Consolidated the supplier panel and negotiated rebate true-up and generic price-protection clauses.",
+            result: "Estimated $31M annual improvement across the specialty book (as stated)."
+          }
+        ],
+        pharmacy: [
+          "PBM economics, manufacturer rebates, and specialty drug purchasing.",
+          "Medicare Part D and commercial contract compliance.",
+          "Revenue-cycle and claims-operations automation.",
+          "No direct retail store P&L or pharmacy labor-scheduling experience."
+        ],
+        leadership: [
+          "Reports to the CEO and public board; chairs the disclosure committee; regular audit-committee interaction.",
+          "Built a 180-person finance and shared-services organization; known for disciplined operating cadence.",
+          "Operating style: prepared, consensus-seeking, strong communicator with investors.",
+          "Public-company experience: yes (IPO, SOX). PE sponsor: no."
+        ],
+        motivation: [
+          "Wants to apply public-company discipline to a larger operational turnaround with a clear value-creation story.",
+          "First 180 days: materiality-based reporting review, payer-contract margin map, and a cost baseline.",
+          "Open to relocating for the role; four-month notice reflects unvested LTI and transition (as stated)."
+        ],
+        explore: [
+          "No multi-site retail operating experience; will need a strong controller or COO partner.",
+          "Four-month notice may not fit a Q1 2027 start; explore a buyout or interim coverage.",
+          "Cost-program savings are partly projected run-rate; verify audited realization."
+        ],
+        diligence: [
+          "Reference 1: Vespera audit-committee chair — verify IPO preparation and disclosure judgment.",
+          "Reference 2: Vespera CEO — verify cost-program delivery and operating-partner style.",
+          "Verify notice period, LTI forfeiture, and relocation timeline."
+        ],
+        probes: [
+          "What would your first 90 days look like in a business without public-company reporting infrastructure?",
+          "Where has a centralized cost program failed when applied to store-level operations?",
+          "How would you stage a recapitalization and an operational turn at the same time?"
+        ]
+      },
+      {
+        id: "thomas-lindqvist",
+        index: "04",
+        name: "Thomas Lindqvist",
+        initials: "TL",
+        tint: "tint-d",
+        title: "Chief Financial Officer",
+        company: "Cedar & Coast Pharmacy Group",
+        location: "Chicago, IL",
+        archetype: "Operational finance & buy-and-build partner",
+        whyMeet: "Rebuilt store-level unit economics and working capital across a PE-backed 160-store chain, and integrated three regional acquisitions. Strong operational and sponsor reporting; smaller scale and no public-market experience.",
+        highlights: [
+          "Released $46M of working capital through inventory and receivables discipline.",
+          "Rebuilt store-level P&L and labor models across 160 pharmacies.",
+          "Integrated three regional chain acquisitions and sponsor reporting in two years."
+        ],
+        summaryParams: {
+          "Scope": "$860M revenue · $74M EBITDA · 160 stores",
+          "Sector": "Retail pharmacy; PE-backed",
+          "Pattern": "Operational finance, working capital, buy-and-build",
+          "Timing": "Chicago, IL · relocate · 90 days"
+        },
+        params: {
+          "Current scope": "$860M revenue · $74M EBITDA · 160 stores · 1,600 FTE",
+          "Sector depth": "Retail pharmacy, long-term care dispensing, and specialty retail; PE-backed",
+          "Signature pattern": "Operational finance, working capital, buy-and-build integration",
+          "Capital & governance": "$290M unitranche and revolver; PE sponsor reporting; three acquisitions",
+          "Team & systems": "Finance 28 FTE; partners with IT and supply chain; indirect oversight of 160 store managers",
+          "Compensation": "$540K base · 70% target bonus · $900K co-invest allocation (as stated)",
+          "Location & timing": "Chicago, IL · 40% travel · available in 90 days (as stated)",
+          "Fit with priorities": "Answers buy-and-build integration and inventory/cash discipline; scale and public-market readiness are gaps"
+        },
+        lens: {
+          margin: "Store-level economics and working-capital discipline are his clearest strengths.",
+          growth: "Three acquisitions integrated in two years; ran finance integration, not sourcing.",
+          governance: "Experienced with PE sponsor and lender reporting; no public-company or audit-committee exposure."
+        },
+        timeline: [
+          { years: "2022 – present", role: "Chief Financial Officer", org: "Cedar & Coast Pharmacy Group", detail: "Owns finance, treasury, procurement analytics, and sponsor reporting for a PE-backed chain of 160 pharmacies." },
+          { years: "2019 – 2022", role: "VP, Financial Operations", org: "Lakefront Pharmacy Holdings", detail: "Led store-level P&L, labor productivity, and inventory programs across 95 pharmacies." },
+          { years: "2014 – 2019", role: "Senior Director, Finance", org: "Northfield Health Distribution", detail: "Managed working capital and pricing analytics for a $1.1B distribution business." }
+        ],
+        evidence: [
+          {
+            title: "Working-capital release",
+            situation: "Inventory and receivables absorbed cash as the company integrated three acquired chains.",
+            action: "Rebuilt replenishment rules by store cluster, introduced weekly cash forecasting, and renegotiated wholesaler payment terms.",
+            result: "Inventory days fell from 68 to 49 and DSO from 51 to 42, releasing $46M of cash (as stated)."
+          },
+          {
+            title: "Store-level P&L rebuild",
+            situation: "Acquired stores reported only at the regional level, hiding labor and shrink losses.",
+            action: "Built store-level P&L and labor models, set quarterly productivity targets, and closed nine chronically unprofitable stores.",
+            result: "EBITDA margin improved from 6.8% to 8.6% over 20 months (as stated)."
+          },
+          {
+            title: "Three chain integrations",
+            situation: "Cedar & Coast acquired three regional chains in two years with different ERPs and reporting calendars.",
+            action: "Led finance integration, chart-of-accounts alignment, and sponsor reporting; moved each onto the group ERP within nine months.",
+            result: "$14M run-rate synergies and one monthly sponsor reporting pack (as stated)."
+          }
+        ],
+        pharmacy: [
+          "Store-level P&L, labor productivity, and inventory/shrink management.",
+          "Long-term care and specialty retail dispensing economics.",
+          "Payer and wholesaler contract administration; limited direct PBM negotiation.",
+          "340B contract-pharmacy compliance across 12 sites."
+        ],
+        leadership: [
+          "Reports to the CEO and PE sponsor; owns monthly sponsor and lender reporting.",
+          "Built a 28-person finance team; partners closely with supply chain and IT.",
+          "Operating style: hands-on, store-visiting, steady under pressure; slower on commercial change.",
+          "Public-company experience: no. PE sponsor: yes."
+        ],
+        motivation: [
+          "Wants a larger platform where he can own enterprise capital strategy, not only operations.",
+          "First 180 days: store-level margin review, inventory and cash baseline, and an integration playbook.",
+          "Travel 40%; open to relocating for the role (as stated)."
+        ],
+        explore: [
+          "Scale is roughly one-third of Harborline; enterprise capital-markets experience is limited.",
+          "A sponsor reference describes him as methodical on commercial change; test pace.",
+          "Two acquisitions were bolt-ons with inherited leadership; verify enterprise integration depth."
+        ],
+        diligence: [
+          "Reference 1: PE sponsor operating partner — verify value-creation contribution and pace.",
+          "Reference 2: Cedar & Coast CEO — verify store-level economics and team-building.",
+          "Confirm co-invest allocation and notice-period terms."
+        ],
+        probes: [
+          "How would you choose between closing stores and renegotiating contracts in your first year?",
+          "What did you own in the three acquisitions versus the deal team and operating partners?",
+          "How would you prepare a private company for a larger recapitalization or public-market path?"
+        ]
+      }
+    ];
+
+    const CANDIDATE_BY_ID = Object.fromEntries(CANDIDATES.map(c => [c.id, c]));
+    const MAX_COMPARE = 4;
+    const MIN_COMPARE = 2;
+
+    /* --------------------------------------------------------------------------
+       State & persistence
+       -------------------------------------------------------------------------- */
+    const defaultState = () => ({
+      selected: [],
+      lens: "balanced",
+      depth: "brief"
+    });
+
+    function loadState() {
+      const base = defaultState();
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return base;
+        const saved = JSON.parse(raw);
+        if (Array.isArray(saved.selected)) {
+          const valid = saved.selected.filter(id => CANDIDATE_BY_ID[id]);
+          base.selected = [...new Set(valid)].slice(0, MAX_COMPARE);
+        }
+        if (typeof saved.lens === "string" && LENSES[saved.lens]) base.lens = saved.lens;
+        if (saved.depth === "full" || saved.depth === "brief") base.depth = saved.depth;
+      } catch (err) {
+        /* Ignore unreadable storage and continue with defaults. */
+      }
+      return base;
+    }
+
+    let state = loadState();
+    let route = { view: "shortlist", candidateId: null };
+    let sectionObserver = null;
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          selected: state.selected,
+          lens: state.lens,
+          depth: state.depth
+        }));
+      } catch (err) {
+        /* Storage may be unavailable in private browsing; the session still works. */
+      }
+    }
+
+    /* --------------------------------------------------------------------------
+       Helpers
+       -------------------------------------------------------------------------- */
+    const $ = (sel, root = document) => root.querySelector(sel);
+    const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+
+    function esc(value) {
+      return String(value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    const prefersReducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const icon = {
+      arrowRight: '<svg class="icon arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10.5M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+      arrowLeft: '<svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.5 8H3M7 3.5 2.5 8 7 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+      plus: '<svg class="icon plus" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>',
+      check: '<svg class="icon check" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.5 3.2 3L13 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+      close: '<svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>'
+    };
+
+    function parseRoute() {
+      const hash = window.location.hash || "#/";
+      if (hash.startsWith("#/candidate/")) {
+        const id = hash.slice("#/candidate/".length);
+        if (CANDIDATE_BY_ID[id]) return { view: "candidate", candidateId: id };
+        return { view: "shortlist", candidateId: null };
+      }
+      if (hash === "#/compare") return { view: "compare", candidateId: null };
+      return { view: "shortlist", candidateId: null };
+    }
+
+    function navigate(hash) {
+      if (window.location.hash === hash) {
+        render();
+        return;
+      }
+      window.location.hash = hash;
+    }
+
+    function focusViewHeading() {
+      const heading = document.getElementById("view-heading");
+      if (heading) heading.focus({ preventScroll: true });
+    }
+
+    function updateDocumentTitle() {
+      const base = "Arden & Vale · Harborline Pharmacy Group CFO";
+      if (route.view === "candidate" && CANDIDATE_BY_ID[route.candidateId]) {
+        document.title = `${CANDIDATE_BY_ID[route.candidateId].name} dossier · ${base}`;
+      } else if (route.view === "compare") {
+        document.title = `Compare candidates · ${base}`;
+      } else {
+        document.title = `CFO shortlist · ${base}`;
+      }
+    }
+
+    function toggleButton(candidate, extraClass = "") {
+      const pressed = state.selected.includes(candidate.id);
+      const disabled = !pressed && state.selected.length >= MAX_COMPARE;
+      const label = pressed ? "In compare" : "Add to compare";
+      return `<button class="toggle-select ${extraClass}" type="button" data-action="toggle-select" data-id="${candidate.id}" aria-pressed="${pressed}" ${disabled ? 'aria-disabled="true"' : ""} aria-label="${esc(label)}: ${esc(candidate.name)}">${icon.plus}${icon.check}<span>${esc(label)}</span></button>`;
+    }
+
+    /* --------------------------------------------------------------------------
+       Views
+       -------------------------------------------------------------------------- */
+    function renderShortlist() {
+      const lens = LENSES[state.lens];
+      const lensActive = state.lens !== "balanced";
+      const lensButtons = Object.entries(LENSES).map(([key, value]) => `
+        <button class="lens-btn" type="button" data-action="set-lens" data-lens="${key}" aria-pressed="${state.lens === key}">${esc(value.label)}</button>
+      `).join("");
+
+      const cards = CANDIDATES.map(candidate => {
+        const selected = state.selected.includes(candidate.id);
+        const full = !selected && state.selected.length >= MAX_COMPARE;
+        const paramEntries = Object.entries(candidate.summaryParams).map(([label, value]) => `
+          <div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>
+        `).join("");
+        const highlights = candidate.highlights.map(h => `<li>${esc(h)}</li>`).join("");
+        const lensNote = lensActive ? candidate.lens[state.lens] : "";
+        return `
+          <article class="candidate-card" aria-labelledby="candidate-${candidate.id}-name">
+            <div class="card-top">
+              <div class="card-identity">
+                <div class="monogram ${candidate.tint}" aria-hidden="true">${esc(candidate.initials)}</div>
+                <span class="card-index">Candidate ${esc(candidate.index)}</span>
+              </div>
+              ${toggleButton(candidate)}
+            </div>
+            <h2 class="card-name" id="candidate-${candidate.id}-name">${esc(candidate.name)}</h2>
+            <p class="card-role"><strong>${esc(candidate.title)}</strong><span class="sep">·</span>${esc(candidate.company)}<span class="sep">·</span>${esc(candidate.location)}</p>
+            <span class="archetype">${esc(candidate.archetype)}</span>
+
+            <div class="why-meet">
+              <span class="label">Why meet</span>
+              <p>${esc(candidate.whyMeet)}</p>
+            </div>
+
+            <div class="lens-note" data-lens-note ${lensActive ? "" : "hidden"}>
+              <span class="label" data-lens-label>${esc(lensActive ? lens.label : "")}</span>
+              <p data-lens-text>${esc(lensNote)}</p>
+            </div>
+
+            <div class="highlights">
+              <span class="label">Three highlights</span>
+              <ul>${highlights}</ul>
+            </div>
+
+            <dl class="key-params">${paramEntries}</dl>
+
+            <div class="card-footer">
+              <a class="text-link open-dossier" href="#/candidate/${candidate.id}">
+                Open dossier ${icon.arrowRight}
+              </a>
+              <span class="as-stated-note">Candidate-reported figures</span>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      return `
+        <div class="overview page">
+          <section class="hero" aria-labelledby="view-heading">
+            <div>
+              <p class="eyebrow">Confidential shortlist · December 2026</p>
+              <h1 id="view-heading" tabindex="-1">Four candidates. <em>One decision.</em></h1>
+              <p class="hero-lede">Harborline Pharmacy Group is hiring a CFO to protect margin through reimbursement pressure, integrate recent acquisitions, and prepare for its next capital step. Start with each candidate’s short summary; open the dossier when you need the evidence.</p>
+            </div>
+            <dl class="hero-meta">
+              <div><dt>Client</dt><dd>Harborline Pharmacy Group</dd></div>
+              <div><dt>Role</dt><dd>Chief Financial Officer</dd></div>
+              <div><dt>Business</dt><dd>Retail, specialty, and infusion pharmacy · $2.4B revenue · 340 sites · 4,200 people</dd></div>
+              <div><dt>Search</dt><dd>Arden &amp; Vale · retained mandate</dd></div>
+            </dl>
+          </section>
+
+          <section class="lens-section" aria-labelledby="lens-heading">
+            <div class="lens-head">
+              <h2 id="lens-heading">Read through the committee’s lens</h2>
+              <p class="lens-hint">Choose a mandate priority to see how each candidate reads against it. Candidates are annotated, never hidden or ranked.</p>
+            </div>
+            <div class="lens-controls" role="group" aria-label="Mandate lens">${lensButtons}</div>
+            <p class="lens-note-bar" id="lens-summary"><strong>${esc(lens.label)}</strong> — ${esc(lens.summary)}</p>
+          </section>
+
+          <section class="shortlist" aria-labelledby="shortlist-heading">
+            <div class="section-head">
+              <h2 id="shortlist-heading">The shortlist</h2>
+              <p class="section-meta">Four candidates · add two to four to compare · all figures as stated by candidates</p>
+            </div>
+            <div class="candidate-grid">${cards}</div>
+          </section>
+        </div>
+      `;
+    }
+
+    function dossierNavItems() {
+      return [
+        ["career", "Career & scope"],
+        ["evidence", "Value creation"],
+        ["pharmacy", "Pharmacy & reimbursement"],
+        ["leadership", "Leadership & governance"],
+        ["motivation", "Motivation & fit"],
+        ["explore", "Areas to explore"],
+        ["diligence", "Diligence plan"],
+        ["probes", "Interview probes"]
+      ];
+    }
+
+    function renderDossier(candidate) {
+      const lensActive = state.lens !== "balanced";
+      const lens = LENSES[state.lens];
+      const params = Object.entries(candidate.params).map(([label, value]) => `
+        <div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>
+      `).join("");
+      const timeline = candidate.timeline.map(item => `
+        <div class="timeline-item">
+          <div class="timeline-years">${esc(item.years)}</div>
+          <div>
+            <p class="timeline-role">${esc(item.role)}</p>
+            <p class="timeline-org">${esc(item.org)}</p>
+            <p class="timeline-detail">${esc(item.detail)}</p>
+          </div>
+        </div>
+      `).join("");
+      const evidence = candidate.evidence.map(item => `
+        <article class="evidence-item">
+          <h3>${esc(item.title)}</h3>
+          <dl class="evidence-grid">
+            <dt>Situation</dt><dd>${esc(item.situation)}</dd>
+            <dt>Action</dt><dd>${esc(item.action)}</dd>
+            <dt>Result</dt><dd class="result">${esc(item.result)}</dd>
+          </dl>
+        </article>
+      `).join("");
+      const list = items => `<ul class="dot-list">${items.map(item => `<li>${esc(item)}</li>`).join("")}</ul>`;
+      const nav = dossierNavItems().map(([id, label]) => `
+        <button type="button" data-action="scroll-section" data-target="section-${id}">${esc(label)}</button>
+      `).join("");
+
+      const index = CANDIDATES.findIndex(c => c.id === candidate.id);
+      const prev = CANDIDATES[(index - 1 + CANDIDATES.length) % CANDIDATES.length];
+      const next = CANDIDATES[(index + 1) % CANDIDATES.length];
+
+      return `
+        <div class="dossier page">
+          <div class="back-row">
+            <a class="btn-quiet" href="#/">${icon.arrowLeft} All candidates</a>
+            <span class="eyebrow">Candidate dossier ${esc(candidate.index)} of ${CANDIDATES.length}</span>
+          </div>
+
+          <header class="dossier-header">
+            <div class="monogram monogram-lg ${candidate.tint}" aria-hidden="true">${esc(candidate.initials)}</div>
+            <div class="dossier-title">
+              <p class="eyebrow">${esc(candidate.archetype)}</p>
+              <h1 id="view-heading" tabindex="-1">${esc(candidate.name)}</h1>
+              <p class="dossier-sub"><strong>${esc(candidate.title)}</strong><span class="sep">·</span>${esc(candidate.company)}<span class="sep">·</span>${esc(candidate.location)}</p>
+            </div>
+            <div class="dossier-actions">
+              ${toggleButton(candidate)}
+              <span class="as-stated-note">Confidential · mock demonstration</span>
+            </div>
+          </header>
+
+          <div class="dossier-why">
+            <span class="label">Why meet</span>
+            <p>${esc(candidate.whyMeet)}</p>
+          </div>
+
+          ${lensActive ? `
+          <div class="dossier-why lens-callout">
+            <span class="label">Under the ${esc(lens.label)} lens</span>
+            <p>${esc(candidate.lens[state.lens])}</p>
+          </div>` : ""}
+
+          <dl class="param-grid">${params}</dl>
+
+          <div class="dossier-body">
+            <nav class="dossier-nav" aria-label="Dossier sections">${nav}</nav>
+            <div class="dossier-content">
+              <section class="dossier-section" id="section-career" aria-labelledby="h-career">
+                <h2 id="h-career">Career &amp; scope</h2>
+                <div class="timeline">${timeline}</div>
+              </section>
+
+              <section class="dossier-section" id="section-evidence" aria-labelledby="h-evidence">
+                <h2 id="h-evidence">Value creation</h2>
+                <p class="section-intro">Three pieces of evidence most relevant to the Harborline mandate. Detailed outcomes are candidate-reported and marked “as stated.”</p>
+                <div class="evidence-list">${evidence}</div>
+              </section>
+
+              <section class="dossier-section" id="section-pharmacy" aria-labelledby="h-pharmacy">
+                <h2 id="h-pharmacy">Pharmacy &amp; reimbursement</h2>
+                ${list(candidate.pharmacy)}
+              </section>
+
+              <section class="dossier-section" id="section-leadership" aria-labelledby="h-leadership">
+                <h2 id="h-leadership">Leadership &amp; governance</h2>
+                ${list(candidate.leadership)}
+              </section>
+
+              <section class="dossier-section" id="section-motivation" aria-labelledby="h-motivation">
+                <h2 id="h-motivation">Motivation &amp; fit</h2>
+                ${list(candidate.motivation)}
+              </section>
+
+              <section class="dossier-section" id="section-explore" aria-labelledby="h-explore">
+                <h2 id="h-explore">Areas to explore</h2>
+                <div class="caution-box">
+                  <span class="label">Open questions for the committee</span>
+                  <ul>${candidate.explore.map(item => `<li>${esc(item)}</li>`).join("")}</ul>
+                </div>
+              </section>
+
+              <section class="dossier-section" id="section-diligence" aria-labelledby="h-diligence">
+                <h2 id="h-diligence">Diligence plan</h2>
+                ${list(candidate.diligence)}
+              </section>
+
+              <section class="dossier-section" id="section-probes" aria-labelledby="h-probes">
+                <h2 id="h-probes">Interview probes</h2>
+                <p class="section-intro">Suggested first-round questions tailored to this candidate’s record and open questions.</p>
+                <ol class="probes">${candidate.probes.map(q => `<li>${esc(q)}</li>`).join("")}</ol>
+              </section>
+
+              <div class="dossier-pager">
+                <a class="pager-btn" href="#/candidate/${prev.id}">
+                  <span class="label">Previous candidate</span>
+                  <strong>${esc(prev.name)}</strong>
+                </a>
+                <a class="pager-btn next" href="#/candidate/${next.id}">
+                  <span class="label">Next candidate</span>
+                  <strong>${esc(next.name)}</strong>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function downloadHeightSentence() {
+      return state.depth === "brief"
+        ? "Snapshot view: why meet, three highlights, core parameters, the top interview probe, and the main area to explore."
+        : "Full dossier view: adds evidence stories, reimbursement depth, leadership and governance, motivation, logistics, diligence plan, and all interview probes.";
+    }
+
+    function renderCompare() {
+      const selected = state.selected.map(id => CANDIDATE_BY_ID[id]).filter(Boolean);
+      const depthButtons = `
+        <div class="depth-control" role="group" aria-label="Comparison depth">
+          <span class="label">Depth</span>
+          <button class="depth-btn" type="button" data-action="set-depth" data-depth="brief" aria-pressed="${state.depth === "brief"}">Snapshot</button>
+          <button class="depth-btn" type="button" data-action="set-depth" data-depth="full" aria-pressed="${state.depth === "full"}">Full dossier</button>
+        </div>
+      `;
+
+      const header = `
+        <div class="back-row">
+          <a class="btn-quiet" href="#/">${icon.arrowLeft} All candidates</a>
+          <span class="eyebrow">Side-by-side</span>
+        </div>
+        <div class="compare-header">
+          <div>
+            <p class="eyebrow">Decision support</p>
+            <h1 id="view-heading" tabindex="-1">Compare candidates</h1>
+            <p>Hold two to four candidates next to each other. Start with the snapshot; switch to the full dossier when the committee wants evidence.</p>
+          </div>
+          ${depthButtons}
+        </div>
+        <p class="depth-hint">${esc(downloadHeightSentence())} Remove or add candidates from any dossier or the shortlist.</p>
+      `;
+
+      if (selected.length < MIN_COMPARE) {
+        const quick = CANDIDATES.map(candidate => {
+          const inCompare = state.selected.includes(candidate.id);
+          return `<button class="toggle-select" type="button" data-action="toggle-select" data-id="${candidate.id}" aria-pressed="${inCompare}" aria-label="${inCompare ? "Remove from compare" : "Add to compare"}: ${esc(candidate.name)}">${icon.plus}${icon.check}<span>${esc(candidate.name)}</span></button>`;
+        }).join("");
+        return `
+          <div class="compare-view page">
+            ${header}
+            <div class="compare-empty">
+              <h2>Add ${MIN_COMPARE} candidates to compare</h2>
+              <p>${state.selected.length === 1 ? "One candidate is currently selected." : "No candidates are selected yet."} Choose at least two from the shortlist, or add them here.</p>
+              <div class="quick-add">${quick}</div>
+            </div>
+          </div>
+        `;
+      }
+
+      const lensActive = state.lens !== "balanced";
+      const lens = LENSES[state.lens];
+
+      const columns = selected.map(candidate => `
+        <th scope="col">
+          <div class="compare-candidate-head">
+            <div class="who">
+              <div class="monogram ${candidate.tint}" aria-hidden="true">${esc(candidate.initials)}</div>
+              <div>
+                <div class="name">${esc(candidate.name)}</div>
+                <div class="role">${esc(candidate.title)} · ${esc(candidate.company)}</div>
+              </div>
+            </div>
+            <div class="compare-head-actions">
+              <a class="text-link" href="#/candidate/${candidate.id}">Open dossier ${icon.arrowRight}</a>
+              <button class="remove-btn" type="button" data-action="toggle-select" data-id="${candidate.id}" aria-pressed="true" aria-label="Remove ${esc(candidate.name)} from compare">${icon.close} Remove</button>
+            </div>
+          </div>
+        </th>
+      `).join("");
+
+      const row = (label, cellFn) => `
+        <tr>
+          <th class="row-label" scope="row">${esc(label)}</th>
+          ${selected.map(c => `<td>${cellFn(c)}</td>`).join("")}
+        </tr>
+      `;
+      const groupRow = (title, cols) => `
+        <tr class="group-row">
+          <th scope="colgroup" colspan="${cols + 1}">${esc(title)}</th>
+        </tr>
+      `;
+
+      const listCell = items => `<ul class="cell-list">${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>`;
+
+      let body = "";
+      if (lensActive) {
+        body += groupRow(`Mandate lens · ${lens.label}`, selected.length);
+        body += row("Read under lens", c => `<p class="cell-paragraph">${esc(c.lens[state.lens])}</p>`);
+      }
+
+      body += groupRow("Summary", selected.length);
+      body += row("Why meet", c => `<p class="cell-paragraph">${esc(c.whyMeet)}</p>`);
+      body += row("Three highlights", c => listCell(c.highlights));
+      body += row("Top interview probe", c => `<p class="cell-emphasis">“${esc(c.probes[0])}”</p>`);
+      body += row("Main area to explore", c => `<ul class="cell-list cell-caution"><li>${esc(c.explore[0])}</li></ul>`);
+
+      body += groupRow("Key parameters", selected.length);
+      body += row("Scope", c => `<p class="cell-emphasis">${esc(c.summaryParams["Scope"])}</p>`);
+      body += row("Sector", c => `<p class="cell-paragraph">${esc(c.summaryParams["Sector"])}</p>`);
+      body += row("Pattern", c => `<p class="cell-paragraph">${esc(c.summaryParams["Pattern"])}</p>`);
+      body += row("Timing", c => `<p class="cell-paragraph">${esc(c.summaryParams["Timing"])}</p>`);
+
+      if (state.depth === "full") {
+        body += groupRow("Dossier parameters", selected.length);
+        body += row("Capital & governance", c => `<p class="cell-paragraph">${esc(c.params["Capital & governance"])}</p>`);
+        body += row("Team & systems", c => `<p class="cell-paragraph">${esc(c.params["Team & systems"])}</p>`);
+        body += row("Compensation", c => `<p class="cell-paragraph">${esc(c.params["Compensation"])}</p>`);
+        body += row("Fit with priorities", c => `<p class="cell-paragraph">${esc(c.params["Fit with priorities"])}</p>`);
+
+        body += groupRow("Dossier evidence", selected.length);
+        body += row("Value creation", c => `<ul class="cell-list">${c.evidence.map(e => `<li><strong>${esc(e.title)}:</strong> ${esc(e.result)}</li>`).join("")}</ul>`);
+        body += row("Pharmacy & reimbursement", c => listCell(c.pharmacy));
+        body += row("Leadership & governance", c => listCell(c.leadership));
+        body += row("Motivation & first 180 days", c => listCell(c.motivation));
+        body += row("All areas to explore", c => `<ul class="cell-list cell-caution">${c.explore.map(e => `<li>${esc(e)}</li>`).join("")}</ul>`);
+        body += row("Diligence plan", c => listCell(c.diligence));
+        body += row("Interview probes", c => `<ol class="cell-list">${c.probes.map(q => `<li>${esc(q)}</li>`).join("")}</ol>`);
+      }
+
+      return `
+        <div class="compare-view page">
+          ${header}
+          <div class="matrix-wrap" role="region" aria-label="Candidate comparison table" tabindex="0">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th class="row-label" scope="col">Candidate</th>
+                  ${columns}
+                </tr>
+              </thead>
+              <tbody>${body}</tbody>
+            </table>
+          </div>
+          <div class="compare-foot">
+            <a class="btn-quiet" href="#/">${icon.arrowLeft} Back to shortlist</a>
+            <span class="as-stated-note">All figures are candidate-reported and marked “as stated.”</span>
+          </div>
+        </div>
+      `;
+    }
+
+    /* --------------------------------------------------------------------------
+       App render
+       -------------------------------------------------------------------------- */
+    function render() {
+      const main = $("#main");
+      if (route.view === "candidate" && CANDIDATE_BY_ID[route.candidateId]) {
+        main.innerHTML = renderDossier(CANDIDATE_BY_ID[route.candidateId]);
+      } else if (route.view === "compare") {
+        main.innerHTML = renderCompare();
+      } else {
+        main.innerHTML = renderShortlist();
+      }
+      updateDocumentTitle();
+      renderTray();
+      if (route.view === "candidate") setupSectionObserver(); else teardownSectionObserver();
+      window.scrollTo({ top: 0, behavior: "auto" });
+      focusViewHeading();
+    }
+
+    function renderTray() {
+      const tray = $("#tray");
+      const selected = state.selected.map(id => CANDIDATE_BY_ID[id]).filter(Boolean);
+      document.body.classList.toggle("has-tray", selected.length > 0);
+      if (selected.length === 0) {
+        tray.hidden = true;
+        return;
+      }
+      tray.hidden = false;
+      $("#tray-count").textContent = `${selected.length} of ${MAX_COMPARE}`;
+      $("#tray-chips").innerHTML = selected.map(c => `
+        <span class="tray-chip">
+          <span>${esc(c.name)}</span>
+          <button type="button" data-action="toggle-select" data-id="${c.id}" aria-label="Remove ${esc(c.name)} from compare">${icon.close}</button>
+        </span>
+      `).join("");
+      const btn = $("#tray-compare");
+      if (route.view === "compare") {
+        btn.hidden = true;
+        return;
+      }
+      btn.hidden = false;
+      btn.disabled = selected.length < MIN_COMPARE;
+      btn.setAttribute("aria-disabled", selected.length < MIN_COMPARE ? "true" : "false");
+      btn.textContent = selected.length < MIN_COMPARE
+        ? `Select one more to compare`
+        : `Compare ${selected.length} candidates`;
+    }
+
+    function updateSelectionUI() {
+      renderTray();
+      const onShortlist = route.view === "shortlist";
+      const inDossier = route.view === "candidate";
+      const onCompare = route.view === "compare";
+
+      if (onShortlist || inDossier) {
+        $$(".toggle-select[data-id]").forEach(btn => {
+          const id = btn.dataset.id;
+          if (!CANDIDATE_BY_ID[id]) return;
+          const pressed = state.selected.includes(id);
+          btn.setAttribute("aria-pressed", String(pressed));
+          const labelEl = btn.querySelector("span");
+          if (labelEl) labelEl.textContent = pressed ? "In compare" : "Add to compare";
+          const full = !pressed && state.selected.length >= MAX_COMPARE;
+          btn.setAttribute("aria-disabled", full ? "true" : "false");
+          btn.setAttribute("aria-label", `${pressed ? "In compare" : "Add to compare"}: ${CANDIDATE_BY_ID[id].name}`);
+        });
+      }
+      if (onCompare) {
+        render();
+      }
+    }
+
+    function updateLensUI() {
+      const lens = LENSES[state.lens];
+      $$(".lens-btn").forEach(btn => {
+        btn.setAttribute("aria-pressed", String(btn.dataset.lens === state.lens));
+      });
+      const summary = $("#lens-summary");
+      if (summary) summary.innerHTML = `<strong>${esc(lens.label)}</strong> — ${esc(lens.summary)}`;
+      $$("[data-lens-note]").forEach(box => {
+        const card = box.closest(".candidate-card");
+        if (!card) return;
+        const candidate = CANDIDATES.find(c => card.getAttribute("aria-labelledby") === `candidate-${c.id}-name`);
+        if (!candidate) return;
+        if (state.lens === "balanced") {
+          box.hidden = true;
+          return;
+        }
+        box.hidden = false;
+        const label = box.querySelector("[data-lens-label]");
+        const text = box.querySelector("[data-lens-text]");
+        if (label) label.textContent = lens.label;
+        if (text) text.textContent = candidate.lens[state.lens];
+      });
+    }
+
+    function setupSectionObserver() {
+      teardownSectionObserver();
+      const sections = $$(".dossier-section");
+      const buttons = $$(".dossier-nav button");
+      if (!sections.length || !buttons.length || !("IntersectionObserver" in window)) return;
+      sectionObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          buttons.forEach(btn => {
+            const active = btn.dataset.target === entry.target.id;
+            btn.classList.toggle("is-active", active);
+            if (active) btn.setAttribute("aria-current", "true");
+            else btn.removeAttribute("aria-current");
+          });
+        });
+      }, { rootMargin: "-15% 0px -70% 0px", threshold: 0 });
+      sections.forEach(section => sectionObserver.observe(section));
+      const first = buttons[0];
+      if (first) {
+        first.classList.add("is-active");
+        first.setAttribute("aria-current", "true");
+      }
+    }
+
+    function teardownSectionObserver() {
+      if (sectionObserver) {
+        sectionObserver.disconnect();
+        sectionObserver = null;
+      }
+    }
+
+    /* --------------------------------------------------------------------------
+       Actions & events
+       -------------------------------------------------------------------------- */
+    function handleAction(action, el) {
+      switch (action) {
+        case "open-dossier": {
+          const id = el.dataset.id;
+          navigate(`#/candidate/${id}`);
+          break;
+        }
+        case "goto-candidate": {
+          navigate(`#/candidate/${el.dataset.id}`);
+          break;
+        }
+        case "go-home": {
+          navigate("#/");
+          break;
+        }
+        case "go-compare": {
+          if (state.selected.length >= MIN_COMPARE) navigate("#/compare");
+          break;
+        }
+        case "toggle-select": {
+          const id = el.dataset.id;
+          if (!CANDIDATE_BY_ID[id]) return;
+          if (state.selected.includes(id)) {
+            state.selected = state.selected.filter(x => x !== id);
+          } else {
+            if (state.selected.length >= MAX_COMPARE) return;
+            state.selected = [...state.selected, id];
+          }
+          saveState();
+          updateSelectionUI();
+          break;
+        }
+        case "clear-selection": {
+          state.selected = [];
+          saveState();
+          updateSelectionUI();
+          break;
+        }
+        case "set-lens": {
+          const lens = el.dataset.lens;
+          if (!LENSES[lens]) return;
+          state.lens = lens;
+          saveState();
+          if (route.view === "shortlist") {
+            updateLensUI();
+          } else {
+            render();
+          }
+          break;
+        }
+        case "set-depth": {
+          const depth = el.dataset.depth;
+          if (depth !== "brief" && depth !== "full") return;
+          state.depth = depth;
+          saveState();
+          if (route.view === "compare") {
+            render();
+            const btn = $(`.depth-btn[data-depth="${depth}"]`);
+            if (btn) btn.focus();
+          }
+          break;
+        }
+        case "scroll-section": {
+          const target = document.getElementById(el.dataset.target);
+          if (target) target.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth", block: "start" });
+          break;
+        }
+        default:
+          break;
+      }
+    }
+
+    document.addEventListener("click", event => {
+      const el = event.target.closest("[data-action]");
+      if (!el) return;
+      if (el.disabled || el.getAttribute("aria-disabled") === "true") return;
+      handleAction(el.dataset.action, el);
+    });
+
+    document.addEventListener("keydown", event => {
+      if (event.key !== "Escape") return;
+      if (route.view === "candidate" || route.view === "compare") {
+        event.preventDefault();
+        navigate("#/");
+      }
+    });
+
+    const skipLink = $(".skip-link");
+    if (skipLink) {
+      skipLink.addEventListener("click", event => {
+        event.preventDefault();
+        const main = $("#main");
+        main.focus({ preventScroll: true });
+        main.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth", block: "start" });
+      });
+    }
+
+    window.addEventListener("hashchange", () => {
+      if (!window.location.hash.startsWith("#/")) return;
+      route = parseRoute();
+      render();
+    });
+
+    /* Initialize from the current hash without adding a history entry. */
+    if (!window.location.hash) {
+      history.replaceState(null, "", "#/");
+    }
+    route = parseRoute();
+    render();
+  </script>
+</body>
+</html>
