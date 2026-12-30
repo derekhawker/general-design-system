@@ -17,15 +17,15 @@ If the design is clearly mid-flight (broken layout, missing sections, placeholde
 
 Run the five reviews **sequentially** against the file, collecting findings as you go. Each pass is the equivalent of one standalone review skill, scoped to this file. Do not stop after the first issue — complete all five passes before fixing, so the fix phase has the full picture.
 
-1. **Accessibility audit** (`accessibility-audit`): contrast and color (WCAG AA minimums, color-only signaling, pure white/black); semantic HTML and structure (headings, button vs div, labels, alt text, ARIA discipline); keyboard navigation and focus (reachability, tab order, visible focus); motion, forms, and hit-target size.
-2. **AI slop check** (`ai-slop-check`): gradients; emoji decoration; default left-border cards; hand-drawn SVG; overused default fonts (Inter, Roboto, Arial, Fraunces, bare system stacks); the tasteful-editorial cream/serif/monogram template; landing-page shells on non-landing artifacts; meta-copy; uniform cardification; pure white/black; invented colors; off-scale spacing.
+1. **Accessibility audit** (`accessibility-audit`): contrast and color (WCAG AA minimums, color-only signaling, pure white/black); semantic HTML and structure (headings, button vs div, labels, alt text, ARIA discipline); keyboard navigation and focus (reachability, tab order, visible focus); motion, forms, hit-target size, and minimum text size (14px floor).
+2. **AI slop check** (`ai-slop-check`): gradients; emoji decoration; default left-border cards; hand-drawn SVG; overused default fonts (Inter, Roboto, Arial, Fraunces, bare system stacks); the tasteful-editorial cream/serif/monogram template; landing-page shells on non-landing artifacts; meta-copy; uniform cardification; tiny type; uppercase headings and labels; pure white/black; invented colors; off-scale spacing.
 3. **Copy audit** (`copy-audit`): remove UI instructions, defensive notes, marketing filler, repeated labels, hedging, and any line that carries no fact or decision cue; prefer labels and data.
-4. **Hierarchy and rhythm review** (`hierarchy-rhythm-review`): primary/secondary/tertiary differentiation via size, color, weight, position, density, and the 5-second test; genre fit; squint test; spacing and type scale discipline, repetition, strategic variation, palette discipline, section structure, alignment.
+4. **Hierarchy and rhythm review** (`hierarchy-rhythm-review`): primary/secondary/tertiary differentiation via size, color, weight, position, density, and the 5-second test; genre fit; squint test; spacing and type scale discipline; legibility floor (≥14px labels, 15px dense copy, 16px body); sentence-case discipline; repetition, strategic variation, palette discipline, section structure, alignment.
 5. **Interaction states pass** (`interaction-states-pass`): per-element default/hover/active/disabled/focus/loading; transition timing (0.15–0.3s state changes, longer entry/exit); `prefers-reduced-motion`; action feedback and state visibility.
 
 ## Phase 3: Aggregate, deduplicate, prioritize
 
-Aggregate findings from all four passes into one list. Merge duplicates (e.g., "focus ring removed" from both accessibility and interaction-states). Group into:
+Aggregate findings from all five passes into one list. Merge duplicates (e.g., "focus ring removed" from both accessibility and interaction-states). Group into:
 
 1. **Blockers** — accessibility failures (contrast under WCAG, missing keyboard support, removed focus rings, missing labels). These break the design for real users; fix all.
 2. **Quality issues** — AI slop tropes, broken hierarchy, missing interaction states. These cheapen the design; fix all.

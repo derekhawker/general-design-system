@@ -27,7 +27,7 @@ For each: the hex (or oklch) value, its name in the source, and its documented u
 ### Typography
 
 - **Families** — sans, serif, mono, with full fallback stacks
-- **Sizes** — the actual scale in use, not a generic one
+- **Sizes** — the actual scale in use, not a generic one; flag any size below 14px as a legibility violation and record the floor for body, dense copy, labels, and metadata
 - **Weights** — only those actually loaded
 - **Line heights** — at minimum tight (~1.1) for headlines, normal (~1.5) for body, loose (~1.7) for long-form
 - **Letter spacing** — usually only matters for all-caps labels

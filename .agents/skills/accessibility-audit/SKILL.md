@@ -46,6 +46,7 @@ Run the four reviews **sequentially** against the file, collecting findings as y
 4. **Required fields** marked with text and/or icon plus the `required` attribute, not color alone.
 5. **Input types and autocomplete.** `type="email"`, `type="tel"`, `autocomplete` attributes for autofill and mobile keyboards.
 6. **Hit targets** at least 44×44px on touch surfaces.
+7. **Minimum text size (legibility).** Flag any visible text whose computed font size is below 14px. 10–12px is always a failure; 13px is acceptable only for rare non-essential microcopy, never for navigation, labels, metadata, table cells, or essential copy. Body copy is 16px, dense tables and secondary copy 15px, and UI labels 14px minimum. If text does not fit, fix the layout — do not shrink the type.
 
 ## Phase 3: Aggregate and fix
 

@@ -29,6 +29,8 @@ Pick **specific** fonts — headline, body (often the same family), and mono if 
 
 Avoid the overused defaults — Inter, Roboto, Arial, Fraunces, bare system stacks. Do not default to display serif + neutral sans as a shortcut to sophistication; if you choose a serif, say why the subject needs an editorial or historical voice. Otherwise commit to a strong grotesk or a grotesk + mono data pairing. Pick with intent: a humanist sans (Söhne, Suisse), a modern serif (Tiempos, GT Sectra), an editorial classic (Tiempos Headline, Canela), a typewriter mono (JetBrains Mono, IBM Plex Mono), a geometric sans (Söhne Buch, Visby), depending on the mood. If a paid foundry may be out of reach, name the closest free alternative (e.g., Söhne for production, Albert Sans / Geist free).
 
+Define the type scale with a readable floor: body 16px, dense tables and secondary copy 15px, labels/navigation/metadata 14px minimum, nothing smaller. Plan the layout around that scale so larger type is absorbed by wider columns, wrapping, or stacking instead of shrinking. Commit to sentence case for headings and labels; do not use uppercase eyebrows or all-caps headings unless the brand explicitly does.
+
 ### Color
 
 Pick a tone — warm (cream, gold, terracotta), cool (gray, slate, ice, blue), or neutral (concrete, charcoal, off-white).

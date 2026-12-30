@@ -29,7 +29,7 @@ A pharmacy company is hiring a CFO. Its search committee needs to meet several c
 | Self-guided interactive web | Progressive disclosure; live filtering, selection, and comparison; shareable link | A presenter can lose the room if the interface becomes the show | Strong base, but needs presenter-friendly pacing |
 | Presenter-led hybrid | Partner walks the summary grid, opens a dossier only when asked, then compares a chosen pair | Requires the interface to work both at a glance and under exploration | **Recommended** |
 
-**Decision: presenter-led hybrid, built as one self-contained HTML experience.** The shortlist overview is deliberately presentation-safe (four summary cards, one screen on a laptop). A dossier opens in place without losing the shortlist. Comparison is opt-in and layered so the presenter can show either a half-minute snapshot or a full evidence matrix. The same file works unattended before or after the meeting.
+**Decision: presenter-led hybrid, built as one self-contained HTML experience.** The shortlist is a working sheet of four ledger rows, readable on one laptop screen, with a fixed top context bar and a fixed left file menu for switching views and candidates. Dossiers open in place; comparison is layered so the presenter can show either a half-minute snapshot or a full evidence matrix. The same file works unattended before or after the meeting.
 
 ## Key parameters and placement
 
@@ -50,18 +50,24 @@ Comparison is wanted, but it should not turn the first view into a spreadsheet. 
 
 ## Presentation and aesthetic direction
 
-Working shortlist sheet: reference artifacts are a retained-search binder, a pharmacy label, and a finance working paper. Cool pale grey ground, ink, one cobalt accent, amber only for watch-outs; Archivo display/body with IBM Plex Mono for data and labels; square edges, rule-separated rows and tables instead of cards. No stock headshots, monograms, serif editorial voice, or marketing hero. The visual system is documented at the top of the HTML source.
+Working shortlist sheet: reference artifacts are a retained-search binder, a pharmacy label, and a finance working paper. Cool pale grey ground, ink, one cobalt accent, amber only for watch-outs; Archivo display/body with IBM Plex Mono for data and labels; square edges, rule-separated rows and tables instead of cards. No stock headshots, monograms, serif editorial voice, or marketing hero.
 
-Revisions after the first build: removed the cream/serif/copper editorial theme, hero slogan, monogram cards, mandate lens, and compare tray; replaced them with the shortlist sheet, dossier rail, exposure grid, and side-by-side matrix. Added a `copy-audit` skill and tightened the system prompt/skills against the same failure modes.
+**Shell.** Fixed top context bar (brand, current view or candidate, file meta) and fixed left file menu (Views: Shortlist, Compare; Candidates: 01–04 with active state). Main content and footer sit in the offset shell. Under 1024px the left menu becomes an off-canvas drawer with a scrim, close button, focus trap, Escape/scrim/link dismissal, and focus return to the Menu button.
+
+**Typography.** Hard floor 14px for labels, navigation, metadata, and table headers; 15px dense tables and secondary copy; 16px body; 18px evidence titles, case summaries, and stat values. All visible text uses sentence case — no uppercase section headings, eyebrows, labels, nav items, or buttons. All-caps is removed from the stylesheet; hierarchy comes from size, weight, color, and rules.
+
+Revisions after the first build: removed the cream/serif/copper editorial theme, hero slogan, monogram cards, mandate lens, and compare tray; replaced them with the shortlist sheet, dossier sections, exposure grid, and side-by-side matrix. Added a `copy-audit` skill and tightened the system prompt/skills against the same failure modes. Then replaced the dossier-only rail and uppercase micro-labels with the fixed app shell and readable type floor, and recorded minimum-font-size and sentence-case rules in `system-prompt.md` and the review/aesthetic skills.
 
 ## Evaluation gate
 
 The ticket's acceptance checks are observable:
 
-- Four mock candidates appear on the shortlist overview.
-- Every card leads with a short summary (recommendation + three highlights), not the dossier.
-- Each candidate's dossier is reachable in one click and returns to the shortlist with state intact.
-- Comparison of two or more candidates works in both summary and full-dossier depths.
+- Four mock candidates appear as shortlist rows.
+- Every row leads with a short case and three facts, not the dossier.
+- Each candidate's dossier is reachable in one click from the fixed left menu and returns to the shortlist with state intact.
+- Comparison of two or more candidates works in both Snapshot and Full record depths.
+- Fixed top bar and left menu persist on scroll; mobile drawer opens, closes, traps focus, and restores focus.
+- Computed font-size minimum is 14px and no text uses uppercase transforms at 1440px or 390px.
 - Keyboard navigation, focus handling, persistence, reduced-motion behaviour, and 390 px / desktop layouts are verified in a headless browser.
 - The concept investigation above states the options, evidence, and chosen approach.
 

@@ -29,9 +29,9 @@ Skills live in `.agents/skills/<name>/SKILL.md`. When a request matches a skill 
 
 ### Review skills
 
-- `accessibility-audit` — WCAG, semantic HTML, keyboard, motion, and forms review with fixes.
+- `accessibility-audit` — WCAG, semantic HTML, keyboard, motion, forms, hit-target, and minimum-font-size review with fixes.
 - `ai-slop-check` — detect and replace generic AI-template tropes.
-- `hierarchy-rhythm-review` — review hierarchy, spacing scale, repetition, and alignment.
+- `hierarchy-rhythm-review` — review hierarchy, spacing scale, repetition, alignment, legibility floor, and sentence-case discipline.
 - `interaction-states-pass` — verify default, hover, active, disabled, focus, and loading states.
 - `copy-audit` — cut filler, meta-copy, hedging, repeated labels, and marketing tone from client-facing copy.
 - `polish-pass` — final quality gate that runs the five review skills in sequence.

@@ -30,7 +30,7 @@ State:
 
 ## Phase 3: Build screen-by-screen
 
-For each screen: mount it in the DOM (display toggling or React state within a single page); hi-fi visuals matching the design system — real components, not generic boxes; plausible real content (actual names, numbers); one primary CTA per screen, secondary actions smaller and de-emphasized. Open on the working surface, not a hero. Remove any sentence that explains the interface or sells the concept; keep labels and data.
+For each screen: mount it in the DOM (display toggling or React state within a single page); hi-fi visuals matching the design system — real components, not generic boxes; plausible real content (actual names, numbers); one primary CTA per screen, secondary actions smaller and de-emphasized. Keep every visible font size at 14px or larger (16px body, 15px dense copy, 14px labels/metadata) and use sentence case for headings and labels. Open on the working surface, not a hero. Remove any sentence that explains the interface or sells the concept; keep labels and data.
 
 Build the right device frame in HTML/CSS: an iOS frame, Android frame, macOS window, or browser window. The frame stays fixed; the prototype lives inside it.
 

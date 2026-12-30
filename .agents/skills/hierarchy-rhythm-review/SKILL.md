@@ -43,12 +43,15 @@ For the document as a whole:
 7. **Alignment.** Flag elements off-grid by a few pixels — inconsistent margins rather than intentional offset.
 8. **Repeated-label count.** One repeated pattern is rhythm; repeated labels inside every block (label + heading + bullets + note) is noise. Count the nested labels per block.
 9. **Density match.** Decision documents may be dense and scannable; flag marketing-page whitespace around thin content, and flag dense prose where a table belongs.
+10. **Legibility floor.** Flag every computed font size below 14px; 10–12px is always a defect and 13px is only for rare non-essential microcopy. Labels, navigation, metadata, and table headers are 14px minimum; dense table cells and secondary copy 15px; body copy 16px. When a larger size breaks a layout, widen the column, wrap, or stack — never shrink back.
+11. **Case discipline.** Section headings, table headers, navigation, and labels belong in sentence case. Flag uppercase section headings, tracked uppercase eyebrows, and all-caps labels as AI-template tells; remove `text-transform: uppercase` unless the brand explicitly requires it.
 
 ## Phase 3: Aggregate and fix
 
 Aggregate findings from both passes, then fix directly:
 
 - Random spacing / font sizes → snap to the file's scale (define one — 4px or 8px multiples — if missing)
+- Tiny type → raise to the floor (≥14px labels/meta, ≥15px dense tables, 16px body) and let the layout absorb the size; strip `text-transform: uppercase` from headings, labels, nav, and table headers
 - Flat hierarchy → introduce contrast (bigger headlines, more prominent primary CTA, consistently neutral body)
 - Reversed hierarchy → swap the signals (mute the loud unimportant element, reposition the buried primary)
 - Monotony → introduce one strategic break; chaos → consolidate to the strongest pattern

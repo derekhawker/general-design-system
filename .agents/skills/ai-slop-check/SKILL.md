@@ -89,6 +89,18 @@ Apply each rule below in a single pass — these patterns are obvious enough tha
 
 **Detect & replace:** equal bordered cards for unequal content; every block wrapped in a card with a repeated label-heading-bullet recipe; grids of boxes where a table or list would scan faster.
 
+### 13. Tiny type — readable floor
+
+**Default:** 16px body; 15px dense tables and secondary copy; 14px minimum for labels, navigation, metadata, and table headers. If content will not fit, change the layout.
+
+**Detect & replace:** any computed font size below 14px; 10–12px labels or metadata; 13px navigation, table cells, or essential copy; shrinking type instead of widening, wrapping, or stacking content.
+
+### 14. Uppercase headings and labels
+
+**Default:** sentence case for section headings, table headers, navigation, buttons, and labels; hierarchy from size, weight, color, and position.
+
+**Detect & replace:** uppercase section headings, tracked uppercase eyebrows, all-caps nav items, table headers, buttons, and labels (`text-transform: uppercase` with wide letter-spacing). This is a stock AI-design tell and slows reading. Keep capitals only for acronyms or an explicit brand rule.
+
 ## Phase 3: Fix and summarize
 
 Apply fixes directly. Where multiple options are reasonable (e.g., which non-Inter font), pick the most defensible default and note it so the user can override. Summarize: tropes found by category, fixes applied, open questions for the user.

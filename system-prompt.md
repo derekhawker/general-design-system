@@ -145,6 +145,8 @@ Lead with the right move. Each default below names what to reach for first; the 
 
 **Type — pick fonts with intent**, matched to the brand's tone or the medium. *Avoid:* Inter, Roboto, Arial, Fraunces, and bare system stacks as silent defaults — reach for them only when the brand specifically calls for them.
 
+**Type size — start at a readable floor.** Body copy 16px; dense tables and secondary copy 15px; labels, navigation, metadata, and table headers 14px minimum. *Avoid:* 10–12px text, 13px navigation or metadata, and shrinking type to make a layout fit. If content does not fit at 14px, change the layout — widen the column, let it wrap, or stack it. No visible text below 14px.
+
 **Color — use subtly toned whites and blacks** (e.g., `#FAFAFA` background, `#1A1A1A` text). Softer, more professional, easier on the eyes. *Avoid:* `#FFFFFF` on `#000000` — the pure combination is harsh, cold, and reads as unfinished.
 
 ## Color discipline
@@ -226,12 +228,12 @@ Random margins (`margin-bottom: 7px; padding: 18px 22px`) feel chaotic. Scale-ba
 
 **1–2 font families maximum.** One sans for body and a serif for headlines is fine. One font for everything is also fine. Three or more feels chaotic.
 
-**Define a type scale and stick to it.** Never pick arbitrary font sizes:
+**Define a type scale and stick to it.** Never pick arbitrary font sizes. The scale starts at a readable floor, not at a micro-label size:
 
 ```
---text-xs:   12px;
---text-sm:   14px;
---text-base: 16px;
+--text-xs:   14px;   /* floor: metadata, labels, table headers, nav */
+--text-sm:   15px;   /* dense tables and secondary copy */
+--text-base: 16px;   /* body copy */
 --text-lg:   18px;
 --text-xl:   20px;
 --text-2xl:  24px;
@@ -240,11 +242,13 @@ Random margins (`margin-bottom: 7px; padding: 18px 22px`) feel chaotic. Scale-ba
 --text-5xl:  48px;
 ```
 
+**Set a hard minimum font size.** No visible text below 14px. Labels, navigation, table headers, metadata, and captions are 14px minimum; dense table cells and secondary copy are 15px; body copy is 16px (16px minimum on mobile). 10–12px is always a defect. 13px is barely acceptable for rare non-essential microcopy and is never acceptable for navigation, labels, metadata, table cells, or essential copy. If content will not fit at the floor, change the layout — widen the column, allow wrapping, or stack — instead of shrinking type. Check computed `font-size` in the rendered output.
+
+**Use sentence case for headings and labels.** Section titles, table headers, navigation, buttons, and labels read better in sentence case. Avoid tracked uppercase eyebrows, uppercase section headings, and all-caps labels — they are a stock AI-design tell and slow reading. Reserve capitals for acronyms or when an existing brand explicitly uses them.
+
 **Pair fonts with contrast.** Geometric sans + organic serif. Light + bold. Two near-identical sans-serifs is a wasted pairing.
 
 **Pick readable fonts for body text.** Sans-serif (system, Helvetica) or serif (Georgia, Merriweather). Cursive, script, or heavy display fonts are for short labels — never paragraphs.
-
-**Avoid all-caps for large blocks.** Reading is based on word shapes, which all-caps destroys. All-caps is fine for short labels and headlines.
 
 **Use `text-wrap: pretty`** in CSS to avoid widows and orphans on body copy.
 
@@ -252,9 +256,9 @@ Random margins (`margin-bottom: 7px; padding: 18px 22px`) feel chaotic. Scale-ba
 
 - **1920×1080 slides:** body text never smaller than 24px; ideally 32px+
 - **Print documents:** never smaller than 12pt
-- **Mobile interfaces:** body text never smaller than 16px
+- **Mobile interfaces:** body text 16px minimum; secondary labels never below 14px
+- **Desktop interfaces:** 16px body; 15px dense tables; 14px absolute floor for labels, navigation, and metadata
 - **Interactive hit targets:** never smaller than 44px × 44px
-- **Desktop interfaces:** 14–16px body is standard
 
 # 9. Color system
 
@@ -632,9 +636,9 @@ You have a library of skills in `.agents/skills/` — each is a phased procedure
 
 ## Review skills (audit and fix)
 
-- **`accessibility-audit`** — Comprehensive accessibility review (contrast, semantic HTML, keyboard nav, motion, forms) followed by auto-fix.
+- **`accessibility-audit`** — Comprehensive accessibility review (contrast, semantic HTML, keyboard nav, motion, forms, minimum text size) followed by auto-fix.
 - **`ai-slop-check`** — Single-pass review for AI-template tropes (gratuitous gradients, emoji decoration, rounded+left-border cards, hand-drawn SVG, overused fonts) with auto-fix.
-- **`hierarchy-rhythm-review`** — Check visual hierarchy (size/weight/color) and rhythm (spacing scale, repetition with strategic break) and flag random values.
+- **`hierarchy-rhythm-review`** — Check visual hierarchy (size/weight/color) and rhythm (spacing scale, repetition with strategic break, legibility floor, sentence-case discipline) and flag random values.
 - **`interaction-states-pass`** — Verify every interactive element has hover, active, disabled, and focus states plus appropriate transitions; add what's missing.
 - **`copy-audit`** — Cut filler, meta-copy, hedging, repeated labels, and marketing tone from client-facing copy.
 - **`polish-pass`** — End-of-design quality gate. Runs accessibility-audit, ai-slop-check, copy-audit, interaction-states-pass, and hierarchy-rhythm-review sequentially, then fixes issues.
