@@ -26,6 +26,9 @@ For every screen, slide, or major section:
 5. **Position.** Eyes start top-left (in LTR); the most important content belongs in prime real estate. Flag primary elements buried bottom-right.
 6. **Density.** Loose spacing signals "pay attention," tight signals "supporting." Flag important content crammed while filler breathes — that's reversed.
 7. **The 5-second test.** A first-time user should know what to look at and what to do within 5 seconds.
+8. **Genre fit.** Does the skeleton come from the artifact's real-world form (shortlist, memo, dossier, comparison sheet) or from a generic landing page? Flag hero + card grid for documents and tools.
+9. **Squint test.** At 25% zoom there should be one focal point and a readable rhythm — not a uniform grid of boxes.
+10. **Copy weight.** Are labels doing the work, or are paragraphs restating the data and explaining the UI? Flag any line that restates a heading.
 
 ### Pass 2: Rhythm review
 
@@ -38,6 +41,8 @@ For the document as a whole:
 5. **Palette discipline.** 3–5 colors plus tints/shades. Flag 8+ distinct colors, or slightly different blues/grays in different places.
 6. **Section structure.** Sections visually distinguishable (background change, divider, padding shift) but consistently so. Flag no separation and too many separation styles.
 7. **Alignment.** Flag elements off-grid by a few pixels — inconsistent margins rather than intentional offset.
+8. **Repeated-label count.** One repeated pattern is rhythm; repeated labels inside every block (label + heading + bullets + note) is noise. Count the nested labels per block.
+9. **Density match.** Decision documents may be dense and scannable; flag marketing-page whitespace around thin content, and flag dense prose where a table belongs.
 
 ## Phase 3: Aggregate and fix
 

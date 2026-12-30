@@ -65,6 +65,30 @@ Apply each rule below in a single pass — these patterns are obvious enough tha
 
 **Detect & replace:** off-scale values (`padding: 7px 15px`, `margin: 18px`, `gap: 13px`) — they feel chaotic.
 
+### 9. The tasteful-editorial template — also a default
+
+**Default:** derive the visual language from the real artifact (shortlist sheet, bank memo, clinical label, board appendix, terminal). A strong grotesk or mono data face with one unexpected accent is often more specific than a serif.
+
+**Detect & replace:** warm cream/oatmeal background + display serif (Newsreader, Playfair, Fraunces) + sage/pine/terracotta/copper accents + huge slogans + tracked uppercase eyebrows + monogram tiles + 2×2 bordered cards + pill badges. This is the current "refined" AI look and is as templated as neon gradients.
+
+### 10. Landing-page shell on a non-landing artifact
+
+**Default:** open on the working surface — content visible, controls secondary.
+
+**Detect & replace:** hero headline, eyebrow, helper paragraph, card grid, and floating CTA wrapped around a tool, shortlist, dossier, or decision document. Use the native form: ledger rows, table, split view, index + detail.
+
+### 11. Meta-copy and decorative language
+
+**Default:** labels and facts. Put reasoning in source comments or a separate note, never in the client-facing artifact.
+
+**Detect & remove:** UI instructions ("choose a lens to…"), design rationales, defensive notes ("annotated, never hidden or ranked"), rhetorical polish, repeated "as stated" disclaimers, and boilerplate labels ("Why meet", "Three highlights", "Read through…"). One statement per fact; no sales copy about the design.
+
+### 12. Uniform cardification
+
+**Default:** hierarchy that reflects decision weight; dense rows or a sheet when items are comparable.
+
+**Detect & replace:** equal bordered cards for unequal content; every block wrapped in a card with a repeated label-heading-bullet recipe; grids of boxes where a table or list would scan faster.
+
 ## Phase 3: Fix and summarize
 
 Apply fixes directly. Where multiple options are reasonable (e.g., which non-Inter font), pick the most defensible default and note it so the user can override. Summarize: tropes found by category, fixes applied, open questions for the user.

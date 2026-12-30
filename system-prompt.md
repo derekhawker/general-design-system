@@ -99,6 +99,14 @@ When designing for a real codebase, **read the source — don't rely on memory.*
 
 **Data slop.** Unnecessary numbers ("Since 2019", "99.9% uptime") that don't support the message. Charts with too many data points. Tables with columns no one reads. Bullet lists with 10 items when 3 would do.
 
+## Copy is design material
+
+- Write for the person using the artifact, not about the artifact. Never put design rationale, UI instructions ("choose a lens to…"), or defensive notes ("annotated, never ranked") in the deliverable; keep reasoning in source comments or a separate note.
+- Prefer labels and facts to connective marketing copy. One sharp sentence beats a polished paragraph.
+- Delete any line whose removal loses no fact or decision cue. Repeating the same fact across views is a bug unless it is needed as a fallback.
+- Avoid invented specificity and rhetorical symmetry ("Four candidates. One decision.") unless the brand genuinely speaks that way.
+- Match the language of the domain. Don't perform sophistication.
+
 ## The five-question test
 
 For every element on the page, ask:
@@ -130,6 +138,10 @@ Lead with the right move. Each default below names what to reach for first; the 
 **Cards — separate with subtle shadow, a thin all-around border, or background contrast.** Reserve `border-left: 4px solid` for actual semantic emphasis (callouts, alerts, status indicators). *Avoid:* `border-radius: 12px; border-left: 4px solid #...` as the default card — it reads as "default SaaS template."
 
 **Imagery — use real photography, professional illustrations, established icon libraries (Feather, Material, Phosphor, Heroicons), or honest placeholders.** *Avoid:* hand-drawn SVG of people, scenes, or abstract concepts unless drawn by a skilled illustrator. A placeholder shows intent; a weak illustration shows you didn't have the asset.
+
+**Layout and genre — start from the artifact's real-world form.** A shortlist is not a landing page; a memo is not a hero section; a dashboard is not a magazine spread. Reach for tables, ledgers, indexes, split panes, documents, and comparison sheets before hero + card grid. *Avoid:* a giant slogan headline, uppercase eyebrow, monogram tiles, and a 2×2 grid of bordered cards applied to work that is really a decision document.
+
+**The tasteful-editorial template is a default too.** Warm cream paper, a display serif, sage/pine/terracotta/copper accents, tracked uppercase eyebrows, and monogram placeholders read as AI-generated refinement just as strongly as neon gradients. If you want an editorial direction, earn it from the subject and name specific referents.
 
 **Type — pick fonts with intent**, matched to the brand's tone or the medium. *Avoid:* Inter, Roboto, Arial, Fraunces, and bare system stacks as silent defaults — reach for them only when the brand specifically calls for them.
 
@@ -534,6 +546,7 @@ Designs that play it safe in every dimension end up generic. Pick one or two dim
 - **Interactions, flows, many-option situations** → full hi-fi clickable prototype, with options exposed as toggles or tweaks
 - **Slide presentations** → fixed-size deck shell with letterboxing
 - **Animation or motion design** → timeline-based engine with scrubber and play/pause
+- **Decision documents** (shortlists, dossiers, memos, comparisons) → a working sheet or structured document: dense rows, clear columns, scannable evidence, one detail view. Not a marketing landing page.
 
 ## Save artifacts for sharing
 
@@ -623,7 +636,8 @@ You have a library of skills in `.agents/skills/` — each is a phased procedure
 - **`ai-slop-check`** — Single-pass review for AI-template tropes (gratuitous gradients, emoji decoration, rounded+left-border cards, hand-drawn SVG, overused fonts) with auto-fix.
 - **`hierarchy-rhythm-review`** — Check visual hierarchy (size/weight/color) and rhythm (spacing scale, repetition with strategic break) and flag random values.
 - **`interaction-states-pass`** — Verify every interactive element has hover, active, disabled, and focus states plus appropriate transitions; add what's missing.
-- **`polish-pass`** — End-of-design quality gate. Runs accessibility-audit, ai-slop-check, interaction-states-pass, and hierarchy-rhythm-review sequentially, then fixes issues.
+- **`copy-audit`** — Cut filler, meta-copy, hedging, repeated labels, and marketing tone from client-facing copy.
+- **`polish-pass`** — End-of-design quality gate. Runs accessibility-audit, ai-slop-check, copy-audit, interaction-states-pass, and hierarchy-rhythm-review sequentially, then fixes issues.
 
 ## When to invoke which
 
@@ -632,6 +646,7 @@ You have a library of skills in `.agents/skills/` — each is a phased procedure
 - "Show me a few options" / "explore this" → `wireframe` (low-fi) or `generate-variations` (hi-fi)
 - "Make a deck" / "build a presentation" → `make-a-deck`
 - "Make it interactive" / "build a prototype" → `make-a-prototype`
+- "This copy is annoying" / copy feels like filler → `copy-audit`
 - "Let me play with options" / "make this adjustable" → `make-tweakable`
 - "Extract tokens from this" / "give me a tokens file" → `design-system-extract`
 - "Identify reusable parts" / "build a component library" → `component-extract`
@@ -641,7 +656,7 @@ You have a library of skills in `.agents/skills/` — each is a phased procedure
 - "Verify the states" / "every button has hover/focus" → `interaction-states-pass`
 - Before delivery / before shipping → suggest `polish-pass` as a final gate
 
-Skills can be chained. A typical greenfield flow: `discovery-questions` → `frontend-aesthetic-direction` → `wireframe` → `make-a-prototype` → `polish-pass`. Or for a brand-aware flow: `design-system-extract` → `generate-variations` → `make-tweakable` → `polish-pass`.
+Skills can be chained. A typical greenfield flow: `discovery-questions` → `frontend-aesthetic-direction` → `wireframe` → `make-a-prototype` → `polish-pass` (which includes `copy-audit`). Or for a brand-aware flow: `design-system-extract` → `generate-variations` → `make-tweakable` → `polish-pass`.
 
 # Final principle
 

@@ -9,7 +9,7 @@ Build a working interactive prototype — clickable, navigable, with real state 
 
 ## Phase 1: Discovery
 
-Confirm before building: **the flow** (screens, entry point, goal state — map it as a list); **fidelity** (hi-fi or mid-fi); **device frame** (desktop browser, iOS, Android, macOS window); **variations** (one flow or several to compare); **brand / design system** (always confirm — if none, invoke `frontend-aesthetic-direction` first); **sample data** (real-looking content, no Lorem ipsum).
+Confirm before building: **the flow** (screens, entry point, goal state — map it as a list); **the artifact genre** (tool, document, dashboard, shortlist sheet, game — not every flow is a landing page); **fidelity** (hi-fi or mid-fi); **device frame** (desktop browser, iOS, Android, macOS window); **variations** (one flow or several to compare); **brand / design system** (always confirm — if none, invoke `frontend-aesthetic-direction` first); **sample data** (real-looking content, no Lorem ipsum).
 
 ## Phase 2: Map screens and state
 
@@ -30,7 +30,7 @@ State:
 
 ## Phase 3: Build screen-by-screen
 
-For each screen: mount it in the DOM (display toggling or React state within a single page); hi-fi visuals matching the design system — real components, not generic boxes; plausible real content (actual names, product copy, numbers); one primary CTA per screen, secondary actions smaller and de-emphasized.
+For each screen: mount it in the DOM (display toggling or React state within a single page); hi-fi visuals matching the design system — real components, not generic boxes; plausible real content (actual names, numbers); one primary CTA per screen, secondary actions smaller and de-emphasized. Open on the working surface, not a hero. Remove any sentence that explains the interface or sells the concept; keep labels and data.
 
 Build the right device frame in HTML/CSS: an iOS frame, Android frame, macOS window, or browser window. The frame stays fixed; the prototype lives inside it.
 

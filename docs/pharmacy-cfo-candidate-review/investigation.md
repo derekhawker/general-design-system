@@ -35,22 +35,24 @@ A pharmacy company is hiring a CFO. Its search committee needs to meet several c
 
 For a pharmacy CFO search, the committee needs to read these dimensions in order:
 
-- **At the summary (four compact parameters per candidate):** current scope (revenue / EBITDA / footprint), sector depth, signature value-creation pattern, and timing or location. These sit directly with the short "why meet" statement and three highlights — enough to decide who to open.
-- **In the dossier (full parameter table):** add capital and governance exposure, team and systems scale, compensation as stated, and fit with Harborline's stated priorities.
-- **In comparison:** the same parameters become matrix rows, so the row order matches the mental model built on the cards. All numbers supplied by candidates are labelled "as stated."
+- **At the shortlist row (four compact parameters per candidate):** current scope (revenue / EBITDA / footprint), sector, pattern, and timing. These sit beside the short case statement and three facts — enough to decide who to open.
+- **In the dossier:** add capital and governance, team and systems, compensation as stated, and a pharmacy-finance exposure grid (core / working / limited across eight domains).
+- **In comparison:** the same parameters and exposure rows form a matrix, so the row order matches the mental model built on the shortlist. All candidate-supplied figures are labelled "as stated" once and in the dossier terms.
 
 ## Comparison model
 
 Comparison is wanted, but it should not turn the first view into a spreadsheet. The design uses:
 
-1. **Opt-in compare tray.** Each summary card has an "Add to compare" control. A persistent tray collects two to four candidates and enables the compare view. Selection survives reloads.
-2. **Layered matrix.** The default comparison shows the summary and four key parameters, the top interview probe, and the main area to explore. A "Full dossier" toggle adds evidence stories, reimbursement depth, leadership and governance, motivation, logistics, and diligence notes. This combines summary comparison, parameter comparison, and dossier comparison without forcing all three at once.
-3. **Honest rows.** "Areas to explore" is a first-class comparison row, not buried in a dossier appendix. The matrix is a decision aid, not a sales sheet.
-4. **Mandate lens.** A three-way lens control ("Margin & turnaround", "Growth & capital", "Governance & public markets") annotates each summary with how that candidate reads against one committee priority. It changes emphasis, never hides candidates or invents a ranking.
+1. **Direct comparison, no selection tray.** The Compare view shows all four candidates side by side by default. Compact column toggles narrow to two candidates; at least two stay visible. Visibility and depth survive reloads.
+2. **Layered matrix.** Snapshot shows case, three facts, key parameters, pharmacy-finance exposure, main watch-out, and first interview question. Full record adds evidence summaries, terms, all watch-outs, diligence plan, and all questions.
+3. **Honest rows.** Watch-outs and diligence are first-class rows, not buried in an appendix.
+4. **No lens gimmick.** Committee priorities sit in the mandate header once; candidates are not re-annotated or ranked by a filter that changes a sentence.
 
 ## Presentation and aesthetic direction
 
-Quiet executive-search editorial: warm paper, forest ink, a single copper accent, serif display with a plain sans for data and controls. No stock headshots or invented photography; candidates carry monogram plates so the experience stays clearly a mock dossier. The visual system is documented in the HTML source.
+Working shortlist sheet: reference artifacts are a retained-search binder, a pharmacy label, and a finance working paper. Cool pale grey ground, ink, one cobalt accent, amber only for watch-outs; Archivo display/body with IBM Plex Mono for data and labels; square edges, rule-separated rows and tables instead of cards. No stock headshots, monograms, serif editorial voice, or marketing hero. The visual system is documented at the top of the HTML source.
+
+Revisions after the first build: removed the cream/serif/copper editorial theme, hero slogan, monogram cards, mandate lens, and compare tray; replaced them with the shortlist sheet, dossier rail, exposure grid, and side-by-side matrix. Added a `copy-audit` skill and tightened the system prompt/skills against the same failure modes.
 
 ## Evaluation gate
 

@@ -17,6 +17,8 @@ Ask the user (or confirm if stated): **three adjectives** for the desired feel; 
 
 If the user is unsure, propose 2–3 aesthetic directions framed by adjective and let them pick.
 
+Name the real-world artifact this should belong to (shortlist binder, clinical monograph, board memo, field guide, terminal, etc.) and one visual mechanism it implies. Reject the "tasteful editorial" reflex — cream + display serif + sage/terracotta/copper + uppercase eyebrows + monogram tiles — unless the brief or brand explicitly calls for it.
+
 ## Phase 3: Commit to the system — make it concrete
 
 Vague aesthetic statements ("modern and clean") produce generic designs. Commit on each axis:
@@ -25,7 +27,7 @@ Vague aesthetic statements ("modern and clean") produce generic designs. Commit 
 
 Pick **specific** fonts — headline, body (often the same family), and mono if needed — with weights and a type scale. 1–2 families maximum.
 
-Avoid the overused defaults — Inter, Roboto, Arial, Fraunces, bare system stacks. Pick with intent: a humanist sans (Söhne, Suisse), a modern serif (Tiempos, GT Sectra), an editorial classic (Tiempos Headline, Canela), a typewriter mono (JetBrains Mono, IBM Plex Mono), a geometric sans (Söhne Buch, Visby), depending on the mood. If a paid foundry may be out of reach, name the closest free alternative (e.g., Söhne for production, Albert Sans / Geist free).
+Avoid the overused defaults — Inter, Roboto, Arial, Fraunces, bare system stacks. Do not default to display serif + neutral sans as a shortcut to sophistication; if you choose a serif, say why the subject needs an editorial or historical voice. Otherwise commit to a strong grotesk or a grotesk + mono data pairing. Pick with intent: a humanist sans (Söhne, Suisse), a modern serif (Tiempos, GT Sectra), an editorial classic (Tiempos Headline, Canela), a typewriter mono (JetBrains Mono, IBM Plex Mono), a geometric sans (Söhne Buch, Visby), depending on the mood. If a paid foundry may be out of reach, name the closest free alternative (e.g., Söhne for production, Albert Sans / Geist free).
 
 ### Color
 

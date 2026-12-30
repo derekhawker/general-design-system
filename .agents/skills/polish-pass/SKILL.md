@@ -1,11 +1,11 @@
 ---
 name: polish-pass
-description: Run the final quality gate before delivery: accessibility, AI-slop, hierarchy/rhythm, and interaction-states reviews, aggregated and fixed. Use before shipping or whenever the user asks for a final polish.
+description: Run the final quality gate before delivery: accessibility, AI-slop, copy, hierarchy/rhythm, and interaction-states reviews, aggregated and fixed. Use before shipping or whenever the user asks for a final polish.
 ---
 
 # Polish Pass: End-of-Design Quality Gate
 
-Run a comprehensive quality check before a design is shown to stakeholders or shipped. **A polished and an unpolished design are the same idea executed at different levels of care — and the gap is what people actually see.** This is the umbrella for the four narrower review skills; use it as the final gate before delivery.
+Run a comprehensive quality check before a design is shown to stakeholders or shipped. **A polished and an unpolished design are the same idea executed at different levels of care — and the gap is what people actually see.** This is the umbrella for the five narrower review skills; use it as the final gate before delivery.
 
 ## Phase 1: Confirm scope
 
@@ -13,14 +13,15 @@ Polish the HTML file the user just finished or asked about; otherwise the projec
 
 If the design is clearly mid-flight (broken layout, missing sections, placeholder content still being iterated), say so and ask whether to polish now or after the structure settles.
 
-## Phase 2: Run four review passes
+## Phase 2: Run five review passes
 
-Run the four reviews **sequentially** against the file, collecting findings as you go. Each pass is the equivalent of one standalone review skill, scoped to this file. Do not stop after the first issue — complete all four passes before fixing, so the fix phase has the full picture.
+Run the five reviews **sequentially** against the file, collecting findings as you go. Each pass is the equivalent of one standalone review skill, scoped to this file. Do not stop after the first issue — complete all five passes before fixing, so the fix phase has the full picture.
 
 1. **Accessibility audit** (`accessibility-audit`): contrast and color (WCAG AA minimums, color-only signaling, pure white/black); semantic HTML and structure (headings, button vs div, labels, alt text, ARIA discipline); keyboard navigation and focus (reachability, tab order, visible focus); motion, forms, and hit-target size.
-2. **AI slop check** (`ai-slop-check`): aggressive gradients; emoji decoration; default left-border cards; hand-drawn SVG; overused default fonts (Inter, Roboto, Arial, Fraunces, bare system stacks); pure white/black; invented colors; off-scale spacing.
-3. **Hierarchy and rhythm review** (`hierarchy-rhythm-review`): primary/secondary/tertiary differentiation via size, color, weight, position, density, and the 5-second test; spacing and type scale discipline, repetition, strategic variation, palette discipline, section structure, alignment.
-4. **Interaction states pass** (`interaction-states-pass`): per-element default/hover/active/disabled/focus/loading; transition timing (0.15–0.3s state changes, longer entry/exit); `prefers-reduced-motion`; action feedback and state visibility.
+2. **AI slop check** (`ai-slop-check`): gradients; emoji decoration; default left-border cards; hand-drawn SVG; overused default fonts (Inter, Roboto, Arial, Fraunces, bare system stacks); the tasteful-editorial cream/serif/monogram template; landing-page shells on non-landing artifacts; meta-copy; uniform cardification; pure white/black; invented colors; off-scale spacing.
+3. **Copy audit** (`copy-audit`): remove UI instructions, defensive notes, marketing filler, repeated labels, hedging, and any line that carries no fact or decision cue; prefer labels and data.
+4. **Hierarchy and rhythm review** (`hierarchy-rhythm-review`): primary/secondary/tertiary differentiation via size, color, weight, position, density, and the 5-second test; genre fit; squint test; spacing and type scale discipline, repetition, strategic variation, palette discipline, section structure, alignment.
+5. **Interaction states pass** (`interaction-states-pass`): per-element default/hover/active/disabled/focus/loading; transition timing (0.15–0.3s state changes, longer entry/exit); `prefers-reduced-motion`; action feedback and state visibility.
 
 ## Phase 3: Aggregate, deduplicate, prioritize
 

@@ -4,7 +4,7 @@ Repository guidance for design work in this repository.
 
 ## What this repository is
 
-This repository holds a design-agent system prompt and a library of 14 procedural design skills.
+This repository holds a design-agent system prompt and a library of 15 procedural design skills.
 
 ## Design tasks
 
@@ -33,7 +33,8 @@ Skills live in `.agents/skills/<name>/SKILL.md`. When a request matches a skill 
 - `ai-slop-check` — detect and replace generic AI-template tropes.
 - `hierarchy-rhythm-review` — review hierarchy, spacing scale, repetition, and alignment.
 - `interaction-states-pass` — verify default, hover, active, disabled, focus, and loading states.
-- `polish-pass` — final quality gate that runs the four review skills in sequence.
+- `copy-audit` — cut filler, meta-copy, hedging, repeated labels, and marketing tone from client-facing copy.
+- `polish-pass` — final quality gate that runs the five review skills in sequence.
 
 Skills can be chained. A typical greenfield flow is `discovery-questions` → `frontend-aesthetic-direction` → `wireframe` → `make-a-prototype` → `polish-pass`. A brand-aware flow is `design-system-extract` → `generate-variations` → `make-tweakable` → `polish-pass`.
 
