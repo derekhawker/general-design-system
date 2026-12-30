@@ -7,7 +7,7 @@ description: Review client-facing copy for filler, meta-instructions, hedging, r
 
 Review every visible string in the artifact as design material. Useless copy is not harmless — it insults the reader's attention and makes the design feel generated. **The best copy pass is mostly deletion.**
 
-Shared examples of copy slop — meta-copy, filler, boilerplate labels, rhetorical symmetry, repeated disclaimers — live in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Sequence, action-label, and help-copy refactoring tips live in [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md).
+Shared examples of copy slop — meta-copy, filler, boilerplate labels, rhetorical symmetry, repeated disclaimers — live in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Sequence, action-label, title/description, and help-copy guidelines live in [UX-GUIDELINES.md](../../../UX-GUIDELINES.md); apply them while writing and verify them here.
 
 ## Phase 1: Inventory visible strings
 

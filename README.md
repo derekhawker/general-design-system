@@ -1,6 +1,6 @@
 # General Design System
 
-Design-agent system prompt, a library of 15 procedural design skills, a shared slop catalogue, and published design artifacts.
+Design-agent system prompt, a library of 15 procedural design skills, shared UX guidelines and slop catalogue, and published design artifacts.
 
 **Live site:** https://derekhawker.github.io/general-design-system/
 
@@ -11,7 +11,7 @@ Design-agent system prompt, a library of 15 procedural design skills, a shared s
 - `system-prompt.md` — design-agent role, workflow, principles, and skill catalogue.
 - `.agents/skills/` — 15 procedural skills: production, system extraction, and review.
 - `SLOP-EXAMPLES.md` — shared catalogue of slop patterns and replacements.
-- `UI-REFACTORING-TIPS.md` — compiled UI refactoring tips from the Refactoring UI YouTube series, with source timestamps.
+- `UX-GUIDELINES.md` — practical UX guidelines distilled from the Refactoring UI YouTube series, with source timestamps.
 - `AGENTS.md` — repository guidance for design work.
 - `docs/` — GitHub Pages site: artifact hub and individual artifacts under `docs/<name>/`.
 

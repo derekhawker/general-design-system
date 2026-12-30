@@ -9,7 +9,7 @@ Review the current design for the visual tropes that signal "AI-generated templa
 
 Each rule is **positive-first**: the default to reach for, then the patterns to detect and replace. At write-time, bias toward the default; at review-time, scan for the detection patterns.
 
-The full catalogue with tells, rationale, and replacements lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Check every pattern there; the rules below are the standing checklist. Refactoring moves that fix hierarchy, color, surface, form, and consistency problems live in [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md).
+The full catalogue with tells, rationale, and replacements lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Check every pattern there; the rules below are the standing checklist. First-pass defaults and replacements for hierarchy, color, surface, form, component, and consistency problems live in [UX-GUIDELINES.md](../../../UX-GUIDELINES.md); apply them while building and verify them here.
 
 ## Phase 1: Identify the surface
 

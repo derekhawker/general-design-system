@@ -5,7 +5,7 @@ description: Review a design for WCAG accessibility issues—contrast, semantic 
 
 # Accessibility Audit: WCAG and Inclusive Design Review
 
-Review the current design for accessibility issues across contrast, semantic structure, keyboard navigation, motion, and forms. Fix any issues found. **Good accessibility is good design — it benefits everyone.** For form, contrast, and hierarchy refactoring patterns from the Refactoring UI series, see [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md).
+Review the current design for accessibility issues across contrast, semantic structure, keyboard navigation, motion, and forms. Fix any issues found. **Good accessibility is good design — it benefits everyone.** The shared first-pass standards for forms, contrast, hierarchy, and responsive behavior live in [UX-GUIDELINES.md](../../../UX-GUIDELINES.md); verify the design against them here, as the audit safeguards the same standard the build skills apply.
 
 ## Phase 1: Identify the surface to audit
 

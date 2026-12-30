@@ -5,7 +5,7 @@ description: Extract design tokens (color, typography, spacing, radii, shadow) f
 
 # Design System Extract: Pull Tokens from Sources
 
-Extract design tokens (color, typography, spacing, radii, shadow) from a brand reference, codebase, or screenshots, and emit a structured tokens file. Use this when starting design work that should match an existing visual language. Once tokens exist, future designs reference them — keeping the system consistent without re-asking the user for values. For the token practices distilled from live UI refactors, see [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md).
+Extract design tokens (color, typography, spacing, radii, shadow) from a brand reference, codebase, or screenshots, and emit a structured tokens file. Use this when starting design work that should match an existing visual language. Once tokens exist, future designs reference them — keeping the system consistent without re-asking the user for values. The shared first-pass standard for hierarchy, typography, color roles, forms, surfaces, navigation, tables, and responsive behavior lives in [UX-GUIDELINES.md](../../../UX-GUIDELINES.md); use it to judge which roles and values the token system must provide so later designs can apply it on the first pass.
 
 ## Phase 1: Identify sources
 
@@ -13,7 +13,7 @@ The user may provide a codebase (read theme files: `theme.ts`, `tokens.css`, `_v
 
 ## Phase 2: Extract by category
 
-Capture concrete values from the source — never guess.
+Capture concrete values from the source — never guess. Extract the roles later designs need to build correctly against [UX-GUIDELINES.md](../../../UX-GUIDELINES.md): text and icon roles, verified foreground/background pairs, heading weights, reading measure, control heights, table rules, and focus/selection treatments — not only raw color and size values.
 
 ### Colors
 

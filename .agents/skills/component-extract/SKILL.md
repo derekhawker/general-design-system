@@ -7,7 +7,7 @@ description: Walk a design and identify reusable components, variants, and state
 
 Walk a design and identify the reusable components hidden inside it; emit a component inventory the user can turn into a component library or design system. Use this when the user has a finished page or flow and wants to "make it a system," "build a component library," or hand off structured pieces.
 
-**Pages are arrangements of components.** Extracting them turns a pile of one-offs into something maintainable. For component-level refactoring patterns (input groups, status vs button semantics, progressive disclosure, destructive actions), see [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md).
+**Pages are arrangements of components.** Extracting them turns a pile of one-offs into something maintainable. The shared first-pass standard for component behavior lives in [UX-GUIDELINES.md](../../../UX-GUIDELINES.md); use its sections on hierarchy, forms, surfaces, navigation, tables, states, and content as the standard the inventory must encode — input groups, status vs button semantics, progressive disclosure, destructive actions, and responsive patterns.
 
 ## Phase 1: Identify the surface
 
@@ -61,6 +61,7 @@ Flag these as part of the deliverable — they're the work needed to turn the de
 - **Missing variants** — e.g., delete actions in the design but no destructive button, or no quiet secondary destructive treatment
 - **Missing form structure** — placeholder-only labels, stretched inputs, long unsectioned forms, or rarely used create forms that aren't behind progressive disclosure
 - **Off-scale values** — spacing or sizes outside the established token scale; snap them
+- **Guideline defaults missing** — components that lack the first-pass standards in [UX-GUIDELINES.md](../../../UX-GUIDELINES.md): outside labels, sized inputs, attached table extensions, quiet secondary destructive treatment, active states without layout shift, responsive table behavior, or consolidated help and status chrome
 
 ## Phase 5: Emit and hand off
 

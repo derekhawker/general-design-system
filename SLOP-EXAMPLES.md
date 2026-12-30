@@ -1,6 +1,6 @@
 # Slop examples
 
-A shared catalogue of the patterns that make a design read as generated or templated. Review skills and the system prompt reference this file; add new examples here first, then wire the check into the relevant skill.
+A shared catalogue of the patterns that make a design read as generated or templated. Review skills and the system prompt reference this file; add new examples here first, then wire the check into the relevant skill. The positive first-pass defaults for hierarchy, layout, typography, color, forms, surfaces, navigation, tables, content, and responsiveness live in [UX-GUIDELINES.md](UX-GUIDELINES.md); apply those while building and use this catalogue as the detection checklist.
 
 Each entry gives the tell, why it fails, and the replacement. Detection is not a guess about intent — if the rendered output matches a tell, fix it or record why the brand genuinely calls for it.
 

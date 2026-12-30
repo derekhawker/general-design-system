@@ -5,7 +5,7 @@ description: Run a structured kickoff question round at the start of new or ambi
 
 # Discovery Questions: Kickoff Question Protocol
 
-Run a structured question round at the start of new or ambiguous design work. **Asking good questions is the single biggest lever for design quality** — bad designs come from missing context, not missing skill.
+Run a structured question round at the start of new or ambiguous design work. **Asking good questions is the single biggest lever for design quality** — bad designs come from missing context, not missing skill. The shared standard for the design that follows is [UX-GUIDELINES.md](../../../UX-GUIDELINES.md); use the question round to surface the brand, format, density, audience, and responsive constraints those guidelines depend on.
 
 ## Phase 1: Read what's already attached
 
@@ -54,7 +54,7 @@ Ask the whole round once, then **wait for the answers** — don't anticipate the
 
 - Briefly recap the choices that most affect the design
 - Note answers you'd push back on (gently — the user is the manager)
-- Proceed to the appropriate building skill (`make-a-deck`, `make-a-prototype`, `wireframe`, etc.)
+- Proceed to the appropriate building skill (`make-a-deck`, `make-a-prototype`, `wireframe`, etc.), which applies [UX-GUIDELINES.md](../../../UX-GUIDELINES.md) from the first pass
 
 If you later discover an early answer was wrong (e.g., the user said "no novel ideas" but their feedback wants bolder choices), surface the contradiction and re-question rather than carrying the wrong assumption.
 

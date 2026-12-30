@@ -7,7 +7,7 @@ description: Establish and document a concrete aesthetic direction (typography, 
 
 Establish an aesthetic direction (typography, color, density, mood, component style) when the user is designing without an existing brand or design system. Use this **before** hi-fi work in a greenfield context: mocking hi-fi from scratch without committing to an aesthetic is the fastest path to AI-template output. Pick a direction first, then design within it.
 
-The shared catalogue of slop patterns — template tells, density traps, numbering overuse, type and color defaults — lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Check the direction against it before going hi-fi. For concrete refactoring moves on typography, color, surfaces, and imagery, see [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md).
+The shared catalogue of slop patterns — template tells, density traps, numbering overuse, type and color defaults — lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Check the direction against it before going hi-fi. The practical first-pass defaults for hierarchy, layout, typography, color, forms, surfaces, navigation, tables, content, and responsiveness live in [UX-GUIDELINES.md](../../../UX-GUIDELINES.md); bake them into the direction now so they are applied while designing, not cleaned up later.
 
 ## Phase 1: Confirm there's truly no existing context
 
@@ -44,6 +44,10 @@ Build neutrals as a fixed palette with roles (primary text, secondary text, icon
 ### Density
 
 Pick a spacing scale (4px or 8px base) and a density — tight (compact dashboards, dense data UIs), normal (typical product UI), or loose (editorial, marketing, premium, generous whitespace). Density is felt as much as seen. Match it to the artifact: working documents (shortlists, dossiers, memos, briefs) run compact with tight gutters, close rows, and measured display sizes — not modern-SaaS air or hero-scale headings. State explicitly which slop defaults you are avoiding. Spacing should scale with type size: if base type rises, margins, padding, line height, and control heights (commonly 40–48px) rise together. Use surface shifts, spacing, and light rules before adding borders; prefer one separation mechanism over border + shadow + background stacking.
+
+### Layout, content, and responsiveness
+
+Apply the guideline defaults while choosing the system, not after building. One primary action per screen; a proportional grid; sections and metadata grouped with their content; labels, spacing, and light rules before nested borders (UX-GUIDELINES.md §1, §3). Forms put labels outside inputs, use input length as an affordance, pair label and help copy with their field, and keep submit placement consistent app-wide (§4). Navigation keeps the global bar on top, puts the page title and its child links below, separates frequent from infrequent links, and shows item counts when sections hide content (§8). For data-heavy artifacts, specify aligned table cells, a label column instead of repeated cell labels, and distinct section-title rows (§9). Choose the mobile pattern deliberately — accordion, stacked columns, or horizontal scroll with a visible cue — and re-prioritize hierarchy on mobile instead of merely stacking (§11). Lead with context before asking for action, use direct action labels, and drop descriptions that repeat titles (§13).
 
 ### Border radius and shadow
 

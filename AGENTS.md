@@ -2,7 +2,7 @@
 
 Repository guidance for design work in this repository.
 
-The shared catalogue of slop patterns and replacements is [SLOP-EXAMPLES.md](SLOP-EXAMPLES.md). Review skills reference it; add new patterns there first. The compiled UI refactoring tips from the Refactoring UI YouTube series are in [UI-REFACTORING-TIPS.md](UI-REFACTORING-TIPS.md); review and production skills reference it for concrete fixes.
+The shared catalogue of slop patterns and replacements is [SLOP-EXAMPLES.md](SLOP-EXAMPLES.md). Review skills reference it; add new patterns there first. [UX-GUIDELINES.md](UX-GUIDELINES.md) holds practical UX guidelines distilled from the Refactoring UI YouTube series; read it before design work and apply it in production skills from the first pass. Review skills verify the same standard.
 
 ## What this repository is
 
@@ -10,7 +10,7 @@ This repository holds a design-agent system prompt and a library of 15 procedura
 
 ## Design tasks
 
-Read [system-prompt.md](system-prompt.md) before any design task. It defines your role (designer, not code generator), workflow, design principles, and when to use each skill.
+Read [system-prompt.md](system-prompt.md) and [UX-GUIDELINES.md](UX-GUIDELINES.md) before any design task. They define your role (designer, not code generator), workflow, design principles, first-pass UX defaults, and when to use each skill.
 
 Skills live in `.agents/skills/<name>/SKILL.md`. When a request matches a skill description, load the skill with the `skill` tool when available, or read the matching `SKILL.md` directly, then follow its phases. Skills are reference procedures, not blanket authorization for edits outside the requested scope.
 

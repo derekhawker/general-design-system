@@ -1,13 +1,13 @@
 ---
 name: polish-pass
-description: Run the final quality gate before delivery: accessibility, AI-slop, copy, hierarchy/rhythm, and interaction-states reviews, aggregated and fixed. Use before shipping or whenever the user asks for a final polish.
+description: Run the final quality gate before delivery — accessibility, AI-slop, copy, hierarchy/rhythm, and interaction-states reviews, aggregated and fixed. Use before shipping or whenever the user asks for a final polish.
 ---
 
 # Polish Pass: End-of-Design Quality Gate
 
 Run a comprehensive quality check before a design is shown to stakeholders or shipped. **A polished and an unpolished design are the same idea executed at different levels of care — and the gap is what people actually see.** This is the umbrella for the five narrower review skills; use it as the final gate before delivery.
 
-The shared catalogue of slop patterns lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md); use it when running the AI slop and hierarchy/rhythm passes below. The compiled Refactoring UI tips with source timestamps live in [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md); use them for concrete hierarchy, form, color, surface, table, and consistency fixes.
+The shared catalogue of slop patterns lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md); use it when running the AI slop and hierarchy/rhythm passes below. The shared UX guidelines with source timestamps live in [UX-GUIDELINES.md](../../../UX-GUIDELINES.md); they are the first-pass standard for hierarchy, forms, color, surfaces, tables, content, and consistency — this pass restores them rather than introducing a separate style.
 
 ## Phase 1: Confirm scope
 
@@ -37,7 +37,7 @@ Aggregate findings from all five passes into one list. Merge duplicates (e.g., "
 
 Fix every blocker and quality issue directly. For ambiguous fixes (e.g., the design uses Inter but no brand font is stated), pick a defensible default and note it so the user can override. Note and skip clear false positives (e.g., a third-party embed's contrast).
 
-Common refactoring fixes from [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md):
+When a check fails, restore the [UX-GUIDELINES.md](../../../UX-GUIDELINES.md) defaults:
 - Border soup → remove redundant borders; separate with spacing, a background shift, or one shadow.
 - Competing primaries / loud destructive actions → keep one primary, demote secondaries, give non-primary destructive actions a quiet secondary treatment.
 - Opacity-derived or failing colors → use fixed neutral tokens with roles and verified contrast-safe brand/semantic variants (light tinted backgrounds with dark text for hard hues).

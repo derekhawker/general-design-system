@@ -7,6 +7,8 @@ description: Produce three or more low-fidelity wireframes or storyboards to exp
 
 Produce low-fidelity wireframes or storyboards to explore a flow, layout, or idea before committing to hi-fi design. Use this when the user wants to "explore options," "sketch something out," or "see a few directions," or when the problem is open enough that hi-fi work would be wasted. **Wireframes are disposable** — their value is breadth of options, not the fidelity of any one.
 
+Apply the structural defaults in [UX-GUIDELINES.md](../../../UX-GUIDELINES.md) even at low fidelity: one primary action per screen, clear hierarchy, content before the ask, a proportional grid and constrained measure, deliberate mobile patterns, and direct labels (§1–§3, §8, §11, §13). Leave visual polish — palette, type personality, shadows — to hi-fi.
+
 ## Phase 1: Understand the goal
 
 Confirm: **what's being explored** (a screen, a flow, a navigation pattern, an information hierarchy, an interaction model); **the user goal** on this screen or flow; **constraints** (mobile or desktop, existing context or greenfield, non-negotiable elements); **number of variations** (3 minimum, 5–6 ceiling per round); **axis of variation** (layout? density? step count? CTA placement?).
@@ -28,7 +30,7 @@ This is the one context where hand-drawn-feeling SVG (rectangles, lines, simple 
 
 ## Phase 3: Sketch variations
 
-Produce **at least 3** variations differing on the established axis. Lay single-screen variations side-by-side on a single HTML canvas; build flow variations as small storyboards (3–5 screens each).
+Produce **at least 3** variations differing on the established axis. Lay single-screen variations side-by-side on a single HTML canvas; build flow variations as small storyboards (3–5 screens each). Keep each variation structurally sound against the UX guidelines while varying the axis — a wireframe explores structure, not defects.
 
 Vary across layout (centered / split-screen / grid), information density, flow structure (single page / multi-step / progressive disclosure), CTA placement, or navigation pattern. Order from most by-the-book to most novel — the user picks something interesting more readily when the safe option sits next to a riskier one.
 

@@ -7,7 +7,7 @@ description: Review a design's visual hierarchy and rhythm—primary/secondary/t
 
 Review the current design for visual hierarchy and rhythm — the two qualities that most distinguish "intentional" from "AI-generated" — and fix issues found. **Hierarchy guides the eye** (what gets looked at first, second, third); **rhythm makes the design feel intentional** (repetition with strategic variation). When they're right, the design feels effortless to scan.
 
-The full catalogue of slop patterns, including numbering, density, and brand-mismatch tells, lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Use it alongside this review. The compiled Refactoring UI tips with source timestamps live in [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md); use them for hierarchy, spacing, alignment, and consistency fixes.
+The full catalogue of slop patterns, including numbering, density, and brand-mismatch tells, lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Use it alongside this review. The shared UX guidelines with source timestamps live in [UX-GUIDELINES.md](../../../UX-GUIDELINES.md); verify hierarchy, spacing, alignment, table scanability, content, and consistency against the same standard the build skills apply on the first pass.
 
 ## Phase 1: Identify the surface
 
@@ -34,7 +34,7 @@ For every screen, slide, or major section:
 11. **Primary action discipline.** One primary action per screen; flag competing filled buttons. Destructive actions are not automatically loud red — if destructive isn't primary, demote it to a quiet secondary treatment and move it away from the title.
 12. **Repeating chrome and semantics.** De-emphasize heavy headers, repeated per-row help icons, and notes that compete with the main task. Remove button styling from titles that aren't buttons, make links look like links, and give status values a checkbox/badge treatment rather than a removable pill-with-X when nothing is deleted.
 13. **Active state without shift.** Active navigation should be visually distinct without changing weight in a way that nudges layout; use color, background, or border. Reserve accent color for the selected tab — don't rainbow-color every tab.
-14. **Headings and titles.** The page title sits below the global bar and owns child links; heavy header chrome should be lightened. Each item title should state the point with its description quieter; dense data titles stay measured. Check against `UI-REFACTORING-TIPS.md` §2.
+14. **Headings and titles.** The page title sits below the global bar and owns child links; heavy header chrome should be lightened. Each item title should state the point with its description quieter; dense data titles stay measured. Check against [UX-GUIDELINES.md](../../../UX-GUIDELINES.md) §2.
 15. **Primary action color fallback.** If the brand color resembles a warning/disruptive hue (yellow or red), a dark neutral from the brand palette can carry primary actions while semantic hues stay reserved for warnings.
 
 ### Pass 2: Rhythm review

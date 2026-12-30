@@ -1,8 +1,8 @@
-# UI refactoring tips
+# UX guidelines
 
-Compiled from transcripts of the six-video **Refactoring UI** YouTube series by Steve Schoger (2018–2019). Each tip comes from a live page refactor; timestamps point to the video timeline, and the links below open the source.
+Practical UX guidelines distilled from transcripts of the six-video **Refactoring UI** YouTube series by Steve Schoger (2018–2019). Each guideline comes from a live page review; timestamps point to the video timeline, and the links below open the source.
 
-Use this with [SLOP-EXAMPLES.md](SLOP-EXAMPLES.md) and the review skills. The series predates several rules this repository now holds, so the **Adaptation notes** at the end override era-specific examples (sentence case, 14px type floor, compact density, no silent system-font default). The transferable principle is the tip; the 2018 pixel values are examples, not tokens.
+Apply these while designing — when choosing hierarchy, layout, typography, color, forms, surfaces, navigation, tables, content, and responsive behavior — not just as a late review checklist. Use them with [SLOP-EXAMPLES.md](SLOP-EXAMPLES.md), the system prompt, and the production, system, and review skills from the first pass; the review skills verify the same standard. The series predates several rules this repository now holds, so the **Adaptation notes** at the end override era-specific examples (sentence case, 14px type floor, compact density, no silent system-font default). The transferable principle is the guideline; the 2018 pixel values are examples, not tokens.
 
 | Key | Video | Length |
 | --- | --- | --- |
@@ -144,9 +144,9 @@ Use this with [SLOP-EXAMPLES.md](SLOP-EXAMPLES.md) and the review skills. The se
 - **Pick the right pattern for long mobile tables.** Dropdown vs accordion vs horizontal scroll vs stacked columns each has a cost; accordions suit long sections where scrolling back to top tabs is painful; horizontal scroll is a valid fallback when paired with a fade/cut-off cue; sometimes a zoomed-out desktop view is preferable. Prototype uncertain choices rather than guessing. (WSS 12:05)
 - **Prioritize efficient movement over fitting everything in one view on mobile.** A dense desktop table cannot show all columns on a phone; decide whether scanning or moving around matters more for the task. (WSS 12:33)
 
-## 12. Consistency and refactoring process
+## 12. Consistency and iteration process
 
-- **Refactor one complex panel first, then transfer the treatment.** Solve the hardest layout, prove the pattern, and copy the alignment/spacing/icon/control changes to sibling panels. (Transistor 5:30, 14:17)
+- **Solve one complex panel first, then transfer the treatment.** Start with the hardest layout, prove the pattern, and copy the alignment/spacing/icon/control changes to sibling panels. (Transistor 5:30, 14:17)
 - **Separate global template changes from page changes.** On shared templates, audit what a global change does to every page before committing; touch page-specific layout after. (Transistor 0:54, 14:55)
 - **Normalize shared values across the product.** Match corner radius on buttons and panels, border widths, icon set/weight, link styles, date formats, control heights, and submit positions. (Bad About 6:00; Resolute 6:52; Transistor 11:11)
 - **Carry coupled adjustments together.** Increasing font size requires spacing adjustments; increasing border width requires softening its color; changing font family requires retuning sizes/weights. (WSS 2:02, 10:55; Transistor 11:13)

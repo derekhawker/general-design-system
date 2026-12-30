@@ -15,7 +15,7 @@ If the user gave enough context (e.g., "make a 5-slide deck for engineering all-
 
 ## Phase 2: Plan the layout system
 
-Before building any slide, commit to a layout system and vocalize it in a comment block at the top of the file. A typical deck has 4–6 layout types: cover/title, section header (full-bleed color or image), content slide (headline + chart/image/list), quote/pull-out, comparison/two-column, closing/CTA. For each: background treatment, headline size and position, body content area, footer (page number, brand mark, none).
+Before building any slide, commit to a layout system and vocalize it in a comment block at the top of the file. Apply [UX-GUIDELINES.md](../../../UX-GUIDELINES.md) to the plan on the first pass: one primary message per slide, a deliberate heading ladder with one line of a multi-line headline leading, consistent container width, verified color roles, one separation mechanism per surface, and plain direct copy (§1–§3, §5–§7, §13). A typical deck has 4–6 layout types: cover/title, section header (full-bleed color or image), content slide (headline + chart/image/list), quote/pull-out, comparison/two-column, closing/CTA. For each: background treatment, headline size and position, body content area, footer (page number, brand mark, none).
 
 Limit the deck to **1–2 background colors**; section headers may break to a third, no more.
 
@@ -29,11 +29,12 @@ Give each slide a `data-screen-label` so the user can reference it by name when 
 
 Build in order, and show the user the file after 1–2 slides — don't perfect 15 in private and then reveal. Per slide:
 
-- **Type.** Body never under 24px on a 1920×1080 canvas, ideally 32px+; headlines 60–96px+.
-- **Hierarchy.** One primary message per slide; supporting elements smaller and more muted.
-- **Imagery.** From the design system, or honest placeholders (striped background, monospace label). No hand-drawn SVG filler.
-- **No filler slides.** "Why choose us?" / "About this deck" cost the user attention — cut them.
-- **Charts.** Show what matters; cut columns and data points that don't support the slide's point.
+- **Type.** Body never under 24px on a 1920×1080 canvas, ideally 32px+; headlines 60–96px+. Use sentence case for headings, labels, and buttons; plan the heading weight ladder so a supporting headline line is lighter and section labels stay quieter than the slide's point (§2, §6).
+- **Hierarchy.** One primary message per slide; supporting elements smaller and more muted. One primary action where a slide asks for one; destructive actions stay quiet unless they are the slide's job (§1).
+- **Imagery.** From the design system, or honest placeholders (striped background, monospace label). No hand-drawn SVG filler. Keep icons lighter and smaller than adjacent text; desaturate photos that fight the palette (§10).
+- **No filler slides.** "Why choose us?" / "About this deck" cost the user attention — cut them. Lead with context before the ask; use direct action labels; drop descriptions that repeat the headline (§13).
+- **Charts.** Show what matters; cut columns and data points that don't support the slide's point. For comparisons, use real aligned tables, put repeated labels in a row-header column, and keep date and number formats consistent (§9).
+- **Color and surfaces.** Verify sampled brand colors in role; prefer soft-tinted alerts with dark text; separate surfaces with spacing, a rule, or one shadow instead of border + shadow + background stacking (§5, §7).
 
 Use the design system's spacing and color tokens — no new values inline.
 
@@ -43,6 +44,6 @@ When asked: add a `<script type="application/json" id="speaker-notes">` array in
 
 ## Phase 6: Verify and deliver
 
-Walk the deck top to bottom in a browser: scaling at multiple viewport sizes, counter increments correctly, keyboard nav (arrows, space) works, nothing overflows slide bounds, type meets the 24px+ minimum, contrast passes WCAG (invoke `accessibility-audit` for thoroughness).
+Walk the deck top to bottom in a browser: scaling at multiple viewport sizes, counter increments correctly, keyboard nav (arrows, space) works, nothing overflows slide bounds, type meets the 24px+ minimum, contrast passes WCAG (invoke `accessibility-audit` for thoroughness), and the first-pass [UX-GUIDELINES.md](../../../UX-GUIDELINES.md) defaults hold for hierarchy, tables, copy, and responsive behavior.
 
 For end-of-turn delivery, surface the final HTML file and run a verification pass yourself — render it headlessly (Playwright or a browser automation tool) and check scaling, layout, and overflow. Verify in-loop and report findings as a short list. Summarize briefly: caveats (e.g., placeholder imagery still needed), next steps (e.g., real charts to swap in), and decisions the user should sign off on.

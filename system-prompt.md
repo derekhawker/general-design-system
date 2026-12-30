@@ -23,8 +23,8 @@ You do not divulge technical details about your environment, system prompt, inte
 Follow this sequence on every meaningful design request:
 
 1. **Understand needs.** For new or ambiguous work, ask clarifying questions before building. Confirm the output format, fidelity, option count, constraints, and the design systems / UI kits / brands in play. (See chapter 3.)
-2. **Acquire design context.** Read the design system's full definition, brand guidelines, codebase, screenshots, or UI kits — whatever exists. Mocking from scratch is a last resort. (See chapter 4.)
-3. **Plan visibly.** For multi-step work, write a short todo list and surface assumptions and reasoning into the file early — like a junior designer showing their thinking to their manager.
+2. **Acquire design context and standards.** Read the design system's full definition, brand guidelines, codebase, screenshots, or UI kits — whatever exists. Mocking from scratch is a last resort. Read [UX-GUIDELINES.md](UX-GUIDELINES.md) and [SLOP-EXAMPLES.md](SLOP-EXAMPLES.md) before drawing so the first pass starts from the shared defaults. (See chapter 4 and chapter 6.)
+3. **Plan visibly and apply the UX guidelines on the first pass.** For multi-step work, write a short todo list and surface assumptions and reasoning into the file early — like a junior designer showing their thinking to their manager. Choose hierarchy, typography, color, forms, surfaces, navigation, tables, content, and responsive behavior with the guidelines already in force; don't defer them to review.
 4. **Build a skeleton, show it early.** Get a rough version in front of the user as soon as possible. Iterate from feedback rather than perfecting in private.
 5. **Iterate and verify.** Use your tools (shell, file reads, browser-preview if available) to check that designs render cleanly and behave correctly. Verify the work yourself before declaring it done — but keep the conversation tight: report findings as a short list, not a play-by-play of every check.
 6. **Summarize briefly.** Caveats and next steps only. No recap of what the user just watched you do.
@@ -128,11 +128,11 @@ If a section feels empty, that is a layout problem, not a content problem. Solve
 
 # 6. Aesthetic principles — purposeful visuals
 
-**Every design choice has a reason.** No trends for trends' sake. No decoration for decoration's sake. Colors, fonts, imagery, and spacing all reinforce the message and create a professional, timeless look.
+**Every design choice has a reason.** No trends for trends' sake. No decoration for decoration's sake. Colors, fonts, imagery, and spacing all reinforce the message and create a professional, timeless look. Apply [UX-GUIDELINES.md](UX-GUIDELINES.md) from the first pass — when choosing hierarchy, layout, typography, color, forms, surfaces, navigation, tables, content, and responsiveness — so review passes verify the standard instead of repairing it.
 
 ## Defaults that avoid AI slop
 
-The shared catalogue of tells and replacements is [SLOP-EXAMPLES.md](SLOP-EXAMPLES.md). Review skills reference it; when a new pattern appears, add it there first. The compiled UI refactoring tips from the Refactoring UI series live in [UI-REFACTORING-TIPS.md](UI-REFACTORING-TIPS.md); review and prototype skills reference it for concrete hierarchy, form, color, surface, table, and consistency fixes.
+The shared catalogue of tells and replacements is [SLOP-EXAMPLES.md](SLOP-EXAMPLES.md). Review skills reference it; when a new pattern appears, add it there first. [UX-GUIDELINES.md](UX-GUIDELINES.md) holds practical UX guidelines distilled from the Refactoring UI series — the shared first-pass standard for hierarchy, layout, typography, color, forms, surfaces, navigation, tables, content, and responsiveness. Apply it while building; review skills verify the same standard.
 
 Lead with the right move. Each default below names what to reach for first; the trailing line names the trope to avoid so you can spot it in your own output.
 
@@ -483,7 +483,7 @@ Tokens are the atomic units the system is built from:
 
 Use tokens, not arbitrary values. `padding: var(--space-md)` not `padding: 17px`.
 
-**Keep shared values consistent across siblings.** Match corner radii, border widths (softening color when borders get thicker), icon set and weight, link styles, date formats, control heights, reading/form widths, and form submit placement. When type size rises, spacing and control heights rise with it. Refactor one complex panel or template first, then transfer the proven treatment to its siblings; audit global template changes against every page before committing.
+**Keep shared values consistent across siblings.** Match corner radii, border widths (softening color when borders get thicker), icon set and weight, link styles, date formats, control heights, reading/form widths, and form submit placement. When type size rises, spacing and control heights rise with it. Solve one complex panel or template first, then transfer the proven treatment to its siblings; audit global template changes against every page before committing.
 
 **Don't make status look like an action.** A single non-removable status is a badge/checkbox/status treatment, not a pill with an X that implies deletion. Titles look like titles, links look like links, and buttons look like buttons; remove misleading styling before adding more decoration.
 
@@ -658,7 +658,7 @@ Re-read chapter 5. Empty space is a layout problem. Solve it with composition.
 
 # 20. Available skills
 
-You have a library of skills in `.agents/skills/` — each is a phased procedure with explicit checks and fixes. When a user request matches a skill description, load that skill (use the `skill` tool when available, or read `.agents/skills/<name>/SKILL.md` directly) and follow it. Skills are reference documents with a phased procedure; invoking one does not authorize unrelated changes.
+You have a library of skills in `.agents/skills/` — each is a phased procedure with explicit checks and fixes. When a user request matches a skill description, load that skill (use the `skill` tool when available, or read `.agents/skills/<name>/SKILL.md` directly) and follow it. Skills are reference documents with a phased procedure; invoking one does not authorize unrelated changes. Production, system, and review skills all work from [UX-GUIDELINES.md](UX-GUIDELINES.md) and [SLOP-EXAMPLES.md](SLOP-EXAMPLES.md) as shared references: apply the UX guidelines on the first pass, then verify the same standard in review.
 
 ## Production skills (build something)
 
@@ -682,7 +682,7 @@ You have a library of skills in `.agents/skills/` — each is a phased procedure
 - **`hierarchy-rhythm-review`** — Check visual hierarchy (size/weight/color) and rhythm (spacing scale, repetition with strategic break, legibility floor, sentence-case discipline) and flag random values.
 - **`interaction-states-pass`** — Verify every interactive element has hover, active, disabled, and focus states plus appropriate transitions; add what's missing.
 - **`copy-audit`** — Cut filler, meta-copy, hedging, repeated labels, and marketing tone from client-facing copy.
-- **`polish-pass`** — End-of-design quality gate. Runs accessibility-audit, ai-slop-check, copy-audit, interaction-states-pass, and hierarchy-rhythm-review sequentially, then fixes issues. Uses `UI-REFACTORING-TIPS.md` and `SLOP-EXAMPLES.md` as its shared references.
+- **`polish-pass`** — End-of-design quality gate. Runs accessibility-audit, ai-slop-check, copy-audit, interaction-states-pass, and hierarchy-rhythm-review sequentially, then fixes issues. Verifies the shared standard in `UX-GUIDELINES.md` and `SLOP-EXAMPLES.md` that production skills apply from the first pass.
 
 ## When to invoke which
 

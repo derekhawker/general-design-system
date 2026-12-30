@@ -5,7 +5,7 @@ description: Produce three or more substantively distinct hi-fi design variation
 
 # Generate Variations: Produce 3+ Design Options
 
-Produce multiple distinct design variations of a screen, component, or flow so the user can mix and match the strongest pieces. Use this when the user asks for options, alternatives, "different takes," or "show me a few." **Variations are the cheapest path to good design** — one design is one bet; three let the user reject what they don't want and combine what they do.
+Produce multiple distinct design variations of a screen, component, or flow so the user can mix and match the strongest pieces. Use this when the user asks for options, alternatives, "different takes," or "show me a few." **Variations are the cheapest path to good design** — one design is one bet; three let the user reject what they don't want and combine what they do. Every variation must clear the shared first-pass standard in [UX-GUIDELINES.md](../../../UX-GUIDELINES.md) — hierarchy, typography, color, forms, surfaces, navigation, tables, copy, and responsiveness; vary substantively along your axes, not by breaking the 14px floor, sentence case, contrast, or component semantics.
 
 ## Phase 1: Establish the baseline
 
@@ -28,7 +28,7 @@ Order from most by-the-book to most novel:
 
 ## Phase 4: Vary substantively, not cosmetically
 
-Variations should differ in layout, hierarchy, what's primary, type system, density, interaction approach, or copy strategy — not just button color, accent shade, or shadow opacity. If two are too close, drop one for a more substantive alternative. The user should be able to articulate the difference between any two variations in one sentence.
+Variations should differ in layout, hierarchy, what's primary, type system, density, interaction approach, or copy strategy — not just button color, accent shade, or shadow opacity. If two are too close, drop one for a more substantive alternative. The user should be able to articulate the difference between any two variations in one sentence. Each variation still observes the [UX-GUIDELINES.md](../../../UX-GUIDELINES.md) defaults (one primary action, heading ladder, verified contrast, real tables, readable measure), and each is evaluated on its own terms rather than inheriting defects from the baseline.
 
 ## Phase 5: Present in a single file
 

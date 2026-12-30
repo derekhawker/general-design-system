@@ -13,9 +13,11 @@ Confirm with the user — or propose and check — which aspects to expose: colo
 
 **Keep the tweak surface small** — 3–8 controls. A few meaningful axes to explore, not a Figma clone. If the user didn't ask for tweaks but the design has obvious axes of variation, add 1–2 by default to surface interesting possibilities.
 
+Every preset must still meet the shared first-pass standard in [UX-GUIDELINES.md](../../../UX-GUIDELINES.md): keep the 14px floor, sentence case, verified contrast-safe color roles, fixed neutrals, consistent control heights, and clear hierarchy semantics. Don't expose a tweak whose default introduces tiny type, uppercase labels, border soup, a competing primary action, or a warning-hue primary action.
+
 ## Phase 2: Design the tweak panel
 
-The panel lives inside the prototype, floating (typically bottom-right), semi-transparent with a subtle border, titled **"Tweaks"**. Use the right control per value type: color picker for colors; dropdown or button group for fonts and variants; slider with sensible min/max for numbers; toggle for booleans; text input for copy. Keep controls compact — a narrow stacked column beats a sprawling panel.
+The panel lives inside the prototype, floating (typically bottom-right), semi-transparent with a subtle border, titled **"Tweaks"**. Use the right control per value type: color picker for colors; dropdown or button group for fonts and variants; slider with sensible min/max for numbers; toggle for booleans; text input for copy. Keep controls compact — a narrow stacked column beats a sprawling panel. Panel controls get the same labels, focus rings, states, and 44×44px touch targets as the rest of the artifact.
 
 ## Phase 3: Wire up the live updates
 
@@ -61,6 +63,6 @@ With Tweaks toggled off, the panel is entirely hidden — not dimmed, not collap
 
 ## Phase 7: Verify and summarize
 
-In a browser: toggle the panel on/off; change each tweak and confirm it updates live; reload and confirm values persist; check the design reads as a finished artifact with the panel off.
+In a browser: toggle the panel on/off; change each tweak and confirm it updates live; reload and confirm values persist; confirm every preset still meets [UX-GUIDELINES.md](../../../UX-GUIDELINES.md); check the design reads as a finished artifact with the panel off.
 
 Summarize: tweaks exposed and their value types, defaults, tweaks considered but excluded (and why), whether the set covers the user's exploration axes.

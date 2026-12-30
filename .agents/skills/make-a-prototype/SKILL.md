@@ -5,7 +5,7 @@ description: Build a working single-file interactive prototype with real state, 
 
 # Make a Prototype: Interactive Clickable Prototype
 
-Build a working interactive prototype — clickable, navigable, with real state and feedback. Use this when the user asks for a prototype, mockup, demo, or "make it interactive." **Prototypes interact** — static screenshots strung together with `<a>` tags don't count; the point is to test the flow with real clicking, typing, validating, succeeding, failing. For form, hierarchy, and control patterns from live refactors, see [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md).
+Build a working interactive prototype — clickable, navigable, with real state and feedback. Use this when the user asks for a prototype, mockup, demo, or "make it interactive." **Prototypes interact** — static screenshots strung together with `<a>` tags don't count; the point is to test the flow with real clicking, typing, validating, succeeding, failing. Apply [UX-GUIDELINES.md](../../../UX-GUIDELINES.md) as the build-time standard for hierarchy, typography, color, forms, surfaces, navigation, tables, copy, and responsive behavior — don't save it for review.
 
 ## Phase 1: Discovery
 
@@ -34,6 +34,10 @@ For each screen: mount it in the DOM (display toggling or React state within a s
 
 **Forms and controls.** Put labels outside inputs (placeholders are examples); when a gray input fill replaces a border, darken placeholder text so it stays legible. Divide long forms into labeled sections; group each label closer to its own field than the next field; size fields as affordances and constrain forms/reading measure (roughly 70–80 characters, ~960–1024px containers). Give controls comfortable heights (roughly 40–48px) and consistent submit placement. Put help text next to the action it supports. Collapse rarely used create flows behind a button that expands inline, and use a shared status strip instead of repeating status indicators. Prefer soft-tinted alerts with dark text, show active navigation with color/background/border without layout shift, keep transient processing notices neutral and clear them when done, and make links look like links and status values look like status (not buttons or removable tags).
 
+**Navigation and flow.** Keep navigation on checkout/flow screens so users can recover; show a complete plan or order summary beside long forms; make parent/child navigation obvious (global bar on top, page title below owning child links); show counts when navigation hides content and move shared help out of repeated rows. Keep only the selected tab colored and leave the rest neutral (§8).
+
+**Data and responsive.** For tables and dense data use real aligned cells and row borders, a label column instead of repeated cell labels, styled section-title rows, consistent date formats, and an attached "show more" extension rather than a floating link (§9). On mobile, re-prioritize hierarchy instead of merely stacking; pick the mobile pattern for long tables deliberately — accordion, stacked columns, or horizontal scroll with a visible cue — and prototype uncertain choices (§11).
+
 Build the right device frame in HTML/CSS: an iOS frame, Android frame, macOS window, or browser window. The frame stays fixed; the prototype lives inside it.
 
 ## Phase 4: Wire up interactions
@@ -58,6 +62,6 @@ Walk the full flow in a browser: every CTA leads somewhere, every form validates
 
 ## Phase 7: Variations (if requested)
 
-Expose variations as tweaks in a floating panel (`make-tweakable`), side-by-side on a single HTML canvas, or in-prototype toggles. **Don't scatter v1.html / v2.html / v3.html across the project — one file, many variants.**
+Expose variations as tweaks in a floating panel (`make-tweakable`), side-by-side on a single HTML canvas, or in-prototype toggles. **Don't scatter v1.html / v2.html / v3.html across the project — one file, many variants.** Every variation still follows [UX-GUIDELINES.md](../../../UX-GUIDELINES.md); exploring options is not license to break the 14px floor, sentence case, contrast, or component semantics.
 
 Summarize briefly: what flows work, what's faked (e.g., "submit calls a setTimeout fake"), what's open for the user to decide.

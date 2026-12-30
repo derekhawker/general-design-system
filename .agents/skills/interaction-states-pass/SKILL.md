@@ -5,7 +5,7 @@ description: Verify every interactive element has complete default, hover, activ
 
 # Interaction States Pass
 
-Verify every interactive element has a complete set of states (default, hover, active, disabled, focus, loading) plus transitions and feedback; add what's missing. **Interactive elements without state feedback feel broken** — a button without hover looks like a label; a removed focus ring locks out keyboard users. This is the safety net before a design is shown to users. For semantics and hierarchy patterns around actions, states, and progressive disclosure, see [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md).
+Verify every interactive element has a complete set of states (default, hover, active, disabled, focus, loading) plus transitions and feedback; add what's missing. **Interactive elements without state feedback feel broken** — a button without hover looks like a label; a removed focus ring locks out keyboard users. This is the safety net before a design is shown to users. The shared standard for semantics, hierarchy, and flow around actions, states, and progressive disclosure lives in [UX-GUIDELINES.md](../../../UX-GUIDELINES.md); verify that standard here rather than treating states as an afterthought.
 
 ## Phase 1: Inventory interactive elements
 
