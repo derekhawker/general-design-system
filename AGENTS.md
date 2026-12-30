@@ -2,7 +2,7 @@
 
 Repository guidance for design work in this repository.
 
-The shared catalogue of slop patterns and replacements is [SLOP-EXAMPLES.md](SLOP-EXAMPLES.md). Review skills reference it; add new patterns there first.
+The shared catalogue of slop patterns and replacements is [SLOP-EXAMPLES.md](SLOP-EXAMPLES.md). Review skills reference it; add new patterns there first. The compiled UI refactoring tips from the Refactoring UI YouTube series are in [UI-REFACTORING-TIPS.md](UI-REFACTORING-TIPS.md); review and production skills reference it for concrete fixes.
 
 ## What this repository is
 
@@ -31,9 +31,9 @@ Skills live in `.agents/skills/<name>/SKILL.md`. When a request matches a skill 
 
 ### Review skills
 
-- `accessibility-audit` — WCAG, semantic HTML, keyboard, motion, forms, hit-target, and minimum-font-size review with fixes.
-- `ai-slop-check` — detect and replace generic AI-template tropes.
-- `hierarchy-rhythm-review` — review hierarchy, spacing scale, repetition, alignment, legibility floor, and sentence-case discipline.
+- `accessibility-audit` — WCAG, semantic HTML, keyboard, motion, forms, contrast/legibility, hit-target, and minimum-font-size review with fixes.
+- `ai-slop-check` — detect and replace generic AI-template tropes, border soup, misleading semantics, and failing color roles.
+- `hierarchy-rhythm-review` — review hierarchy, spacing scale, alignment, reading measure, table scanability, consistency, legibility floor, and sentence-case discipline.
 - `interaction-states-pass` — verify default, hover, active, disabled, focus, and loading states.
 - `copy-audit` — cut filler, meta-copy, hedging, repeated labels, and marketing tone from client-facing copy.
 - `polish-pass` — final quality gate that runs the five review skills in sequence.

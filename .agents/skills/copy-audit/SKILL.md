@@ -7,7 +7,7 @@ description: Review client-facing copy for filler, meta-instructions, hedging, r
 
 Review every visible string in the artifact as design material. Useless copy is not harmless — it insults the reader's attention and makes the design feel generated. **The best copy pass is mostly deletion.**
 
-Shared examples of copy slop — meta-copy, filler, boilerplate labels, rhetorical symmetry, repeated disclaimers — live in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md).
+Shared examples of copy slop — meta-copy, filler, boilerplate labels, rhetorical symmetry, repeated disclaimers — live in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Sequence, action-label, and help-copy refactoring tips live in [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md).
 
 ## Phase 1: Inventory visible strings
 
@@ -24,6 +24,8 @@ For every string, test it against these failure modes:
 5. **Hedging and disclaimers.** State the caveat once, where it matters ("as stated" on candidate-supplied figures), in the smallest useful place. Do not repeat a mock disclaimer in every card and block.
 6. **Rhetorical polish.** Flag slogans, balanced antithesis ("Four candidates. One decision."), em-dash cadence, and invented sophistication. Domain language beats brand voice for working documents. Use plain nouns and verbs: "Margin recovery", "Watch-outs", "Ask them".
 7. **Tone mismatch.** Match the domain: a search file uses shortlist, scope, evidence, references. A pharmacy operations document uses reimbursement, mix, sites. Don't call a shortlist "a decision" or a table "an experience."
+8. **Sequence and action labels.** Put explanation before the ask: don't ask for signup before saying what the product does. Rename conflicting or bloated button labels to say directly what the action does, and attach a form's lead-in copy to the paragraph above rather than leaving a detached sales line.
+9. **Repeated help and chrome.** If the same help icon/text repeats on every row, or a bright note competes with the main action, consolidate it into one shared help entry and de-emphasize the note beneath the action it supports. Keep the short caveat once, not on every block.
 
 ## Phase 3: Rewrite and verify
 

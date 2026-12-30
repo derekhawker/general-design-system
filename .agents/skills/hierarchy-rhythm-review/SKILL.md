@@ -7,7 +7,7 @@ description: Review a design's visual hierarchy and rhythm—primary/secondary/t
 
 Review the current design for visual hierarchy and rhythm — the two qualities that most distinguish "intentional" from "AI-generated" — and fix issues found. **Hierarchy guides the eye** (what gets looked at first, second, third); **rhythm makes the design feel intentional** (repetition with strategic variation). When they're right, the design feels effortless to scan.
 
-The full catalogue of slop patterns, including numbering, density, and brand-mismatch tells, lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Use it alongside this review.
+The full catalogue of slop patterns, including numbering, density, and brand-mismatch tells, lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Use it alongside this review. The compiled Refactoring UI tips with source timestamps live in [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md); use them for hierarchy, spacing, alignment, and consistency fixes.
 
 ## Phase 1: Identify the surface
 
@@ -31,6 +31,9 @@ For every screen, slide, or major section:
 8. **Genre fit.** Does the skeleton come from the artifact's real-world form (shortlist, memo, dossier, comparison sheet) or from a generic landing page? Flag hero + card grid for documents and tools.
 9. **Squint test.** At 25% zoom there should be one focal point and a readable rhythm — not a uniform grid of boxes.
 10. **Copy weight.** Are labels doing the work, or are paragraphs restating the data and explaining the UI? Flag any line that restates a heading.
+11. **Primary action discipline.** One primary action per screen; flag competing filled buttons. Destructive actions are not automatically loud red — if destructive isn't primary, demote it to a quiet secondary treatment and move it away from the title.
+12. **Repeating chrome and semantics.** De-emphasize heavy headers, repeated per-row help icons, and notes that compete with the main task. Remove button styling from titles that aren't buttons, make links look like links, and give status values a checkbox/badge treatment rather than a removable pill-with-X when nothing is deleted.
+13. **Active state without shift.** Active navigation should be visually distinct without changing weight in a way that nudges layout; use color, background, or border.
 
 ### Pass 2: Rhythm review
 
@@ -49,6 +52,11 @@ For the document as a whole:
 11. **Case discipline.** Section headings, table headers, navigation, and labels belong in sentence case. Flag uppercase section headings, tracked uppercase eyebrows, and all-caps labels as AI-template tells; remove `text-transform: uppercase` unless the brand explicitly requires it.
 12. **Numbering discipline.** Numbers imply sequence or priority. Flag decorative section prefixes (`01`–`07`), numbered counters on short bullet/question lists, and index numbers beside every candidate or row. Keep numbers only for real order or navigation context ("Candidate 3 of 4").
 13. **Brand and reference fidelity.** Compare the artifact's families, weights, palette, and tone against the brand or reference it claims to follow. Flag loaded families the source does not use, drift to invented colors, or copied surface marks that fight the artifact's form; note what was intentionally skipped.
+14. **Reading and form measure.** Keep paragraphs around 70–80 characters and application containers roughly 960–1024px wide. Flag inputs stretching across ultra-wide monitors, paragraphs narrower than their containers only because the container was shrunk, or oversized text blocks. Use input length as an affordance; size fields to the expected answer. If a paragraph is too wide, raising type size while lightening color is often better than narrowing one block alone.
+15. **Grouping and separation.** Labels belong closer to their own field than to the next field; metadata/actions group with the content they describe; sections use labels, spacing, and light rules before adding borders. Remove redundant borders once spacing, a background shift, or a shadow already separates the surfaces.
+16. **Alignment and anchors.** Indent text past leading icons so it shares a scanline; align inputs and buttons across sibling panels on the same x/y axes; use a full-width rule to anchor a detached right-aligned button or breadcrumb to the surrounding structure. Flag floating controls with no spatial attachment.
+17. **Table scanability.** For comparable values, prefer a real table with aligned cells and row borders. Flag repeated labels inside every cell where a row-header/label column would do, section titles that aren't styled as distinct rows, mixed date formats, and table extensions that float unattached from the table.
+18. **Consistency.** Match corner radii, border widths, icon set/weight, link styles, date formats, control heights (roughly 40–48px), reading/form widths, and form submit placement across sibling screens. When type size increases, spacing and control heights should rise with it; when border width increases, soften border color.
 
 ## Phase 3: Aggregate and fix
 
@@ -62,6 +70,12 @@ Aggregate findings from both passes, then fix directly:
 - Over-padded modern spacing or giant display headings in a working document → tighten gutters, rows, section rhythm, and display sizes while keeping the type floor
 - Over-numbering → drop decorative section/list/candidate prefixes; keep only meaningful route or sequence context
 - Brand/font mismatch → use the source's actual families and palette; skip marks and chrome that don't fit
+- Border soup → remove redundant borders; separate with spacing, a background shift, or one shadow; keep rules only where they structure
+- Competing primary actions or loud destructive actions → keep one primary action, demote secondaries, and give non-primary destructive actions a quiet secondary treatment
+- Cramped or stretched forms → divide long forms into labeled sections, place labels outside inputs, constrain widths/reading measure, and size fields to expected answers
+- Floating controls or cramped panels → group related content, attach detached buttons/breadcrumbs with a full-width rule, align across sibling panels, and let spacing scale with type
+- Table scan problems → use real aligned cells, move repeated labels to their own column, style section-title rows distinctly, and make "show more" extensions feel attached
+- Inconsistent siblings → match radii, border widths, icon weight, link styles, date formats, control heights, and submit placement
 
 For ambiguous cases, lean toward the more aggressive hierarchy — too-strong is easier to dial back than too-weak to dial up.
 

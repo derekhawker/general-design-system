@@ -9,7 +9,7 @@ Review the current design for the visual tropes that signal "AI-generated templa
 
 Each rule is **positive-first**: the default to reach for, then the patterns to detect and replace. At write-time, bias toward the default; at review-time, scan for the detection patterns.
 
-The full catalogue with tells, rationale, and replacements lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Check every pattern there; the rules below are the standing checklist.
+The full catalogue with tells, rationale, and replacements lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Check every pattern there; the rules below are the standing checklist. Refactoring moves that fix hierarchy, color, surface, form, and consistency problems live in [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md).
 
 ## Phase 1: Identify the surface
 
@@ -120,6 +120,36 @@ Apply each rule below in a single pass — these patterns are obvious enough tha
 **Default:** when aligning to a brand or reference site, extract its exact families, weights, palette, and tone. Borrow what fits the artifact's form and skip the rest.
 
 **Detect & replace:** loading or assigning families the brand does not use; importing the reference's logo/monogram/photography/uppercase habits/heavy chrome into a document where they fight the job; palette drift to invented blues or warm tones. Record what was borrowed and what was deliberately skipped.
+
+### 18. Border soup
+
+**Default:** separate elements with one mechanism — spacing, a subtle background shift, a light rule, or a shadow. Borders only where they structure (form sections, table rows/headers, attached extensions).
+
+**Detect & replace:** containers stacking a border plus shadow plus background switch; dividers repeated between every section when spacing labels already group content; cards trapped in outlines because the layout never considered surface hierarchy. Remove redundant borders; if a card needs depth, replace the outline with a subtle layered shadow.
+
+### 19. Competing primary actions and loud destructive actions
+
+**Default:** one primary action per screen; secondary actions outlined/ghost; destructive actions quiet unless destructive is the screen's primary job.
+
+**Detect & replace:** two or more filled, saturated buttons competing; a warm-colored secondary button still pulling more than the primary; a non-primary delete/disconnect action in loud red near the title; destructive actions placed where accidental activation is easy. Demote competing actions, give non-primary destructive actions a quiet secondary treatment with an icon, and separate them from the title.
+
+### 20. Opacity-derived neutrals and failing sampled colors
+
+**Default:** a fixed neutral scale with roles (primary text, secondary text, icons, borders) and verified contrast-safe brand/semantic variants.
+
+**Detect & replace:** grays made with reduced opacity over varied backgrounds so the perceived gray changes by surface; mixed cool/warm/true gray families in one UI; raw sampled brand colors used with white text or as status colors without checking contrast; white text on orange/green failing WCAG. Replace with fixed neutral tokens and darken/shift hues or use a light tinted background with saturated dark text.
+
+### 21. Repeated chrome, labels, and help
+
+**Default:** one shared help entry, concise section labels, and de-emphasized chrome so content leads.
+
+**Detect & replace:** the same help icon repeated on every row; repeated nested labels that restate content; a heavy header or bright note that competes with the main task; repeated status indicators duplicated across the page. Consolidate help into one place, lighten repeating chrome, and de-emphasize secondary notes beneath the action they support.
+
+### 22. Misleading component semantics
+
+**Default:** a title looks like a title, a link looks like a link, a button looks like a button, and a status looks like status.
+
+**Detect & replace:** titles styled as buttons; links with no link treatment or no external-link cue when navigating away; a single non-removable flag styled as a pill with an X (implying deletion when the action archives); active navigation that shifts layout by switching bold weight. Use checkbox/status/badge treatments for status, add link cues, and use color/background/border for active states.
 
 ## Phase 3: Fix and summarize
 

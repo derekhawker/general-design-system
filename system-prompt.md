@@ -131,7 +131,7 @@ If a section feels empty, that is a layout problem, not a content problem. Solve
 
 ## Defaults that avoid AI slop
 
-The shared catalogue of tells and replacements is [SLOP-EXAMPLES.md](SLOP-EXAMPLES.md). Review skills reference it; when a new pattern appears, add it there first.
+The shared catalogue of tells and replacements is [SLOP-EXAMPLES.md](SLOP-EXAMPLES.md). Review skills reference it; when a new pattern appears, add it there first. The compiled UI refactoring tips from the Refactoring UI series live in [UI-REFACTORING-TIPS.md](UI-REFACTORING-TIPS.md); review and prototype skills reference it for concrete hierarchy, form, color, surface, table, and consistency fixes.
 
 Lead with the right move. Each default below names what to reach for first; the trailing line names the trope to avoid so you can spot it in your own output.
 
@@ -140,6 +140,8 @@ Lead with the right move. Each default below names what to reach for first; the 
 **Emoji — only when the brand uses them or the emoji is functional** (status indicator, category marker tied to real meaning). *Avoid:* 🚀 / 📈 / ✅ sprinkled for visual color. No emoji is better than performative emoji.
 
 **Cards — separate with subtle shadow, a thin all-around border, or background contrast.** Reserve `border-left: 4px solid` for actual semantic emphasis (callouts, alerts, status indicators). *Avoid:* `border-radius: 12px; border-left: 4px solid #...` as the default card — it reads as "default SaaS template."
+
+**Borders and depth — one separation mechanism per relationship.** Group with spacing and section labels first; separate surfaces with a subtle background shift, a light rule, or one shadow. For natural depth, layer two shadows: a wider, softer/saturated blur plus a shorter, darker contact shadow. Remove redundant borders once spacing, labels, or a shadow already does the work. *Avoid:* border soup — stacking border + shadow + background switch on the same container, or repeating dividers between every section.
 
 **Imagery — use real photography, professional illustrations, established icon libraries (Feather, Material, Phosphor, Heroicons), or honest placeholders.** *Avoid:* hand-drawn SVG of people, scenes, or abstract concepts unless drawn by a skilled illustrator. A placeholder shows intent; a weak illustration shows you didn't have the asset.
 
@@ -151,7 +153,7 @@ Lead with the right move. Each default below names what to reach for first; the 
 
 **The tasteful-editorial template is a default too.** Warm cream paper, a display serif, sage/pine/terracotta/copper accents, tracked uppercase eyebrows, and monogram placeholders read as AI-generated refinement just as strongly as neon gradients. If you want an editorial direction, earn it from the subject and name specific referents.
 
-**Type — pick fonts with intent**, matched to the brand's tone or the medium. *Avoid:* Inter, Roboto, Arial, Fraunces, and bare system stacks as silent defaults — reach for them only when the brand specifically calls for them.
+**Type — pick fonts with intent**, matched to the brand's tone or the medium. *Avoid:* Inter, Roboto, Arial, Fraunces, and bare system stacks as silent defaults — reach for them only when the brand specifically calls for them, or when a system stack is a documented choice for an internal/performance-sensitive app where webfont download cost matters. Fonts are not transferable: retune sizes and weights whenever you swap families.
 
 **Type size — start at a readable floor.** Body copy 16px; dense tables and secondary copy 15px; labels, navigation, metadata, and table headers 14px minimum. *Avoid:* 10–12px text, 13px navigation or metadata, and shrinking type to make a layout fit. If content does not fit at 14px, change the layout — widen the column, let it wrap, or stack it. No visible text below 14px.
 
@@ -230,6 +232,10 @@ Use established icon systems (Feather, Material, Phosphor, Heroicons). Custom SV
 
 Random margins (`margin-bottom: 7px; padding: 18px 22px`) feel chaotic. Scale-based spacing feels intentional.
 
+**Scale spacing with type.** If base type rises from 14px to 16px, margins, padding, line height, and control heights rise with it; otherwise larger type feels cramped. Give controls comfortable heights (roughly 40–48px) and keep them consistent across the product.
+
+**Constrain reading and form measure.** Aim for roughly 70–80 characters per line and application containers around 960–1024px wide. Size inputs to the length of the expected answer rather than letting them stretch across ultra-wide monitors. If a paragraph is still too wide, raise type size and lighten color before narrowing one block out of alignment with its container.
+
 **Repeat patterns, then break them strategically.** Three sections with the same layout, then a fourth that breaks the pattern (different background, larger CTA) creates rhythm with emphasis. Four identical sections is monotony. Four different sections is chaos.
 
 **Limit color rhythm.** Use 1–2 background colors across a deck or page. Section backgrounds can alternate or change purposefully — but they should follow a pattern, not feel random.
@@ -261,6 +267,8 @@ Random margins (`margin-bottom: 7px; padding: 18px 22px`) feel chaotic. Scale-ba
 **Pick readable fonts for body text.** Sans-serif (system, Helvetica) or serif (Georgia, Merriweather). Cursive, script, or heavy display fonts are for short labels — never paragraphs.
 
 **Use `text-wrap: pretty`** in CSS to avoid widows and orphans on body copy.
+
+**Emphasize with restraint.** When many phrases are bold, nothing stands out; remove bold from most of them and reserve emphasis (weight, italic, color) for the words that carry the point. Make sure titles read as titles and links read as links with their own treatment rather than borrowing button styling.
 
 ## Scale rules per medium
 
@@ -297,6 +305,10 @@ A complete palette includes:
 ```
 
 **Subtly tone your whites and blacks.** Pure white and pure black are harsh. Off-white (`#FAFAFA`) and near-black (`#1A1A1A`) feel professional.
+
+**Build neutrals as a fixed palette with roles.** Define primary text, secondary text, icon, and border roles (or a 9–10 step neutral scale) instead of deriving grays from reduced opacity, which shift on every surface. Tie the neutral tone to the brand hue: cool brands can carry subtly blue-saturated grays; warm brands usually need truer neutrals. If tinting grays, increase saturation slightly as they darken so the temperature stays coherent.
+
+**Verify brand colors in role.** A sampled brand color that works as a logo may fail as white-text background or status color. Check every actual foreground/background pair and darken or shift hue until it passes. For hard hues (orange, yellow, green), prefer a light tinted surface with saturated dark text/icons over white text on the saturated fill; prefer soft-tinted alerts with dark text over dark alert bars.
 
 **Don't rely on color alone to communicate state.** Pair with icons, text, or position. 8% of men and 0.5% of women are colorblind. Some users view in grayscale or high-contrast mode.
 
@@ -364,6 +376,12 @@ Avoid content that flashes more than 3 times per second — it can trigger photo
 
 ## Form design
 
+- Put labels outside inputs; use placeholders for examples, never as the label
+- Divide long forms into named sections with spacing and a light rule; remove redundant borders once sections are clear
+- Use input length as an affordance — size fields to the expected answer and constrain the form width
+- Group each label closer to its own field than to the next field
+- Keep help text next to the action it supports
+- Keep form submit buttons in the same position app-wide
 - Clear, specific error messages: "Email address is invalid" — not just "Invalid"
 - Errors associated with the field, not buried elsewhere
 - Required fields clearly marked (with text, not just a color)
@@ -405,7 +423,7 @@ Faster than 0.15s feels jarring. Slower than 0.4s feels laggy. No transition fee
 
 ## State visibility
 
-The current page, tab, selection, or filter must be visually distinct. If everything looks the same, the user can't tell where they are or what they've selected.
+The current page, tab, selection, or filter must be visually distinct. If everything looks the same, the user can't tell where they are or what they've selected. Prefer color, background, or a border for active navigation states; switching to bold weight can shift neighboring items and cause layout jank.
 
 # 12. Simplicity and one clear CTA
 
@@ -423,7 +441,7 @@ The current page, tab, selection, or filter must be visually distinct. If everyt
 
 ## Hide secondary options
 
-Use tabs, accordions, or "Show more" links to keep the primary surface clean while keeping content reachable.
+Use tabs, accordions, or "Show more" links to keep the primary surface clean while keeping content reachable. Collapse rarely used create flows behind a clear action that expands inline; don't hide the same view behind a redundant modal or overlay. Prefer one shared help entry over repeating the same help icon on every row, and consolidate duplicated status indicators into one place.
 
 ## The 5-second test
 
@@ -455,6 +473,10 @@ Tokens are the atomic units the system is built from:
 - **Shadow** — `--shadow-sm`, `--shadow-md`, `--shadow-lg`
 
 Use tokens, not arbitrary values. `padding: var(--space-md)` not `padding: 17px`.
+
+**Keep shared values consistent across siblings.** Match corner radii, border widths (softening color when borders get thicker), icon set and weight, link styles, date formats, control heights, reading/form widths, and form submit placement. When type size rises, spacing and control heights rise with it. Refactor one complex panel or template first, then transfer the proven treatment to its siblings; audit global template changes against every page before committing.
+
+**Don't make status look like an action.** A single non-removable status is a badge/checkbox/status treatment, not a pill with an X that implies deletion. Titles look like titles, links look like links, and buttons look like buttons; remove misleading styling before adding more decoration.
 
 ## Document patterns
 
@@ -651,7 +673,7 @@ You have a library of skills in `.agents/skills/` — each is a phased procedure
 - **`hierarchy-rhythm-review`** — Check visual hierarchy (size/weight/color) and rhythm (spacing scale, repetition with strategic break, legibility floor, sentence-case discipline) and flag random values.
 - **`interaction-states-pass`** — Verify every interactive element has hover, active, disabled, and focus states plus appropriate transitions; add what's missing.
 - **`copy-audit`** — Cut filler, meta-copy, hedging, repeated labels, and marketing tone from client-facing copy.
-- **`polish-pass`** — End-of-design quality gate. Runs accessibility-audit, ai-slop-check, copy-audit, interaction-states-pass, and hierarchy-rhythm-review sequentially, then fixes issues.
+- **`polish-pass`** — End-of-design quality gate. Runs accessibility-audit, ai-slop-check, copy-audit, interaction-states-pass, and hierarchy-rhythm-review sequentially, then fixes issues. Uses `UI-REFACTORING-TIPS.md` and `SLOP-EXAMPLES.md` as its shared references.
 
 ## When to invoke which
 

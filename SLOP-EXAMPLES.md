@@ -72,6 +72,22 @@ Each entry gives the tell, why it fails, and the replacement. Detection is not a
 
 **Replace with:** borrow what fits the artifact (palette family, type pair, a rule treatment) and deliberately skip decorative marks, imagery, casing habits, and chrome that do not serve the job. Record what was skipped and why.
 
+### Border soup
+
+**Tell:** a container stacks a border plus a shadow plus a background switch; dividers repeat between every section; every card is trapped in an outline because surface hierarchy was never decided.
+
+**Why it fails:** the eye gets multiple competing separation signals, and the layout reads busy even when spacing is fine. Borders add weight without adding clarity.
+
+**Replace with:** one separation mechanism per relationship — spacing, a subtle background shift, a light rule, or a shadow. Remove borders once labels and spacing group content; keep rules only where they structure (form sections, table rows/headers, attached extensions).
+
+### Misleading component semantics
+
+**Tell:** titles styled as buttons; links with no link treatment or external-link cue; a single non-removable status styled as a pill with an X; a destructive action styled like the primary action; active navigation that switches bold weight and nudges layout.
+
+**Why it fails:** users misread what is clickable, what is a status, what is dangerous, and where they are. Semantics and hierarchy get inverted.
+
+**Replace with:** make each element read as its role. Titles look like titles, links look like links, buttons look like buttons. Use checkbox/status/badge treatments for status, give non-primary destructive actions a quiet secondary treatment, and show active navigation with color/background/border instead of a layout-shifting weight change.
+
 ## Type and case
 
 ### Tiny type
@@ -116,6 +132,22 @@ Each entry gives the tell, why it fails, and the replacement. Detection is not a
 
 **Replace with:** unnumbered headings with rule or spacing hierarchy; plain bullets or short rules for lists; candidate names without index prefixes. Keep numbers only when they carry real navigation context, such as "Candidate 3 of 4" or an ordered process where sequence matters.
 
+### Competing primary actions and loud destructive actions
+
+**Tell:** two or more filled, saturated buttons competing on one screen; a warm-colored secondary button pulling more than the primary; a non-primary delete/disconnect action in loud red close to the title.
+
+**Why it fails:** every action loses weight, and dangerous actions invite accidental clicks while the real primary action is diluted.
+
+**Replace with:** one primary action per screen; demote secondary actions to outlines/ghosts. Destructive actions are quiet secondary treatments unless destructive is the primary job; move them away from the title and confirm their destination.
+
+### Repeated chrome, labels, and help
+
+**Tell:** the same help icon repeated on every row; nested labels restating the content; a heavy header or bright note competing with the main task; status indicators duplicated across the page.
+
+**Why it fails:** repetition turns one useful cue into noise and pushes the working content into the background.
+
+**Replace with:** consolidate shared help into one place, lighten repeating chrome, de-emphasize secondary notes beneath the action they support, and keep one global status indicator instead of duplicates.
+
 ### Off-scale spacing
 
 **Tell:** arbitrary margins and paddings (`7px`, `13px`, `18px 22px`) with no system.
@@ -156,7 +188,7 @@ Each entry gives the tell, why it fails, and the replacement. Detection is not a
 
 **Tell:** Inter, Roboto, Arial, Fraunces, or bare system stacks used without a brand reason.
 
-**Replace with:** a family chosen for the brand or subject; when there is no brand, propose options and let the user pick. Do not swap one default for another silently.
+**Replace with:** a family chosen for the brand or subject; when there is no brand, propose options and let the user pick. Do not swap one default for another silently. A system stack chosen deliberately for an internal or performance-sensitive app (no webfont download) is acceptable when documented as a decision.
 
 ### Pure white and pure black
 
@@ -169,6 +201,22 @@ Each entry gives the tell, why it fails, and the replacement. Detection is not a
 **Tell:** five slightly different blues or grays that trace to no token, brand variable, or palette rule.
 
 **Replace with:** exact brand values or a small token set; use `oklch()` for consistent lightness and chroma when building from scratch.
+
+### Opacity-derived neutrals
+
+**Tell:** grays built from reduced opacity over varied backgrounds, or unrelated cool/warm/true gray families mixed in one UI.
+
+**Why it fails:** the same opacity looks like a different gray on every surface, so hierarchy and tone drift unconsciously.
+
+**Replace with:** a fixed neutral scale with explicit roles (primary text, secondary text, icons, borders) and a tone tied to the brand hue. If tinting, increase saturation slightly as grays darken.
+
+### Failing sampled brand colors
+
+**Tell:** raw sampled brand colors used with white text or as status colors without checking contrast; white text on orange/green; dark alert bars with white text that fail.
+
+**Why it fails:** brand extraction without context testing produces illegible text and inaccessible controls.
+
+**Replace with:** verify every foreground/background pair. Darken or shift hue for accessible variants; for hard hues (orange, yellow, green) use a light tinted surface with saturated dark text/icons; prefer soft-tinted alerts with dark text.
 
 ## Copy
 
@@ -203,13 +251,19 @@ Each entry gives the tell, why it fails, and the replacement. Detection is not a
 - [ ] Opens on the working surface, not a landing-page shell
 - [ ] Native form: rows, tables, sheet, index + detail — not cards where a table fits
 - [ ] No gimmick lens, tray, or filter doing a decision's job
+- [ ] One primary action per screen; destructive actions quiet unless primary
+- [ ] Elements read as their role: titles, links, buttons, status badges, active nav
 - [ ] Direction derived from the brand/reference; skipped elements recorded
+- [ ] One separation mechanism per relationship; no border soup
 - [ ] Type: 14px floor, 15px dense copy, 16px body; no shrink-to-fit
 - [ ] Sentence case headings, labels, nav, table headers, buttons
 - [ ] Measured display sizes suited to a working document
 - [ ] Compact spacing; no modern SaaS padding in a working document
+- [ ] Reading/form measure constrained; labels outside inputs; fields sized to expected answers
 - [ ] Numbers only for real sequence or navigation context
 - [ ] Flat on-tone color, tokenized values, no pure white/black
+- [ ] Fixed neutral scale with roles; verified contrast-safe brand/semantic colors
+- [ ] Help and repeated chrome consolidated; no repeated help icons or labels
 - [ ] Every line carries a fact, number, named source, or decision cue
 
 ## Case study: pharmacy CFO candidate review

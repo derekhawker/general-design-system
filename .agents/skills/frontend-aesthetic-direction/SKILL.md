@@ -7,7 +7,7 @@ description: Establish and document a concrete aesthetic direction (typography, 
 
 Establish an aesthetic direction (typography, color, density, mood, component style) when the user is designing without an existing brand or design system. Use this **before** hi-fi work in a greenfield context: mocking hi-fi from scratch without committing to an aesthetic is the fastest path to AI-template output. Pick a direction first, then design within it.
 
-The shared catalogue of slop patterns — template tells, density traps, numbering overuse, type and color defaults — lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Check the direction against it before going hi-fi.
+The shared catalogue of slop patterns — template tells, density traps, numbering overuse, type and color defaults — lives in [SLOP-EXAMPLES.md](../../../SLOP-EXAMPLES.md). Check the direction against it before going hi-fi. For concrete refactoring moves on typography, color, surfaces, and imagery, see [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md).
 
 ## Phase 1: Confirm there's truly no existing context
 
@@ -31,7 +31,7 @@ Pick **specific** fonts — headline, body (often the same family), and mono if 
 
 Avoid the overused defaults — Inter, Roboto, Arial, Fraunces, bare system stacks. Do not default to display serif + neutral sans as a shortcut to sophistication; if you choose a serif, say why the subject needs an editorial or historical voice. Otherwise commit to a strong grotesk or a grotesk + mono data pairing. Pick with intent: a humanist sans (Söhne, Suisse), a modern serif (Tiempos, GT Sectra), an editorial classic (Tiempos Headline, Canela), a typewriter mono (JetBrains Mono, IBM Plex Mono), a geometric sans (Söhne Buch, Visby), depending on the mood. If a paid foundry may be out of reach, name the closest free alternative (e.g., Söhne for production, Albert Sans / Geist free).
 
-Define the type scale with a readable floor: body 16px, dense tables and secondary copy 15px, labels/navigation/metadata 14px minimum, nothing smaller. Plan the layout around that scale so larger type is absorbed by wider columns, wrapping, or stacking instead of shrinking. Commit to sentence case for headings and labels; do not use uppercase eyebrows or all-caps headings unless the brand explicitly does.
+Define the type scale with a readable floor: body 16px, dense tables and secondary copy 15px, labels/navigation/metadata 14px minimum, nothing smaller. Plan the layout around that scale so larger type is absorbed by wider columns, wrapping, or stacking instead of shrinking. Commit to sentence case for headings and labels; do not use uppercase eyebrows or all-caps headings unless the brand explicitly does. Pair families with intent — anchor to the brand/logo if one exists, and plan to retune sizes and weights after any font swap because fonts aren't transferable. A deliberate system-font stack is acceptable for an internal or performance-sensitive app when documented (no download cost), not as a silent default for public/branded work. Set a comfortable reading measure (roughly 70–80 characters) and constrain form/application widths to around 960–1024px.
 
 ### Color
 
@@ -39,21 +39,23 @@ Pick a tone — warm (cream, gold, terracotta), cool (gray, slate, ice, blue), o
 
 Then pick: a primary brand color (with light/dark variants), at most one accent, semantic colors (success/warning/error/info), and a 5–10 step neutral scale on the chosen tone. Use `oklch()` for harmony when building from scratch (`--brand-primary: oklch(55% 0.18 250)`). Subtly tone whites and blacks — pure `#FFFFFF`/`#000000` is harsh; match the tone (e.g., `#FAFAFA` / `#1A1A1A`).
 
+Build neutrals as a fixed palette with roles (primary text, secondary text, icons, borders) rather than opacity-derived grays, which shift depending on the surface. Tie the neutral tone to the brand hue: cool brands can carry subtly blue-saturated grays; warm brands usually need truer neutrals. If tinting a gray scale, increase saturation slightly as it darkens so the temperature stays coherent. Verify every brand/semantic color in its actual text/UI role; for hard hues (orange, yellow, green), plan a light tinted surface with saturated dark text/icons rather than white text on a saturated fill. Reuse existing palette colors for section backgrounds, inverted text, or an accent rule to add life without inventing new colors.
+
 ### Density
 
-Pick a spacing scale (4px or 8px base) and a density — tight (compact dashboards, dense data UIs), normal (typical product UI), or loose (editorial, marketing, premium, generous whitespace). Density is felt as much as seen. Match it to the artifact: working documents (shortlists, dossiers, memos, briefs) run compact with tight gutters, close rows, and measured display sizes — not modern-SaaS air or hero-scale headings. State explicitly which slop defaults you are avoiding.
+Pick a spacing scale (4px or 8px base) and a density — tight (compact dashboards, dense data UIs), normal (typical product UI), or loose (editorial, marketing, premium, generous whitespace). Density is felt as much as seen. Match it to the artifact: working documents (shortlists, dossiers, memos, briefs) run compact with tight gutters, close rows, and measured display sizes — not modern-SaaS air or hero-scale headings. State explicitly which slop defaults you are avoiding. Spacing should scale with type size: if base type rises, margins, padding, line height, and control heights (commonly 40–48px) rise together. Use surface shifts, spacing, and light rules before adding borders; prefer one separation mechanism over border + shadow + background stacking.
 
 ### Border radius and shadow
 
-Sharp (0–2px — utilitarian, brutalist, editorial), soft (4–8px — typical modern product), or pill/fully-rounded (playful, friendly, consumer). Shadows likewise: sharp / soft / none. One elevation system, not a mix.
+Sharp (0–2px — utilitarian, brutalist, editorial), soft (4–8px — typical modern product), or pill/fully-rounded (playful, friendly, consumer). Shadows likewise: sharp / soft / none. One elevation system, not a mix. For soft natural depth, layer two shadows: a wider, softer/saturated blur plus a shorter, darker contact shadow. Replace border-only cards with subtle shadow when you want the surface to lift; flip card/page values so primary content is white on a lightly toned page rather than gray on white.
 
 ### Component style
 
-Filled, ghost, outlined, or elevated. Pick a default, with secondary styles for hierarchy.
+Filled, ghost, outlined, or elevated. Pick a default, with secondary styles for hierarchy. Semantics are secondary to hierarchy: destructive actions stay quiet unless destructive is the primary action on the screen; active navigation states use color/background/border rather than weight changes that shift layout.
 
 ### Imagery and iconography
 
-Real photography (Unsplash, brand, stock), professional illustration, icons from an established set (Feather, Material, Phosphor, Heroicons), or honest placeholders when assets aren't available. Avoid hand-drawn SVG illustrations.
+Real photography (Unsplash, brand, stock), professional illustration, icons from an established set (Feather, Material, Phosphor, Heroicons), or honest placeholders when assets aren't available. Avoid hand-drawn SVG illustrations. Desaturate imagery that clashes with the palette; crop avatars consistently in circles; for busy background photos, desaturate and overlay the brand color with multiply blending so foreground content keeps contrast — or remove the photo from dense working surfaces. Keep UI icons lighter and smaller than adjacent text; contain small icons in a circle rather than blowing them up.
 
 ### Motion
 

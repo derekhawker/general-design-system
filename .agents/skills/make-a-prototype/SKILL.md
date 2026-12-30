@@ -5,7 +5,7 @@ description: Build a working single-file interactive prototype with real state, 
 
 # Make a Prototype: Interactive Clickable Prototype
 
-Build a working interactive prototype — clickable, navigable, with real state and feedback. Use this when the user asks for a prototype, mockup, demo, or "make it interactive." **Prototypes interact** — static screenshots strung together with `<a>` tags don't count; the point is to test the flow with real clicking, typing, validating, succeeding, failing.
+Build a working interactive prototype — clickable, navigable, with real state and feedback. Use this when the user asks for a prototype, mockup, demo, or "make it interactive." **Prototypes interact** — static screenshots strung together with `<a>` tags don't count; the point is to test the flow with real clicking, typing, validating, succeeding, failing. For form, hierarchy, and control patterns from live refactors, see [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md).
 
 ## Phase 1: Discovery
 
@@ -30,7 +30,9 @@ State:
 
 ## Phase 3: Build screen-by-screen
 
-For each screen: mount it in the DOM (display toggling or React state within a single page); hi-fi visuals matching the design system — real components, not generic boxes; plausible real content (actual names, numbers); one primary CTA per screen, secondary actions smaller and de-emphasized. Keep every visible font size at 14px or larger (16px body, 15px dense copy, 14px labels/metadata) and use sentence case for headings and labels. Open on the working surface, not a hero. Remove any sentence that explains the interface or sells the concept; keep labels and data.
+For each screen: mount it in the DOM (display toggling or React state within a single page); hi-fi visuals matching the design system — real components, not generic boxes; plausible real content (actual names, numbers); one primary CTA per screen, secondary actions smaller and de-emphasized; destructive actions quiet unless destructive is the primary job. Keep every visible font size at 14px or larger (16px body, 15px dense copy, 14px labels/metadata) and use sentence case for headings and labels. Open on the working surface, not a hero. Remove any sentence that explains the interface or sells the concept; keep labels and data.
+
+**Forms and controls.** Put labels outside inputs (placeholders are examples); divide long forms into labeled sections; group each label closer to its own field than the next field; size fields as affordances and constrain forms/reading measure (roughly 70–80 characters, ~960–1024px containers). Give controls comfortable heights (roughly 40–48px) and consistent submit placement. Put help text next to the action it supports. Collapse rarely used create flows behind a button that expands inline, and use a shared status strip instead of repeating status indicators. Prefer soft-tinted alerts with dark text, show active navigation with color/background/border without layout shift, and make links look like links and status values look like status (not buttons or removable tags).
 
 Build the right device frame in HTML/CSS: an iOS frame, Android frame, macOS window, or browser window. The frame stays fixed; the prototype lives inside it.
 
@@ -41,8 +43,8 @@ Every interaction wired, not just the happy path:
 - **Navigation.** Primary CTAs advance, back moves backward, state persists across screens.
 - **Form validation.** Empty submit → inline error; bad format → specific field-tied error; valid → proceed.
 - **Loading states.** Async actions show a loading indicator and disable the button against double-submit. Fake the latency with `setTimeout` — don't skip the loading state because the work is fake; it's part of what's being tested.
-- **Success and error feedback.** Toast, inline confirmation, or page transition; errors clear and tied to their field or action.
-- **State changes.** Toggling, selecting, filtering all update the UI immediately.
+- **Success and error feedback.** Toast, inline confirmation, or page transition; errors clear and tied to their field or action. Prefer soft-tinted alert surfaces with dark text rather than dark bars that fail contrast.
+- **State changes.** Toggling, selecting, filtering all update the UI immediately. Active navigation updates without shifting layout (color/background/border rather than weight change), and selection state stays visible.
 
 ## Phase 5: Sub-state and persistence
 

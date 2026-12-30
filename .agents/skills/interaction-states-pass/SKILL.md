@@ -5,7 +5,7 @@ description: Verify every interactive element has complete default, hover, activ
 
 # Interaction States Pass
 
-Verify every interactive element has a complete set of states (default, hover, active, disabled, focus, loading) plus transitions and feedback; add what's missing. **Interactive elements without state feedback feel broken** — a button without hover looks like a label; a removed focus ring locks out keyboard users. This is the safety net before a design is shown to users.
+Verify every interactive element has a complete set of states (default, hover, active, disabled, focus, loading) plus transitions and feedback; add what's missing. **Interactive elements without state feedback feel broken** — a button without hover looks like a label; a removed focus ring locks out keyboard users. This is the safety net before a design is shown to users. For semantics and hierarchy patterns around actions, states, and progressive disclosure, see [UI-REFACTORING-TIPS.md](../../../UI-REFACTORING-TIPS.md).
 
 ## Phase 1: Inventory interactive elements
 
@@ -15,7 +15,7 @@ Walk the design and list every interactive element: buttons (including `role="bu
 
 Check all six aspects for each element.
 
-1. **Default.** Clearly interactive at rest: buttons have fill or border distinct from body text; links look like links; inputs have visible borders or fills. Flag elements that only reveal interactivity on hover — touch and keyboard users never hover.
+1. **Default.** Clearly interactive at rest: buttons have fill or border distinct from body text; links look like links; inputs have visible borders or fills. Flag elements that only reveal interactivity on hover — touch and keyboard users never hover. Flag misleading semantics too: a title styled like a button, a link with no link treatment, a single non-removable status styled as a removable pill with an X, or a loud red destructive action that is not the screen's primary action.
 2. **Hover.** Visual change on cursor-over — at minimum a color shift; better, color + shadow + slight transform (`translateY(-2px)`). Don't use opacity reduction as hover; it reads as disabled.
 3. **Active / pressed.** Darker color, slight scale-down (`transform: scale(0.98)`), or return-to-baseline — confirms the click registered before the action completes.
 4. **Disabled.** Lower opacity (~0.6), no hover effect, `cursor: not-allowed`, distinct from both default and hover. If disabled pending a condition ("fill all required fields"), indicate *why* — tooltip, inline message, or `title` attribute.
@@ -34,7 +34,7 @@ Every state change transitions smoothly, not snapped (`transition: background 0.
 
 Every action shows a visible result: submission success (toast, inline message, or redirect with confirmation), submission failure (clear error, tied to the field if field-specific), validation errors (appear on blur or submit, cleared when fixed), state changes (immediate visual update). Flag silent successes and silent failures — both feel broken.
 
-Current state is visible too: the active page or tab, selected items, and active filters or sorts are visually distinct.
+Current state is visible too: the active page or tab, selected items, and active filters or sorts are visually distinct. Use color, background, or a border for active navigation rather than switching weight and nudging layout. Prefer inline expansion for secondary creation flows over a modal that repeats the same view, and keep one primary action per screen. Feedback alerts should use soft-tinted backgrounds with dark text for accessible contrast; destructive actions get a quiet secondary treatment unless destructive is the screen's primary job.
 
 ## Phase 5: Apply fixes and summarize
 
